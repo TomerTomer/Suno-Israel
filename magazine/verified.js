@@ -39,6 +39,20 @@ window.AIMA_MAG={
  },
  "stories": [
   {
+   "id": "elevenlabs",
+   "kind": "text",
+   "tag": "כסף",
+   "date": "26.11.2026",
+   "site": "MBW",
+   "head": "ElevenLabs, המתחרה של Suno, בשיחות לגיוס לפי שווי של 33 מיליארד דולר",
+   "body": "לפי דיווח של Bloomberg, ElevenLabs, שמפעילה את ElevenMusic, בשיחות ראשונות לגיוס כסף לפי שווי של 33 מיליארד דולר. זה יותר מפי שישה מהשווי של Suno, 5.4 מיליארד דולר אחרי סבב D ביוני. אדם שמכיר את העניין אמר ל-Bloomberg שההכנסה השנתית החוזרת של ElevenLabs הגיעה ל-700 מיליון דולר. הסבב צפוי להתחיל ברבעון הראשון של 2027. ElevenLabs לא הגיבה לדיווח, ובינתיים זה לא סבב סגור.",
+   "src": "https://www.musicbusinessworldwide.com/elevenlabs-in-early-talks-to-raise-at-33b-valuation-more-than-six-times-that-of-ai-music-rival-suno-report/",
+   "urls": [
+    "https://www.musicbusinessworldwide.com/elevenlabs-in-early-talks-to-raise-at-33b-valuation-more-than-six-times-that-of-ai-music-rival-suno-report/"
+   ],
+   "iso": "2026-11-26"
+  },
+  {
    "id": "lawsuit",
    "kind": "feature",
    "tag": "משפט",
