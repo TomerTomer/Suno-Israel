@@ -118,7 +118,7 @@
   },
   {
     "name": "Eliezer",
-    "genres": "",
+    "genres": "Mail",
     "spotify": "",
     "youtube": "",
     "other": "",
@@ -715,16 +715,16 @@
     "image": ""
   },
   {
-    "name": "DJ SHAINER Ai",
+    "name": "DJ SHAINER AI",
     "genres": "Electronic",
-    "spotify": "",
-    "youtube": "https://youtube.com/playlist?list=PLvzor3Bmwe4aLd-fPG1ozioWtSk7BLmwL&si=tgdF1oZskWbkg-iI",
+    "spotify": "https://open.spotify.com/artist/0sx71jqeFZybD3jcyBlNnb?si=NqbRLjMgTYOhoFDyu2YdYQ&utm_source=copy-link&sci=spotify%3Acard-config%3A4PDjpqVyre5rbzhN275w0f",
+    "youtube": "https://youtube.com/channel/UCduiGG2Y1kvU1FVNCgxU5qg?si=SRxaTnWXEeZOy1ol",
     "other": "",
-    "instagram": "https://www.instagram.com/djshainer.ai?igsh=MWJ4MHdudGpiMG5weg==",
+    "instagram": "https://www.instagram.com/djshainer.ai/?utm_source=ig_web_button_share_sheet",
     "facebook": "",
-    "tiktok": "https://www.tiktok.com/@dj.shainer.ai?_r=1&_t=ZS-94dZC0O3Dvg",
-    "suno": "",
-    "soundcloud": "https://on.soundcloud.com/9bqUGoeDoacLrE14tx",
+    "tiktok": "https://www.tiktok.com/@dj.shainer.ai?_r=1&_t=ZS-9BrB2QN5ZUm",
+    "suno": "https://suno.com/@djshainerai",
+    "soundcloud": "https://on.soundcloud.com/lVmCvFraEVMhAkcsdH",
     "image": ""
   },
   {
@@ -937,7 +937,7 @@
   },
   {
     "name": "B&G KING'S",
-    "genres": "Eclectic And Cinematic Fusion, boldly blending the grit and power of rock and grunge with rich orchestration, Dramatic Ballads, And Unique Folkloric Elements Fr",
+    "genres": "Eclectic And Cinematic Fusion, boldly blending the grit and power of rock and grunge with rich orchestration, Dramatic Ballads, and unique folkloric elements fr",
     "spotify": "",
     "youtube": "https://youtube.com/@refael-ribo?si=sV44nGQjW21Qmosq",
     "other": "",
@@ -1504,6 +1504,19 @@
     "facebook": "https://www.facebook.com/share/18RDSpNjQH/?mibextid=wwXIfr",
     "tiktok": "https://www.tiktok.com/@bd.magic.ai?_r=1&_t=ZS-9BnxgSbtmc6",
     "suno": "https://suno.com/@bdmagicai",
+    "soundcloud": "",
+    "image": ""
+  },
+  {
+    "name": "אבני חפץ",
+    "genres": "Progressive Rock, Vintage Blues",
+    "spotify": "",
+    "youtube": "https://music.youtube.com/watch?v=MX8cDO_6xzI&si=Ns9tDUrg8DGjA5rJ&drli=1",
+    "other": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "suno": "https://suno.com/@amirnise",
     "soundcloud": "",
     "image": ""
   }
