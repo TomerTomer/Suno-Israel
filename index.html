@@ -3,14 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>A.I.M.A | קהילת יוצרי מוזיקה עם AI בישראל</title>
-<meta name="description" content="A.I.M.A היא קהילת יוצרי המוזיקה עם AI בישראל. חדשות Suno כל שבוע, ספריית משאבים, ליינאפ של אמני הקהילה, רדיו 24/7 וקהילה פעילה.">
+<title>A.I.M.A | קהילת אמני הבינה המוזיקלית בישראל</title>
+<meta name="description" content="קהילת אמני הבינה המוזיקלית הגדולה בישראל (AI Music Artists Israel). A.I.M.A: חדשות, ליינאפ של אמני הקהילה, ספריית משאבים ורדיו 24/7.">
 <link rel="canonical" href="https://sunoisrael.com/">
 <link rel="alternate" hreflang="he" href="https://sunoisrael.com/">
 <link rel="alternate" hreflang="en" href="https://sunoisrael.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://sunoisrael.com/">
-<meta property="og:title" content="A.I.M.A | AI Music Artists Israel">
-<meta property="og:description" content="הבית הישראלי ליוצרות וליוצרי מוזיקה עם AI. חדשות, אמנים, משאבים, רדיו וקהילה.">
+<meta property="og:title" content="A.I.M.A | קהילת אמני הבינה המוזיקלית בישראל">
+<meta property="og:description" content="קהילת אמני הבינה המוזיקלית הגדולה בישראל (AI Music Artists Israel). חדשות, אמנים, משאבים, רדיו וקהילה.">
+<meta name="keywords" content="A.I.M.A, AI Music Artists Israel, סונו ישראל, סונו, אימא, מוזיקה עם AI, יוצרי מוזיקה AI, קהילת Suno ישראל">
+<meta name="twitter:title" content="A.I.M.A | קהילת אמני הבינה המוזיקלית בישראל">
+<meta name="twitter:description" content="קהילת אמני הבינה המוזיקלית הגדולה בישראל (AI Music Artists Israel).">
 <meta property="og:url" content="https://sunoisrael.com/">
 <meta property="og:site_name" content="A.I.M.A">
 <meta property="og:type" content="website">
@@ -25,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script src="./tracking-config.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sunoisrael.com/#org","name":"A.I.M.A","alternateName":"AI Music Artists Israel","url":"https://sunoisrael.com/","logo":"https://sunoisrael.com/favicon.svg"},{"@type":"WebSite","@id":"https://sunoisrael.com/#site","url":"https://sunoisrael.com/","name":"A.I.M.A | AI Music Artists Israel","inLanguage":"he","publisher":{"@id":"https://sunoisrael.com/#org"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sunoisrael.com/#org","name":"A.I.M.A","alternateName":["AI Music Artists Israel","סונו ישראל"],"description":"קהילת אמני הבינה המוזיקלית הגדולה בישראל","url":"https://sunoisrael.com/","logo":"https://sunoisrael.com/favicon.svg"},{"@type":"WebSite","@id":"https://sunoisrael.com/#site","url":"https://sunoisrael.com/","name":"A.I.M.A | AI Music Artists Israel","inLanguage":"he","publisher":{"@id":"https://sunoisrael.com/#org"}}]}</script>
 <style>
 :root{--bg:#070608;--panel:#120e13;--panel2:#1a141b;--line:#221e24;--ink:#f6f1f4;--muted:#9e959b;--pink:#ff2e88;--shell:min(1180px,calc(100% - 32px));--mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
@@ -249,6 +252,15 @@ html.a11y-links a{text-decoration:underline!important;text-underline-offset:4px}
 html.a11y-contrast{--bg:#000;--panel:#000;--panel2:#000;--muted:#fff;--line:#fff}
 html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.btn.mag-cta{background:var(--pink);color:#fff}
+/* phones: the accessibility button is a slim labeled tab docked to the screen edge, so it never covers player controls or content */
+@media(max-width:700px){
+.a11yfab{left:0!important;right:auto!important;top:62%!important;bottom:auto!important;flex-direction:column;gap:6px;padding:12px 5px!important;width:30px;border-radius:0 14px 14px 0!important;border-left-width:0!important;font-size:12px!important;opacity:.92}
+.a11yfab span{writing-mode:vertical-rl;transform:rotate(180deg);line-height:1}
+.a11yfab svg{width:16px!important;height:16px!important}
+#a11y{bottom:auto!important;top:20%!important;inset-inline-end:12px!important}
+}
+.stl i{font-style:normal;white-space:nowrap}.stl{text-align:center;line-height:1.7}
 </style>
 </head>
 <body>
@@ -257,7 +269,7 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 <header class="top"><div class="shell bar">
 <a class="brand" href="./" aria-label="A.I.M.A, דף הבית">A.I.M.A<span class="fm"><i></i>FM 24/7</span></a>
 <nav class="nav" aria-label="ניווט ראשי">
-<a href="#pulse">PULSE</a><a href="#crate">הארגז</a><a href="#mood">מה בא לי</a><a href="#lineup">הליינאפ</a><a href="#mixer">המיקסר</a><a href="./guides.html">מדריכים</a><a href="./artists/">אמנים</a><a href="./events/">אירועים</a>
+<a href="#pulse">PULSE</a><a href="./magazine/">מגזין</a><a href="#crate">הארגז</a><a href="#mood">מה בא לי</a><a href="#lineup">הליינאפ</a><a href="#mixer">המיקסר</a><a href="./guides.html">מדריכים</a><a href="./artists/">אמנים</a><a href="./events/">אירועים</a>
 </nav>
 <a class="btn sm" href="https://www.facebook.com/groups/1601365750504814" target="_blank" rel="noreferrer">הצטרפות ↗</a>
 </div></header>
@@ -270,7 +282,7 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 <h1 id="h1">המוזיקה החדשה<br>של ישראל <span class="pk">נולדת כאן.</span></h1>
 <p class="lede">קהילת יוצרי הבינה המוזיקלית הגדולה בישראל.</p>
 <div class="wave" id="wave" aria-hidden="true" title="גל הקול הוא העמוד. לחצו כדי לקפוץ"></div>
-<div class="tl"><span id="clock">00:00</span><span><b id="sArt">100+</b> ARTISTS · <b id="sRes">41</b> RESOURCES · <b>LIVE</b></span><span>∞</span></div>
+<div class="tl"><span id="clock">00:00</span><span class="stl"><i><b id="sArt">100+</b> ARTISTS</i> · <i><b>8,000+</b> MEMBERS</i> · <i><b id="sRes">41</b> RESOURCES</i> · <i><b>LIVE</b></i></span><span>∞</span></div>
 <div class="transport">
 <button class="tbtn" type="button" id="heroPrev" aria-label="האמן הקודם"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 4v16L9 12zM5 4h2v16H5z"/></svg></button>
 <a class="playbig" href="https://www.facebook.com/groups/1601365750504814" target="_blank" rel="noreferrer" aria-label="היכנסו לקהילה בפייסבוק"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></a>
@@ -283,7 +295,7 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 <section class="sec" id="pulse" aria-labelledby="pulseT"><div class="shell">
 <div class="sh">
 <div><p class="lab">PULSE · Tracklist · שבוע <span id="wk">--</span> · עודכן <span id="upd">--</span></p><h2 id="pulseT">חדשות Suno ועולם ה-AI,<br><span class="pk">כמו פלייליסט.</span></h2><p class="d">מה קרה, מה זה אומר לכם, ומה לנסות עכשיו. בעברית אנושית, כל שבוע.</p></div>
-<span style="display:flex;gap:18px;flex-wrap:wrap;align-items:center"><span class="ptr"><button type="button" id="puPrev" aria-label="העדכון הקודם"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 4v16L9 12zM5 4h2v16H5z"/></svg></button><span class="pos" id="puPos">1 / 8</span><button type="button" id="puNext" aria-label="העדכון הבא"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4v16l10-8zM17 4h2v16h-2z"/></svg></button></span><a class="mlink" href="./magazine/">למגזין PULSE ←</a><a class="mlink" href="./news/">לכל הארכיון ←</a></span>
+<span style="display:flex;gap:18px;flex-wrap:wrap;align-items:center"><span class="ptr"><button type="button" id="puPrev" aria-label="העדכון הקודם"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 4v16L9 12zM5 4h2v16H5z"/></svg></button><span class="pos" id="puPos">1 / 8</span><button type="button" id="puNext" aria-label="העדכון הבא"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4v16l10-8zM17 4h2v16h-2z"/></svg></button></span><a class="btn mag-cta" href="./magazine/">למגזין PULSE ←</a><a class="mlink" href="./news/">לכל הארכיון ←</a></span>
 </div>
 <ol class="tracks" id="tracks" aria-live="polite"><li class="trk"><button type="button" disabled><span class="ic"></span><span class="no mono">01</span><span class="tt">טוענים את הטראקליסט…</span><span></span><span></span></button></li></ol>
 </div></section>

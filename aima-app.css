@@ -159,3 +159,16 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 .a11yfab svg{width:18px;height:18px}
 .mini{transition:transform .35s ease,opacity .35s ease}
 .mini.tucked{transform:translateY(calc(100% + 16px));opacity:0;pointer-events:none}
+
+.magbanner{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:22px 0 6px;padding:18px 22px;border-radius:20px;border:1px solid rgba(255,46,136,.6);background:linear-gradient(135deg,rgba(255,46,136,.22),rgba(255,46,136,.06));color:var(--ink);text-decoration:none}
+.magbanner:hover{border-color:var(--pink)}
+.magbanner .mb-t{display:grid;gap:4px}.magbanner b{font-size:20px}.magbanner small{color:var(--muted);font-size:14px}
+.magbanner .mb-b{background:var(--pink);color:#fff;font-weight:700;border-radius:999px;padding:11px 20px;white-space:nowrap}
+.btn.mag-cta{background:var(--pink);color:#fff}
+/* phones: the accessibility button is a slim labeled tab docked to the screen edge, so it never covers player controls or content */
+@media(max-width:700px){
+.a11yfab{left:0!important;right:auto!important;top:62%!important;bottom:auto!important;flex-direction:column;gap:6px;padding:12px 5px!important;width:30px;border-radius:0 14px 14px 0!important;border-left-width:0!important;font-size:12px!important;opacity:.92}
+.a11yfab span{writing-mode:vertical-rl;transform:rotate(180deg);line-height:1}
+.a11yfab svg{width:16px!important;height:16px!important}
+#a11y{bottom:auto!important;top:20%!important;inset-inline-end:12px!important}
+}

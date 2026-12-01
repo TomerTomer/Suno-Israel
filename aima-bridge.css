@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800;900&display=swap');
 /* AIMA bridge (2026-12): brings the music-app dark language to pages built on the
    old Vite bundle (assets/index-*.css) and to guides.html. Must load LAST so its
    custom properties win over both the bundle :root and guides.html inline styles. */
@@ -76,3 +77,58 @@ body:has(#a11yFab) .utility-dock{display:none!important}
 .mag-page .site-header .header-cta,.mag-page .site-header .button{background:#ff2e88;color:#fff;border-color:#ff2e88}
 .mag-page .main-nav{background:#0a080c}
 .mag-page .mobile-nav{background:#0a080c;color:#f6f1f4}
+/* ===== magazine: full dark black + pink restyle (content/layout unchanged) ===== */
+.mag-page{background:#0a080c}
+.mag-page .mag{--ink:#f6f1f4;--paper:#0a080c;--muted:#b7adb2;--pink:#ff2e88;--vio:#ff5aa5;background:#0a080c;color:#f6f1f4}
+.mag-page .mag-mast-top{border-bottom-color:rgba(246,241,244,.3)}
+.mag-page .mag-mast h1 i{color:#ff2e88}
+.mag-page .mag-stats>div{background:#171219;border-color:rgba(246,241,244,.14)}
+.mag-page .mag-stats b{background:linear-gradient(120deg,#ff2e88,#ff8ac0);-webkit-background-clip:text;background-clip:text}
+.mag-page .mag-stats span,.mag-page .mag-txt p,.mag-page .mag-quotecard p{color:#d9d1d6}
+.mag-page .mag-meta b{color:#f6f1f4;background:rgba(255,46,136,.18)}
+.mag-page .mag .mag-mean{background:rgba(255,46,136,.1);color:#f6f1f4}
+.mag-page .mag-src{color:#f6f1f4;border-bottom-color:#ff2e88}
+.mag-page .mag-feature,.mag-page .mag-thumb,.mag-page .mag-text{background:#171219;border-color:rgba(246,241,244,.14)}
+.mag-page .mag-person{background:#1d1522}
+.mag-page .mag-person figure img{border-color:#0a080c}
+.mag-page .mag-person blockquote{color:#ff8ac0}
+.mag-page .mag-pick{background:linear-gradient(135deg,#2a0f20,#1a1220);color:#f6f1f4}
+.mag-page .mag-pick .mag-kicker{color:#ff8ac0}
+.mag-page .mag-banner{background:#171219;border-color:#ff2e88;color:#f6f1f4}
+.mag-page .mag-banner .mag-btn{background:#ff2e88;color:#fff}
+.mag-page .mag-btn{background:#ff2e88;color:#fff}
+.mag-page .mag-raw{background:#171219;border-color:rgba(246,241,244,.2)}
+.mag-page .mag-auto{background:rgba(255,46,136,.16);color:#ffc0dc}
+.mag-page .mag-loadmore{background:#ff2e88;color:#fff}
+.mag-page .mag-foot b{color:#f6f1f4}
+.mag-page .mag-skel i{background:linear-gradient(100deg,#171219 30%,#221a25 50%,#171219 70%);background-size:200% 100%}
+.mag-page .mag figcaption,.mag-page .mag-credit{color:#b7adb2}
+.mag-page .mag-cover-img{background:#0a080c}
+.mag-page .mag-av{background:linear-gradient(135deg,#ff2e88,#6a1bb0)}
+.mag-page .mag-play span{background:#ff2e88;color:#fff}
+
+/* ===== consistency pass: header, type, muted text, forms ===== */
+:root{--muted:#b7adb2}
+.site-header .header-cta,.header-cta{background:#ff2e88!important;color:#fff!important}
+.header-cta:hover{background:#ff5aa5!important}
+body{font-family:Rubik,Assistant,system-ui,sans-serif}
+h1,h2,.inner-hero h1{font-family:Rubik,Assistant,system-ui,sans-serif}
+.inner-hero h1,.aima-aotm h1{font-weight:900;letter-spacing:-.03em}
+h2{font-weight:800}
+.inner-hero>p:last-child,.inner-hero p,.aotm-intro,.tips-lede{color:#d9d1d6}
+.eyebrow,.kicker{color:#ff2e88}
+main p,.shell p{color:inherit}
+input,select,textarea{background:#171219!important;color:#f6f1f4!important;border-color:rgba(246,241,244,.25)!important}
+input::placeholder,textarea::placeholder{color:#8f858b}
+.fm-feature{background:linear-gradient(135deg,#2a0f20,#171219)!important;color:#f6f1f4!important}
+.fm-feature *{color:inherit}
+.filter-row button{background:#171219;color:#f6f1f4;border:1px solid rgba(246,241,244,.25)}
+.filter-row button[aria-pressed="true"]{background:#ff2e88;color:#fff;border-color:#ff2e88}
+.events-poster span{font-size:clamp(30px,10vw,52px)!important;max-width:90%;overflow-wrap:anywhere;color:#fff}
+/* phones: the accessibility button is a slim labeled tab docked to the screen edge, so it never covers player controls or content */
+@media(max-width:700px){
+.a11yfab{left:0!important;right:auto!important;top:62%!important;bottom:auto!important;flex-direction:column;gap:6px;padding:12px 5px!important;width:30px;border-radius:0 14px 14px 0!important;border-left-width:0!important;font-size:12px!important;opacity:.92}
+.a11yfab span{writing-mode:vertical-rl;transform:rotate(180deg);line-height:1}
+.a11yfab svg{width:16px!important;height:16px!important}
+#a11y{bottom:auto!important;top:20%!important;inset-inline-end:12px!important}
+}

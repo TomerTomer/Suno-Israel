@@ -43,3 +43,18 @@ panel.querySelector('#aMotion').onclick=function(){toggle(0,'motion')};
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden){open(false);fab.focus()}});
 apply();
 })();
+
+/* header nav: same destinations as the new pages (adds PULSE, magazine, guides when missing) */
+(function(){
+var items=[['/news/','PULSE'],['/magazine/','מגזין'],['/guides.html','מדריכים']];
+function fix(){
+  document.querySelectorAll('.main-nav,.mobile-nav').forEach(function(nav){
+    var last=null;
+    items.forEach(function(it){
+      var has=Array.prototype.some.call(nav.querySelectorAll('a'),function(a){return (a.getAttribute('href')||'').replace(/^(\.\.\/|\.\/)+/,'/').indexOf(it[0])===0||a.getAttribute('href')===it[0]});
+      if(!has){var a=document.createElement('a');a.href=it[0];a.textContent=it[1];a.className=nav.querySelector('a')?nav.querySelector('a').className.replace('active',''):'';nav.appendChild(a)}
+    });
+  });
+}
+fix();[600,1500,3500,7000].forEach(function(ms){setTimeout(fix,ms)});
+})();
