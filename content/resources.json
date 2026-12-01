@@ -1,0 +1,474 @@
+[
+ {
+  "title": "קבוצת A.I.M.A בפייסבוק",
+  "desc": "הלב של הקהילה: יצירות, שאלות, שיתופי פעולה ועדכונים.",
+  "href": "https://www.facebook.com/groups/1601365750504814",
+  "cat": "קהילה",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "כל הסיפורים שמאחורי השירים",
+  "desc": "הפוסט המלא עם הסיפורים המרגשים שהגישו יוצרי Suno ישראל ו-A.I.M.A לכתבת הקהילה.",
+  "href": "https://www.facebook.com/share/p/1JJ2yVgbQe/?mibextid=wwXIfr",
+  "cat": "קהילה",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "WhatsApp, דיונים ויצירה",
+  "desc": "הקבוצה הפעילה לשאלות, רעיונות ושיחות בין יוצרים.",
+  "href": "https://chat.whatsapp.com/Fszh7OgvNE082s4bOLvMuI",
+  "cat": "קהילה",
+  "type": "CHAT",
+  "featured": false
+ },
+ {
+  "title": "WhatsApp שקט, מוזיקה בלבד",
+  "desc": "מרחב ממוקד לשיתוף שירים בלי עומס שיחות.",
+  "href": "https://chat.whatsapp.com/Gamp7OKNDmqHwk6dAV4G8U",
+  "cat": "קהילה",
+  "type": "CHAT",
+  "featured": false
+ },
+ {
+  "title": "הגדרת אמן AI",
+  "desc": "דיון קהילתי על זהות, קרדיט והמשמעות של יצירה עם AI.",
+  "href": "https://www.facebook.com/groups/1601365750504814/posts/2002452800396105/",
+  "cat": "קהילה",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "שרשור היכרות",
+  "desc": "המקום להציג את עצמכם ואת הסאונד שלכם לקהילה.",
+  "href": "https://www.facebook.com/share/p/1DU7m7mJSR/",
+  "cat": "קהילה",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "רשימת יוצרי הקהילה",
+  "desc": "טופס הצטרפות למאגר היוצרים והיוצרות.",
+  "href": "https://forms.gle/CjfnxPDYBy3HYyHp7",
+  "cat": "קהילה",
+  "type": "FORM",
+  "featured": false
+ },
+ {
+  "title": "הוספת אמן לאינדקס",
+  "desc": "שליחת פרופיל, סגנון וקישורים לעמוד האמנים באתר.",
+  "href": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSfzCzlnnUf7rre6cR0HmpHOFyJypyrF_117DPCcn8c_nqKLoA/viewform",
+  "cat": "קהילה",
+  "type": "FORM",
+  "featured": false
+ },
+ {
+  "title": "אתגר סוף השבוע",
+  "desc": "תרגיל יצירתי קהילתי שמוציא רעיונות מהראש אל הרמקולים.",
+  "href": "https://www.facebook.com/share/p/17yPcaotjG/",
+  "cat": "קהילה",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "שיר, השראה ותהליך",
+  "desc": "שיחה פתוחה על השראות ומה עומד מאחורי היצירה.",
+  "href": "https://www.facebook.com/share/p/17D3maX5zG/",
+  "cat": "קהילה",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "קהילתיות ועידוד",
+  "desc": "תזכורת למה אנחנו יוצרים יחד ואיך נותנים רוח גבית.",
+  "href": "https://www.facebook.com/share/p/18LPQJ6P4J/",
+  "cat": "קהילה",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "המדריך הגדול ל-Suno",
+  "desc": "מדריך מקיף להתחלה, יצירה, איטרציות ושיפור תוצאות.",
+  "href": "https://www.facebook.com/share/p/1GPih1Vs9z/",
+  "cat": "מדריכים",
+  "type": "POST",
+  "featured": true
+ },
+ {
+  "title": "מדריך המאסטר של הקהילה",
+  "desc": "אוסף מסודר של שיטות, תובנות וקיצורי דרך.",
+  "href": "https://www.facebook.com/share/p/1DdzXAw5Y2/",
+  "cat": "מדריכים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "איך כותבים פרומפט בעברית",
+  "desc": "דרך מעשית לתת ל-Suno כיוון מדויק גם בעברית.",
+  "href": "https://www.facebook.com/share/p/1CWQaMk6eJ/",
+  "cat": "מדריכים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "בניית שיר שלב אחר שלב",
+  "desc": "ממבנה ופזמון ועד מתח, מעבר וסיום.",
+  "href": "https://www.facebook.com/share/p/1BTPbYgHTj/",
+  "cat": "מדריכים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "מבנים לשירים",
+  "desc": "היכרות עם Verse, Chorus, Bridge ועוד אפשרויות סידור.",
+  "href": "https://www.facebook.com/share/p/1aKgMqWgn3/",
+  "cat": "מדריכים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "העברית ב-Suno",
+  "desc": "טיפים להגייה, זרימה ותוצאות טבעיות יותר בעברית.",
+  "href": "https://www.facebook.com/share/p/1EYDMZDx3p/",
+  "cat": "מדריכים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "טיפים מתקדמים ל-Suno",
+  "desc": "שכבת הדיוק הבאה למי שכבר עבר את שלב הניסוי הראשון.",
+  "href": "https://www.facebook.com/share/p/1GkJpsjT7f/",
+  "cat": "מדריכים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "הטיפים החמים",
+  "desc": "ריכוז תובנות מהירות שאפשר ליישם ביצירה הבאה.",
+  "href": "https://www.facebook.com/share/p/1CBPrnYLrQ/",
+  "cat": "מדריכים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "ספר הקאברים",
+  "desc": "מה חשוב לדעת כשעובדים על קאברים וגרסאות חדשות.",
+  "href": "https://www.facebook.com/share/p/1Dkm8PCeuA/",
+  "cat": "מדריכים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "תגיות מורחבות",
+  "desc": "אוצר מילים שימושי לשליטה בסגנון, מבנה וביצוע.",
+  "href": "https://www.facebook.com/share/p/1BUcJGFvKt/",
+  "cat": "מדריכים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "האשטגים וקידום",
+  "desc": "שימוש חכם בתגיות כדי להגיע לקהל הנכון.",
+  "href": "https://www.facebook.com/share/p/1E76ugvcDe/",
+  "cat": "מדריכים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "איך שומרים על ייחוד",
+  "desc": "מחשבות וכלים לפיתוח חתימה אישית בתוך עולם ה-AI.",
+  "href": "https://www.facebook.com/share/p/17vy2XtRPK/",
+  "cat": "מדריכים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "ניקוד עברית לשירה",
+  "desc": "כלי מהיר לניקוד טקסטים לפני שמכניסים אותם ל-Suno.",
+  "href": "https://hebrew-nikud.replit.app/",
+  "cat": "כלים",
+  "type": "TOOL",
+  "featured": false
+ },
+ {
+  "title": "נַקֵּד לְסוּנוֹ (Suno Heb Helper)",
+  "desc": "כלי עזר חינמי ליוצרי מוזיקה בעברית ב-Suno: ניקוד פונטי למילות שיר שמותאם לסונו, עריכה ידנית מדויקת של הניקוד, הקראה לבדיקת ההגייה ושמירה אוטומטית של כל שיר (עם התחברות).",
+  "href": "https://suno-heb-helper.lovable.app/",
+  "cat": "כלים",
+  "type": "TOOL",
+  "featured": true
+ },
+ {
+  "title": "הנקדן של דיקטה",
+  "desc": "ניקוד אוטומטי חינמי לטקסטים בעברית מבית עמותת דיקטה. דרך נוספת להכין מילים מנוקדות לפני ההעתקה ל-Suno.",
+  "href": "https://nakdan.dicta.org.il/",
+  "cat": "כלים",
+  "type": "TOOL",
+  "featured": false
+ },
+ {
+  "title": "מדריך וידאו וליפ-סינק",
+  "desc": "כלים ועבודה נכונה לחיבור בין השיר לדמות על המסך.",
+  "href": "https://www.facebook.com/groups/1601365750504814/permalink/1998936157414436",
+  "cat": "כלים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "תוכנות וידאו מומלצות",
+  "desc": "אפשרויות לעריכת קליפים, ויזואלייזרים ותוכן לרשת.",
+  "href": "https://www.facebook.com/share/p/1N21ko2zq2/",
+  "cat": "כלים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "ליפ-סינק, עוד שיטות",
+  "desc": "ניסיון קהילתי נוסף לסנכרון שפתיים ותנועה.",
+  "href": "https://www.facebook.com/share/p/18Z8k7ikfU/",
+  "cat": "כלים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "עדכוני Suno 5.5",
+  "desc": "סיכום קהילתי על הגרסה ומה השתנה בעבודה היומיומית.",
+  "href": "https://www.facebook.com/share/p/1LDsAu7pzq/",
+  "cat": "כלים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "חדשות ואותות מ-Suno",
+  "desc": "פוסט מעקב אחר שינויים, הכרזות ופיצ'רים.",
+  "href": "https://www.facebook.com/share/p/1HywVDpagX/",
+  "cat": "כלים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "העלאת מוזיקה ל-Spotify",
+  "desc": "מדריך קהילתי לשלב ההפצה אחרי שסיימתם ליצור.",
+  "href": "https://www.facebook.com/share/p/1MyqKLeHJb/",
+  "cat": "הפצה",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "זכויות ו-ACUM",
+  "desc": "דיון קהילתי חשוב על זכויות, רישום ושאלות פתוחות.",
+  "href": "https://www.facebook.com/share/p/1D4Uj2e11F/",
+  "cat": "הפצה",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "פרויקט קהילתי, חלק ב'",
+  "desc": "תיעוד ותובנות מתוך עשייה משותפת.",
+  "href": "https://www.facebook.com/share/p/1B86YTzVDs/",
+  "cat": "הפצה",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "שיווק בלי לאבד את עצמכם",
+  "desc": "דיון על קידום, נוכחות והקול האישי של היוצר.",
+  "href": "https://www.facebook.com/share/p/1GJoiDBM6L/",
+  "cat": "הפצה",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "פלייליסט A.I.M.A הראשון",
+  "desc": "אוסף קהילתי של מוזיקה ישראלית שנוצרה עם AI.",
+  "href": "https://open.spotify.com/playlist/4gUqKPnJOkbHm9edItaR88",
+  "cat": "פלייליסטים",
+  "type": "PLAYLIST",
+  "featured": false
+ },
+ {
+  "title": "Rock In The SkAI",
+  "desc": "רוק שנולד בחיבור בין דמיון, טכנולוגיה וגיטרות.",
+  "href": "https://open.spotify.com/playlist/22FiAaHaA9SkSaDHcR2x6Z",
+  "cat": "פלייליסטים",
+  "type": "PLAYLIST",
+  "featured": false
+ },
+ {
+  "title": "A.I.M.A R&B",
+  "desc": "הצד החם, המלודי והגרובי של הקהילה.",
+  "href": "https://open.spotify.com/playlist/4DYP7Osq8HqnCRBAB3n8gE",
+  "cat": "פלייליסטים",
+  "type": "PLAYLIST",
+  "featured": false
+ },
+ {
+  "title": "אמן החודש, ינואר",
+  "desc": "זרקור על יוצר מהקהילה ועל הדרך שלו.",
+  "href": "https://www.facebook.com/share/p/16Fi7cjbvu/",
+  "cat": "פלייליסטים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "אמן החודש, מרץ",
+  "desc": "היכרות עם סאונד, תהליך ואדם מאחורי היצירה.",
+  "href": "https://www.facebook.com/share/p/17TmtWuFzy/",
+  "cat": "פלייליסטים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "מאסטרינג מקצועי",
+  "desc": "פנייה מסודרת לקבלת מאסטרינג לשיר מוכן.",
+  "href": "https://forms.gle/3c4haMHFHPCWfAP59",
+  "cat": "שירותים",
+  "type": "FORM",
+  "featured": false
+ },
+ {
+  "title": "BdMagicAi Studio: קליפים וסרטונים עם AI",
+  "desc": "סטודיו להפקת קליפים מוזיקליים, סרטוני אירועים ופרסומות בעזרת AI. תיק העבודות פתוח לצפייה בחינם, והפקה בתשלום לפי הצעת מחיר שמתאימה לפרויקט. לחברי קהילת סונו ישראל: הנחה של 50% על כל עבודה. לפני הרכישה פנו אליו במייל דרך האתר וציינו שאתם מהקהילה. סונו ישראל לא מרוויחה מזה.",
+  "href": "https://bdmagicai-future-studio.warmanchovy1.chatgpt.site/?lang=he",
+  "cat": "שירותים",
+  "type": "SITE",
+  "featured": false
+ },
+ {
+  "title": "מתחילים מאסטרינג",
+  "desc": "מה כדאי להכין לפני שליחת הקבצים ואיך לגשת לתהליך.",
+  "href": "https://www.facebook.com/share/p/1AhBZ2yfwg/",
+  "cat": "שירותים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "הוקרה למאסטרו",
+  "desc": "פוסט קהילתי על הקשבה, מקצוענות והאנשים שמחזקים את הסאונד.",
+  "href": "https://www.facebook.com/share/p/183FCmrerV/",
+  "cat": "שירותים",
+  "type": "POST",
+  "featured": false
+ },
+ {
+  "title": "תמיכה בפעילות A.I.M.A",
+  "desc": "תרומה מאובטחת ב-PayBox כדי לעזור לאירועים, לתוכן ולפעילות הקהילה.",
+  "href": "https://links.payboxapp.com/W1pcrEOf5Zb",
+  "cat": "שירותים",
+  "type": "A.I.M.A",
+  "featured": false
+ },
+ {
+  "title": "המסלול הראשון: מרעיון לשיר",
+  "desc": "רעיון אחד, פרומפט ראשון, ניסיון ושינוי אחד בכל פעם.",
+  "href": "/guides.html#start",
+  "cat": "מתחילים",
+  "type": "GUIDE",
+  "featured": true
+ },
+ {
+  "title": "הגייה והטעמה בעברית",
+  "desc": "ניקוד חלקי, כתיבה פונטית וסדר מילים.",
+  "href": "/guides.html#hebrew",
+  "cat": "עברית",
+  "type": "GUIDE",
+  "featured": true
+ },
+ {
+  "title": "Prompt Lab",
+  "desc": "בונה פרומפטים, Exclude, תגיות מבנה ומתכונים.",
+  "href": "/prompts/",
+  "cat": "כלים",
+  "type": "TOOL",
+  "featured": true
+ },
+ {
+  "title": "עשרה פרומפטים מהקהילה",
+  "desc": "חתונה, פאנק, מזרחית, מקהלה ועוד. להעתיק ולהתאים.",
+  "href": "/guides.html#prompts",
+  "cat": "פרומפטים",
+  "type": "GUIDE",
+  "featured": true
+ },
+ {
+  "title": "קולות, דואטים ופתיחה בלי שירה",
+  "desc": "מה לנסות בפרומפט, ומתי לעבור לעריכה.",
+  "href": "/guides.html#vocals",
+  "cat": "קולות",
+  "type": "GUIDE",
+  "featured": true
+ },
+ {
+  "title": "מבנה, קול וכלים",
+  "desc": "שלד פשוט למילים ותיאור סאונד שאפשר להשוות.",
+  "href": "/guides.html#structure",
+  "cat": "פרומפטים",
+  "type": "GUIDE",
+  "featured": false
+ },
+ {
+  "title": "משפרים גרסה קיימת",
+  "desc": "Replace Section, Edit Lyrics ובדיקת מעברים.",
+  "href": "/guides.html#edit",
+  "cat": "סאונד ועריכה",
+  "type": "GUIDE",
+  "featured": false
+ },
+ {
+  "title": "סאונד, גרסאות ועריכה",
+  "desc": "לפני שרצים למאסטרינג, ומתי לעבור ל-DAW.",
+  "href": "/guides.html#sound",
+  "cat": "סאונד ועריכה",
+  "type": "GUIDE",
+  "featured": false
+ },
+ {
+  "title": "סולמות ומודוסים כשפת אווירה",
+  "desc": "30 צירופי סולם ואווירה לפרומפט, למתקדמים.",
+  "href": "/guides.html#modes",
+  "cat": "מתקדמים",
+  "type": "GUIDE",
+  "featured": false
+ },
+ {
+  "title": "קליפ, סיפור ופרסום",
+  "desc": "וידאו, ליפ-סינק והפצה בלי לרוץ לקנות.",
+  "href": "/guides.html#release",
+  "cat": "הפצה ווידאו",
+  "type": "GUIDE",
+  "featured": false
+ },
+ {
+  "title": "סדנת ניסויים",
+  "desc": "עברית, בידוד משתנים, מעבר טונאלי וסליידרים.",
+  "href": "/guides.html#workshop",
+  "cat": "מתקדמים",
+  "type": "GUIDE",
+  "featured": false
+ },
+ {
+  "title": "הטיפים של הקהילה",
+  "desc": "פרומפטים וניסויים של חברי הקהילה.",
+  "href": "/tips/",
+  "cat": "פרומפטים",
+  "type": "TIPS",
+  "featured": true
+ },
+ {
+  "title": "המדריך לקידום מוזיקה",
+  "desc": "מתן בן-נון: מודעות ממומנות, Marquee מול Showcase, וצ'ק-ליסט לפני תשלום.",
+  "href": "/promotion/",
+  "cat": "הפצה ווידאו",
+  "type": "GUIDE",
+  "featured": false
+ },
+ {
+  "title": "האנשים שמאחורי הצלילים",
+  "desc": "יוצרים מספרים איך כאב, געגוע וחלום הפכו לשיר.",
+  "href": "/story/",
+  "cat": "השראה",
+  "type": "STORY",
+  "featured": false
+ }
+]

@@ -1,4 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
+import { normalizeGenres } from "./normalize-genres.mjs";
 
 const [inputPath, outputPath] = process.argv.slice(2);
 if (!inputPath || !outputPath) {
@@ -137,7 +138,7 @@ for (const values of rows.slice(1)) {
     }
     continue;
   }
-  sourceRows.push({ name, genres: cleanText(row[2]), ...links, image: "" });
+  sourceRows.push({ name, genres: normalizeGenres(cleanText(row[2])), ...links, image: "" });
 }
 
 const merged = new Map();
