@@ -79,6 +79,12 @@ h1{font-size:clamp(48px,9vw,128px);line-height:.94;margin:0;font-weight:900;lett
 @keyframes beat{50%{box-shadow:0 0 0 18px rgba(255,46,136,.06),0 0 80px rgba(255,46,136,.7)}}
 .hint{text-align:center;color:var(--muted);font-size:14px;margin:14px 0 0}
 
+/* PULSE transport */
+.ptr{display:inline-flex;align-items:center;gap:10px}
+.ptr button{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}
+.ptr button:hover{border-color:var(--pink);color:var(--pink)}
+.ptr button svg{width:15px;height:15px}
+.ptr .pos{font-family:var(--mono);font-size:12px;color:var(--muted);min-width:44px;text-align:center}
 /* PULSE tracklist */
 .tracks{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .trk{border-bottom:1px solid var(--line);transition:background .2s}
@@ -114,8 +120,8 @@ h1{font-size:clamp(48px,9vw,128px);line-height:.94;margin:0;font-weight:900;lett
 /* crate */
 .cratebar{display:flex;gap:8px}
 .cratebar button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px;cursor:pointer}.cratebar button:hover{border-color:var(--pink)}
-.crate{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 8px 24px;scrollbar-width:thin;scrollbar-color:var(--pink) transparent}
-.rec{flex:none;width:clamp(170px,22vw,230px);scroll-snap-align:start;text-decoration:none;transition:transform .35s cubic-bezier(.2,.9,.3,1.3)}
+.crate{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 8px 24px;scrollbar-width:none}.crate::-webkit-scrollbar{display:none}
+.rec{flex:none;width:clamp(170px,22vw,230px);scroll-snap-align:start;text-decoration:none;transition:transform .3s ease}
 .rec:nth-child(odd){transform:rotate(-3deg)}.rec:nth-child(even){transform:rotate(2.5deg)}
 .rec:hover,.rec:focus-visible{transform:translateY(-16px) rotate(0)}
 .sleeve{position:relative;aspect-ratio:1}
@@ -165,7 +171,7 @@ pre.prompt{direction:ltr;text-align:left;white-space:pre-wrap;margin:0;backgroun
 .hdesc{color:var(--muted);max-width:560px;margin:14px auto 0}
 .r2{font-size:clamp(22px,3.4vw,40px);font-weight:800;line-height:1.35;margin-top:26px;text-transform:uppercase}
 .r3{font-size:clamp(14px,1.8vw,19px);color:#c9bfc5;line-height:1.9;margin-top:14px;text-transform:uppercase}
-.r2 a,.r3 a{text-decoration:none}.r2 a:hover,.r3 a:hover{color:var(--pink)}
+.r2 a,.r3 a{text-decoration:none}.r2 bdi,.r3 bdi,.head{overflow-wrap:anywhere}.r2 a:hover,.r3 a:hover{color:var(--pink)}
 .dot{color:var(--pink);margin:0 .4em}
 .more{color:var(--muted);font-family:var(--mono);font-size:12px;letter-spacing:.12em;margin-top:16px}
 .single{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:18px;padding:18px 20px;border-radius:18px;border:1px solid var(--line);background:var(--panel);text-decoration:none;transition:border-color .2s}
@@ -208,7 +214,11 @@ footer{border-top:1px solid var(--line);padding:36px 0 40px;color:var(--muted);f
 .linkbtn{font:inherit;background:none;border:0;color:inherit;cursor:pointer;padding:0;text-decoration:underline}
 
 /* mini player */
-.mini{position:fixed;z-index:40;inset-inline:10px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:780px;margin-inline:auto;display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:16px;background:rgba(18,14,19,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #2c252d;box-shadow:0 20px 50px rgba(0,0,0,.65);overflow:hidden}
+.a11yfab{position:fixed;z-index:41;inset-inline-start:12px;bottom:calc(80px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(18,14,19,.92);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.a11yfab:hover{border-color:var(--pink);color:var(--pink)}
+.a11yfab svg{width:18px;height:18px}
+.mini.tucked{transform:translateY(calc(100% + 16px))!important;opacity:0;pointer-events:none}
+.mini{transition:transform .35s ease,opacity .35s ease;position:fixed;z-index:40;inset-inline:10px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:780px;margin-inline:auto;display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:16px;background:rgba(18,14,19,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #2c252d;box-shadow:0 20px 50px rgba(0,0,0,.65);overflow:hidden}
 .mini.bump{animation:bump .4s ease}@keyframes bump{40%{transform:translateY(-4px)}}
 .mprog{position:absolute;inset-inline:0;top:0;height:2px}.mprog i{display:block;height:100%;width:0;background:var(--pink)}
 .mav{width:44px;height:44px;border-radius:8px;flex:none;overflow:hidden;background:var(--pink);display:grid;place-items:center;font-weight:800;font-size:14px}
@@ -258,7 +268,7 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 <section class="shell hero" aria-labelledby="h1">
 <p class="lab">Now playing · AI Music Artists Israel</p>
 <h1 id="h1">המוזיקה החדשה<br>של ישראל <span class="pk">נולדת כאן.</span></h1>
-<p class="lede">הבית של יוצרי המוזיקה עם AI בישראל. חדשות Suno כל שבוע, ארגז משאבים, ליינאפ של אמני הקהילה, ורדיו שלא נגמר.</p>
+<p class="lede">קהילת יוצרי הבינה המוזיקלית הגדולה בישראל.</p>
 <div class="wave" id="wave" aria-hidden="true" title="גל הקול הוא העמוד. לחצו כדי לקפוץ"></div>
 <div class="tl"><span id="clock">00:00</span><span><b id="sArt">100+</b> ARTISTS · <b id="sRes">41</b> RESOURCES · <b>LIVE</b></span><span>∞</span></div>
 <div class="transport">
@@ -272,8 +282,8 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 <!-- PULSE -->
 <section class="sec" id="pulse" aria-labelledby="pulseT"><div class="shell">
 <div class="sh">
-<div><p class="lab">PULSE · Tracklist · שבוע <span id="wk">--</span></p><h2 id="pulseT">חדשות Suno ועולם ה-AI,<br><span class="pk">כמו פלייליסט.</span></h2><p class="d">מה קרה, מה זה אומר לכם, ומה לנסות עכשיו. בעברית אנושית, כל שבוע.</p></div>
-<span style="display:flex;gap:18px;flex-wrap:wrap"><a class="mlink" href="./magazine/">למגזין PULSE ←</a><a class="mlink" href="./news/">לכל הארכיון ←</a></span>
+<div><p class="lab">PULSE · Tracklist · שבוע <span id="wk">--</span> · עודכן <span id="upd">--</span></p><h2 id="pulseT">חדשות Suno ועולם ה-AI,<br><span class="pk">כמו פלייליסט.</span></h2><p class="d">מה קרה, מה זה אומר לכם, ומה לנסות עכשיו. בעברית אנושית, כל שבוע.</p></div>
+<span style="display:flex;gap:18px;flex-wrap:wrap;align-items:center"><span class="ptr"><button type="button" id="puPrev" aria-label="העדכון הקודם"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 4v16L9 12zM5 4h2v16H5z"/></svg></button><span class="pos" id="puPos">1 / 8</span><button type="button" id="puNext" aria-label="העדכון הבא"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4v16l10-8zM17 4h2v16h-2z"/></svg></button></span><a class="mlink" href="./magazine/">למגזין PULSE ←</a><a class="mlink" href="./news/">לכל הארכיון ←</a></span>
 </div>
 <ol class="tracks" id="tracks" aria-live="polite"><li class="trk"><button type="button" disabled><span class="ic"></span><span class="no mono">01</span><span class="tt">טוענים את הטראקליסט…</span><span></span><span></span></button></li></ol>
 </div></section>
@@ -414,6 +424,7 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 </span>
 </div>
 
+<button class="a11yfab" type="button" id="a11yFab" aria-expanded="false" aria-controls="a11y" aria-label="נגישות"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="4.5" r="1.6"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5M9 21l3-6.5 3 6.5"/></svg><span>נגישות</span></button>
 <div id="a11y" hidden role="region" aria-label="התאמות נגישות">
 <button class="x" type="button" id="a11yClose" aria-label="סגירת תפריט נגישות">×</button>
 <h2>התאימו את האתר אליכם</h2>
@@ -464,8 +475,9 @@ function aApply(){var h=document.documentElement;h.classList.toggle('a11y-large'
 $$('[data-a]').forEach(function(b){b.setAttribute('aria-pressed',aS[b.dataset.a]?'true':'false')})}
 $$('[data-a]').forEach(function(b){b.onclick=function(){aS[b.dataset.a]=!aS[b.dataset.a];store(AKEY,aS);aApply()}});
 $('#a11yReset').onclick=function(){aS=Object.assign({},ADEF);try{localStorage.removeItem(AKEY)}catch(e){}aApply()};
-function a11yToggle(o){$('#a11y').hidden=!o;$('#a11yBtn').setAttribute('aria-expanded',o?'true':'false')}
-$('#a11yBtn').onclick=function(){a11yToggle($('#a11y').hidden)};$('#a11yClose').onclick=function(){a11yToggle(false);$('#a11yBtn').focus()};
+function a11yToggle(o){$('#a11y').hidden=!o;$('#a11yBtn').setAttribute('aria-expanded',o?'true':'false');var f=$('#a11yFab');if(f)f.setAttribute('aria-expanded',o?'true':'false')}
+$('#a11yBtn').onclick=function(){a11yToggle($('#a11y').hidden)};$('#a11yFab').onclick=function(){a11yToggle($('#a11y').hidden)};
+if('IntersectionObserver' in window){var heroEl=$('.hero'),miniEl=$('#mini');if(heroEl&&miniEl)new IntersectionObserver(function(en){miniEl.classList.toggle('tucked',en[0].isIntersecting)},{threshold:.12}).observe(heroEl)}$('#a11yClose').onclick=function(){a11yToggle(false);$('#a11yBtn').focus()};
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('#a11y').hidden){a11yToggle(false);$('#a11yBtn').focus()}});
 aApply();
 
@@ -536,20 +548,29 @@ if(it.url){var so=el('a','','למקור ↗');so.href=safe(it.url);so.target='_b
 body.append(acts);li.append(b,body);tracks.append(li);
 b.onclick=function(){openTrack(i,true)}});
 openTrack(0,false)}
+var curTrack=0;
+function puPos(i,n){var p=$('#puPos');if(p)p.textContent=(i+1)+' / '+n}
 function openTrack(i,user){var lis=$$('.trk',tracks),target=lis[i],was=target&&target.classList.contains('open');
 lis.forEach(function(li){li.classList.remove('open');$('button',li).setAttribute('aria-expanded','false');$('.body',li).hidden=true;$('.ic',li).innerHTML=PLAY});
 if(!target||(user&&was))return;
 target.classList.add('open');$('button',target).setAttribute('aria-expanded','true');$('.body',target).hidden=false;$('.ic',target).innerHTML=EQ;
 var bar=$('.prog i',target),s=secs((NEWS.length? NEWS:FALLBACK )[i]);bar.style.transition='none';bar.style.width='0';void bar.offsetWidth;
 if(calm())bar.style.width='100%';else{bar.style.transition='width '+s+'s linear';bar.style.width='100%'}
+curTrack=i;puPos(i,lis.length);
 if(user)track('news_play',{position:i+1})}
-getJSON('/api/public/content?type=news&limit=8',{items:[]}).then(function(d){NEWS=((d||{}).items||[]).filter(function(x){return x&&x.title});renderNews(NEWS.length? NEWS:FALLBACK )});
+function trackStep(d){var lis=$$('.trk',tracks);if(!lis.length)return;openTrack((curTrack+d+lis.length)%lis.length,true);var t=lis[curTrack];if(t&&t.scrollIntoView)t.scrollIntoView({block:'nearest',behavior:calm()?'auto':'smooth'})}
+$('#puPrev').onclick=function(){trackStep(-1)};$('#puNext').onclick=function(){trackStep(1)}
+getJSON('/api/public/content?type=news&limit=8',{items:[]}).then(function(d){NEWS=((d||{}).items||[]).filter(function(x){return x&&x.title});
+NEWS.sort(function(a,b){return String(b.publishedAt||'').localeCompare(String(a.publishedAt||''))});
+var u=$('#upd');if(u)u.textContent=fmt((NEWS[0]||{}).publishedAt)||'--';
+renderNews(NEWS.length? NEWS:FALLBACK )});
 getJSON('./content/resources.json',null).then(function(d){var l=Array.isArray(d)?d:(d&&d.items);if(l&&l.length){var a=$('#sRes'),b=$('#nRes');if(a)a.textContent=l.length;if(b)b.textContent=l.length}});
 
 /* crate arrows */
 var crate=$('#crateRow');
-$('#crFwd').onclick=function(){crate.scrollBy({left:(getComputedStyle(crate).direction==='rtl'?-1:1)*280,behavior:calm()?'auto':'smooth'})};
-$('#crBack').onclick=function(){crate.scrollBy({left:(getComputedStyle(crate).direction==='rtl'?1:-1)*280,behavior:calm()?'auto':'smooth'})};
+function cratePitch(){var r=crate.querySelector('.rec');return r?r.getBoundingClientRect().width+26:280}
+$('#crFwd').onclick=function(){crate.scrollBy({left:(getComputedStyle(crate).direction==='rtl'?-1:1)*cratePitch(),behavior:calm()?'auto':'smooth'})};
+$('#crBack').onclick=function(){crate.scrollBy({left:(getComputedStyle(crate).direction==='rtl'?1:-1)*cratePitch(),behavior:calm()?'auto':'smooth'})};
 
 /* idea machine + daily drop content */
 var G=['Mizrahi pop','dark synthwave','Israeli indie rock','psytrance','lo-fi hip hop','cinematic ballad','Yemenite funk','emo trap','acoustic folk','disco house','symphonic metal','Mediterranean reggaeton'],

@@ -1,0 +1,69 @@
+/* AIMA bridge (2026-12): brings the music-app dark language to pages built on the
+   old Vite bundle (assets/index-*.css) and to guides.html. Must load LAST so its
+   custom properties win over both the bundle :root and guides.html inline styles. */
+:root{
+  --paper:#0a080c;
+  --ink:#f6f1f4;
+  --pink:#ff2e88;
+  --acid:#ff2e88;
+  --violet:#b79cff;
+  --blue:#7fd4ff;
+  --line:rgba(246,241,244,.16);
+}
+/* keep the bundle's high-contrast a11y mode meaningful on the dark palette */
+.a11y-contrast{--paper:#000;--ink:#fff;--pink:#ff5fa8;--acid:#ff5fa8}
+
+/* guides.html content (standalone page with hardcoded light palette) */
+.card{background:#16101a;border-color:#2c252d}
+.notice,blockquote{background:#16101a}
+section.guide{border-top-color:#221e24}
+.tag,.source{color:#9e959b}
+a{color:inherit}
+.button{background:var(--pink);color:#fff}
+/* bundle components with hardcoded light surfaces */
+.cookie-banner{background:#16101a;border-color:rgba(246,241,244,.25)}
+.cookie-copy p{color:#b7adb3}
+.cookie-actions button{border-color:rgba(246,241,244,.35);color:#f6f1f4}
+.cookie-actions .cookie-accept{background:var(--pink);border-color:var(--pink);color:#fff}
+.sound-card{background:rgba(22,16,26,.92);border-color:rgba(246,241,244,.18)}
+.admin-stats article,.content-form,.content-list{background:#16101a}
+.article-hero{background:#120e13;border-bottom-color:rgba(246,241,244,.2)}
+/* the bundle's light-pink "contrast" sections keep dark text on the dark site */
+.prompt-builder,.manifesto,.spotlight-section,.resource-card.featured,.radio-support-card,.pulse-impact,.feature-story-card,.article-cta,.channel-card.pink{--ink:#10100f;--line:#10100f24;color:var(--ink)}
+/* bundle page headlines overflowed on phone widths */
+@media(max-width:700px){
+h1{font-size:clamp(32px,10.5vw,60px)!important;letter-spacing:-.03em}
+.builder-intro h2{font-size:32px!important}
+}
+/* labeled accessibility FAB + panel on the magazine-style pages (same classes as aima-app) */
+.a11yfab{position:fixed;z-index:60;inset-inline-start:12px;bottom:calc(18px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(18,14,19,.94);color:#f6f1f4;font:inherit;font-size:14px;font-weight:600;cursor:pointer;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.a11yfab:hover{border-color:#ff2e88;color:#ff2e88}
+.a11yfab svg{width:18px;height:18px}
+#a11y{position:fixed;z-index:61;inset-inline-end:16px;bottom:calc(76px + env(safe-area-inset-bottom));width:min(330px,calc(100vw - 32px));background:#0f0b10;border:1px solid #ff2e88;border-radius:18px;padding:18px;box-shadow:0 20px 60px rgba(0,0,0,.7);color:#f6f1f4}
+#a11y h2{font-size:20px;margin:0 0 12px}
+#a11y .aopts{display:grid;gap:8px;margin-bottom:12px}
+#a11y .aopts button{font:inherit;font-weight:600;text-align:start;min-height:46px;border:1px solid rgba(246,241,244,.2);border-radius:12px;background:#000;color:#fff;cursor:pointer;padding:0 14px}
+#a11y .aopts button[aria-pressed="true"]{border-color:#ff2e88;background:#ff2e88}
+#a11y .x{position:absolute;top:8px;inset-inline-end:12px;background:none;border:0;color:#fff;font-size:24px;cursor:pointer}
+html.a11y-large body{font-size:20px}
+html.a11y-links a{text-decoration:underline!important;text-underline-offset:4px}
+html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+/* prominent "אמן החודש" badge on the current feature */
+.aima-aotm .artist-feature:first-of-type>div::before{content:"★ אמן החודש";display:inline-block;background:linear-gradient(135deg,#ff2e88,#ff5aa5);color:#fff;font-weight:800;font-size:18px;padding:10px 22px;border-radius:999px;margin-bottom:16px;box-shadow:0 10px 40px rgba(255,46,136,.5);letter-spacing:.02em}
+.aima-aotm .artist-feature:first-of-type .eyebrow{font-size:16px!important;font-weight:700}
+/* tips/lior page: inline hardcoded light components */
+.tips-nav a{background:#1a141b;border-color:rgba(246,241,244,.22);color:#f6f1f4}
+.tips-nav a:hover{border-color:#ff2e88;color:#ff2e88}
+.tip-chapter{background:#171219;border-color:rgba(246,241,244,.14);color:#f6f1f4}
+.tip-sources{background:#171219;color:#e8e2e6}
+.tips-updated,.tips-hero-figure figcaption{color:#b7adb2}
+/* promotion page: inline hardcoded light components */
+.pg-credit,.pg-card,.pg-chapter,.pg-sources,.tips-hero-figure{background:#171219;border-color:rgba(246,241,244,.14);color:#f6f1f4}
+.pg-card:hover{border-color:#ff2e88}
+.pg-steps li,.pg-term{background:#1e1820;color:#f6f1f4}
+.pg-callout.gold{background:#2a2410;border-color:#8a7a2a;color:#f0eac0}
+.pg-callout.warn{background:#2b1018;border-color:#a03a58;color:#ffd3de}
+.pg-callout.info{background:#0f1f28;border-color:#3a7a99;color:#cfeaf8}
+.pg-badge.exp{background:#3a2f10;color:#ffd970}
+.pg-badge.un{background:#221c24;color:#b7adb2}
+.copy-btn{background:#2a222c;color:#f6f1f4}

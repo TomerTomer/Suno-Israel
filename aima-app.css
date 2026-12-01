@@ -55,7 +55,12 @@ h2{font-size:clamp(28px,4.4vw,50px);line-height:1.05;margin:0;font-weight:800;le
 .tracks{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .sidehead{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--pink);padding:30px 10px 10px;border-bottom:1px solid var(--line)}
 .trk{border-bottom:1px solid var(--line);transition:background .2s}
-.trk>button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:26px 44px 1fr auto auto;gap:14px;align-items:center;width:100%;padding:16px 10px;cursor:pointer;border-radius:14px}
+.trk>button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:26px 44px 1fr auto auto auto;gap:14px;align-items:center;width:100%;padding:16px 10px;cursor:pointer;border-radius:14px}
+.trk>button::after{content:"+ פתיחה";font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--pink);border:1px solid rgba(255,46,136,.55);border-radius:999px;padding:5px 11px;white-space:nowrap}
+.trk.open>button::after{content:"− סגירה";color:var(--muted);border-color:var(--line)}
+@media(max-width:640px){.trk .tm{display:none}.trk>button{gap:10px;padding:14px 6px}}
+.taphint{margin:12px 0 0;font-size:14px;color:var(--muted)}
+.taphint b{color:var(--pink)}
 .trk>button:focus-visible{outline:2px solid var(--pink)}
 .trk .ic{color:var(--muted);display:grid;place-items:center}.trk .ic svg{width:16px;height:16px}
 .trk .no{color:var(--muted);font-family:var(--mono);font-size:15px}
@@ -147,3 +152,10 @@ html.a11y-links a{text-decoration:underline!important;text-underline-offset:4px}
 html.a11y-contrast{--bg:#000;--panel:#000;--panel2:#000;--muted:#fff;--line:#fff}
 html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* floating accessibility button + mini player tuck */
+.a11yfab{position:fixed;z-index:41;inset-inline-start:12px;bottom:calc(80px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(18,14,19,.92);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.a11yfab:hover{border-color:var(--pink);color:var(--pink)}
+.a11yfab svg{width:18px;height:18px}
+.mini{transition:transform .35s ease,opacity .35s ease}
+.mini.tucked{transform:translateY(calc(100% + 16px));opacity:0;pointer-events:none}

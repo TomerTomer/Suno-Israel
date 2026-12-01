@@ -51,6 +51,7 @@ document.body.insertAdjacentHTML('beforeend',
 '</div><div class="fb"><span>© 2026 A.I.M.A · נבנה באהבה לקהילת המוזיקה החדשה בישראל</span><span>מייסד הקהילה: תומר יאיר</span><a href="mailto:tomeryairz1@gmail.com">יצירת קשר</a><a href="'+R+'privacy/">פרטיות ועוגיות</a><a href="'+R+'accessibility/">הצהרת נגישות</a><button class="linkbtn" type="button" id="pref">העדפות פרטיות</button></div></div></footer>'+
 '<div class="mini" id="mini" role="region" aria-label="נגן אמנים"><span class="mprog" aria-hidden="true"><i id="mprog"></i></span><span class="mav" id="mav" aria-hidden="true">♪</span><span class="mmeta"><small>NOW PLAYING · מהליינאפ</small><b id="mname">A.I.M.A</b><span id="msub">טוענים אמנים…</span></span><span class="ctrls">'+
 '<button class="mbtn hide-s" type="button" id="mPrev" aria-label="האמן הקודם">'+I.prev+'</button><a class="mbtn go" id="mGo" href="'+R+'artists/" target="_blank" rel="noreferrer" aria-label="להאזנה">'+ A.PLAY +'</a><button class="mbtn" type="button" id="mNext" aria-label="אמן הבא">'+I.next+'</button><a class="mbtn hide-s" href="'+R+'#mood" aria-label="מה בא לי היום">'+I.knob+'</a><button class="mbtn" type="button" id="a11yBtn" aria-expanded="false" aria-controls="a11y" aria-label="נגישות">'+I.a11y+'</button></span></div>'+
+'<button class="a11yfab" type="button" id="a11yFab" aria-expanded="false" aria-controls="a11y">'+I.a11y+'<span>נגישות</span></button>'+
 '<div id="a11y" hidden role="region" aria-label="התאמות נגישות"><button class="x" type="button" id="a11yClose" aria-label="סגירת תפריט נגישות">×</button><h2>התאימו את האתר אליכם</h2><div class="aopts"><button type="button" data-a="largeText" aria-pressed="false">A+ טקסט מוגדל</button><button type="button" data-a="contrast" aria-pressed="false">◐ ניגודיות גבוהה</button><button type="button" data-a="links" aria-pressed="false">_ הדגשת קישורים</button><button type="button" data-a="motion" aria-pressed="false">Ⅱ עצירת אנימציות</button></div><button class="linkbtn" type="button" id="a11yReset">איפוס התאמות</button> · <a href="'+R+'accessibility/">הצהרת הנגישות</a></div>'+
 '<div id="cb" role="dialog" aria-label="העדפות פרטיות"><p>אפשר להפעיל סטטיסטיקה אנונימית כדי שנבין מה לשפר. בלי הסכמה לא נטען שום כלי מעקב. <a href="'+R+'privacy/">פרטים</a></p><button class="btn sm" type="button" id="yes">מאשר/ת</button><button class="btn line sm" type="button" id="no">לא, תודה</button></div>');
 
@@ -69,8 +70,8 @@ function aApply(){var h=document.documentElement;h.classList.toggle('a11y-large'
 $$('[data-a]').forEach(function(b){b.setAttribute('aria-pressed',aS[b.dataset.a]?'true':'false')})}
 $$('[data-a]').forEach(function(b){b.onclick=function(){aS[b.dataset.a]=!aS[b.dataset.a];A.store(AKEY,aS);aApply()}});
 $('#a11yReset').onclick=function(){aS=Object.assign({},ADEF);try{localStorage.removeItem(AKEY)}catch(e){}aApply()};
-function a11yToggle(o){$('#a11y').hidden=!o;$('#a11yBtn').setAttribute('aria-expanded',o?'true':'false')}
-$('#a11yBtn').onclick=function(){a11yToggle($('#a11y').hidden)};$('#a11yClose').onclick=function(){a11yToggle(false);$('#a11yBtn').focus()};
+function a11yToggle(o){$('#a11y').hidden=!o;$('#a11yBtn').setAttribute('aria-expanded',o?'true':'false');var f=$('#a11yFab');if(f)f.setAttribute('aria-expanded',o?'true':'false')}
+$('#a11yBtn').onclick=function(){a11yToggle($('#a11y').hidden)};$('#a11yFab').onclick=function(){a11yToggle($('#a11y').hidden)};$('#a11yClose').onclick=function(){a11yToggle(false);$('#a11yBtn').focus()};
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('#a11y').hidden){a11yToggle(false);$('#a11yBtn').focus()}});
 aApply();
 
@@ -82,6 +83,9 @@ A.play=function(a){if(!a)return;Q.splice(qi+1,0,a);qi=Q.length>1?qi+1:0;A.setNow
 function step(d){if(!Q.length)return;qi=(qi+d+Q.length)%Q.length;A.setNow(Q[qi]);A.track('artist_skip')}
 $('#mNext').onclick=function(){step(1)};$('#mPrev').onclick=function(){step(-1)};
 A.loadArtists().then(function(d){Q=A.shuffle(d.art.filter(function(x){return A.artLink(x)!=='#'}));var m=d.ov.monthlyArtist;if(m&& m.name )Q.unshift({name: m.name ,genres:m.genre,href:m.href});if(!nowSet&&Q.length){qi=0;A.setNow(Q[0])}});
+/* one play control in view: tuck the mini player while the homepage hero transport is visible */
+var heroEl=document.querySelector('.hero');
+if(heroEl&&'IntersectionObserver' in window){var miniEl=$('#mini');new IntersectionObserver(function(en){miniEl.classList.toggle('tucked',en[0].isIntersecting)},{threshold:.12}).observe(heroEl)}
 var tk=false;function prog(){tk=false;var max=document.documentElement.scrollHeight-innerHeight,p=max>0?Math.min(1,Math.max(0,scrollY/max)):0;$('#mprog').style.width=(p*100).toFixed(1)+'%'}
 addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(prog)}},{passive:true});prog();
 })();
