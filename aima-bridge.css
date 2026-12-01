@@ -67,3 +67,12 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 .pg-badge.exp{background:#3a2f10;color:#ffd970}
 .pg-badge.un{background:#221c24;color:#b7adb2}
 .copy-btn{background:#2a222c;color:#f6f1f4}
+/* one accessibility button only: hide the old bundle dock when the new labeled button is present */
+body:has(#a11yFab) .utility-dock{display:none!important}
+.ev-note{color:#b7adb2;margin:10px 0 0}
+/* magazine: new dark header on top, magazine body untouched */
+.mag-page .site-header{background:#0a080c;margin:0;width:100%;max-width:none;padding-inline:max(14px,calc((100% - 1180px)/2));border-bottom:1px solid rgba(246,241,244,.14)}
+.mag-page .site-header .brand-name,.mag-page .site-header .brand-name+*{color:#f6f1f4}
+.mag-page .site-header .header-cta,.mag-page .site-header .button{background:#ff2e88;color:#fff;border-color:#ff2e88}
+.mag-page .main-nav{background:#0a080c}
+.mag-page .mobile-nav{background:#0a080c;color:#f6f1f4}
