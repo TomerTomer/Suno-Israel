@@ -262,7 +262,7 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 }
 .stl i{font-style:normal;white-space:nowrap}.stl{text-align:center;line-height:1.7}
 </style>
-<link rel="stylesheet" href="./aima-radio.css?v=2">
+<link rel="stylesheet" href="./aima-radio.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">דלג לתוכן המרכזי</a>
@@ -285,21 +285,13 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 <div class="wave" id="wave" aria-hidden="true" title="גל הקול הוא העמוד. לחצו כדי לקפוץ"></div>
 <div class="tl"><span id="clock">00:00</span><span class="stl"><i><b id="sArt">100+</b> ARTISTS</i> · <i><b>8,000+</b> MEMBERS</i> · <i><b id="sRes">41</b> RESOURCES</i> · <i><b>LIVE</b></i></span><span>∞</span></div>
 <div class="transport">
-<button class="tbtn" type="button" id="heroPrev" aria-label="האמן הקודם"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 4v16L9 12zM5 4h2v16H5z"/></svg></button>
-<button class="playbig" type="button" id="heroPlay" aria-pressed="false" aria-label="נגן את רדיו ZIK.AIR"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
-<button class="tbtn" type="button" id="heroNext" aria-label="אמן הבא"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4v16l10-8zM17 4h2v16h-2z"/></svg></button>
+<button class="tbtn" type="button" id="heroPrev" aria-label="האמן הקודם" hidden></button>
+<button class="playbig" type="button" id="heroPlay" aria-pressed="false" aria-label="נגן את MUzik Radio"><svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<button class="tbtn" type="button" id="heroNext" aria-label="אמן הבא" hidden></button>
 </div>
-<p class="hint">Play מנגן את רדיו ZIK.AIR · Next מגריל לכם אמן לנגן</p>
-</section>
-
-<!-- RADIO -->
-<section class="sec radio" id="radio" aria-labelledby="radioT"><div class="shell">
-<div class="radio-card">
 <audio id="zikair-audio" preload="none"></audio>
-<button class="radio-btn" type="button" id="zikair-play" aria-pressed="false" aria-label="נגן את רדיו ZIK.AIR"><svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
-<div class="radio-info"><p class="lab" id="radioT">ON AIR · רדיו חי של מוזיקת AI</p><p class="radio-now" id="zikair-now-text" dir="auto" aria-live="off">ZIK.AIR רדיו חי</p><p class="radio-msg" id="zikair-msg" role="status"></p></div>
-<p class="radio-credit">מופעל על ידי <a href="https://zikairadio.com" target="_blank" rel="noopener">ZIK.AIR</a></p>
-</div></div></section>
+<div class="radio-hero"><p class="radio-lab"><i class="dot" aria-hidden="true"></i><span id="zikair-state">MUzik Radio · Fresh MUzik</span></p><p class="radio-now" id="zikair-now-text" dir="auto">Fresh MUzik</p><p class="radio-msg" id="zikair-msg" role="status"></p><p class="radio-credit">מופעל על ידי <a href="https://zikairadio.com" target="_blank" rel="noopener">ZIK.AIR</a></p></div>
+</section>
 
 <!-- PULSE -->
 <section class="sec" id="pulse" aria-labelledby="pulseT"><div class="shell">
@@ -361,6 +353,14 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 </div>
 </div></section>
 
+<!-- FIND -->
+<section class="sec" id="find" aria-labelledby="findT"><div class="shell">
+<div class="sh"><div><p class="lab">Find an artist · חיפוש אמנים</p><h2 id="findT">מצאו <span class="pk">אמן להאזין לו.</span></h2><p class="d">חפשו לפי שם או ז׳אנר, או תנו לנו להפתיע אתכם.</p></div></div>
+<form class="find-box" id="findForm" role="search" onsubmit="return false"><input id="findQ" type="search" placeholder="חיפוש אמן או ז׳אנר" aria-label="חיפוש אמן או ז׳אנר" autocomplete="off"><button class="btn line" type="button" id="findRand">אמן אקראי</button></form>
+<ul class="find-res" id="findRes" aria-live="polite"></ul>
+<p class="find-more"><a class="btn sm" href="./artists/">לכל האמנים ←</a></p>
+</div></section>
+
 <!-- LINEUP -->
 <section class="sec" id="lineup" aria-labelledby="lineT"><div class="shell">
 <div class="sh"><div><p class="lab">The lineup · אמני הקהילה</p><h2 id="lineT" class="vh-title">הליינאפ <span class="pk">של הקהילה.</span></h2></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn line sm" type="button" id="reshuffle">↻ ליינאפ חדש</button><a class="btn sm" href="./artists/">לכל האמנים ←</a></div></div>
@@ -386,7 +386,7 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 <div class="mixer">
 <a class="ch" href="https://chat.whatsapp.com/Fszh7OgvNE082s4bOLvMuI?s=sh&p=i&iam=2" target="_blank" rel="noreferrer"><span class="n">CH 1</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:30%" aria-hidden="true"><b></b></span><span class="t">WhatsApp</span><small>צ'אט חי, שאלות ושיתופי פעולה</small></a>
 <a class="ch" href="https://www.facebook.com/groups/1601365750504814" target="_blank" rel="noreferrer"><span class="n">CH 2</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:22%" aria-hidden="true"><b></b></span><span class="t">Facebook</span><small>יצירות, ביקורת ומדריכים</small></a>
-<a class="ch" href="https://zikairadio.com/" target="_blank" rel="noreferrer"><span class="n">CH 3</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:45%" aria-hidden="true"><b></b></span><span class="t">רדיו ZIK</span><small>מוזיקה של יוצרים ישראלים, 24/7</small></a>
+<a class="ch" href="https://zikairadio.com/" target="_blank" rel="noreferrer"><span class="n">CH 3</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:45%" aria-hidden="true"><b></b></span><span class="t">MUzik Radio</span><small>מוזיקה של יוצרים ישראלים, 24/7</small></a>
 <a class="ch" href="./radio/"><span class="n">CH 4</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:60%" aria-hidden="true"><b></b></span><span class="t">106FM</span><small>ארכיון התוכניות והראיונות</small></a>
 <a class="ch" href="./events/"><span class="n">CH 5</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:38%" aria-hidden="true"><b></b></span><span class="t">אירועים</span><small>לייבים, מפגשים ותוכניות</small></a>
 <a class="ch master" href="https://links.payboxapp.com/W1pcrEOf5Zb" target="_blank" rel="noreferrer"><span class="n">MASTER</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:18%" aria-hidden="true"><b></b></span><span class="t">תמיכה בקהילה</span><small>PayBox, כדי שנמשיך לנגן</small></a>
@@ -426,7 +426,7 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 <div class="liner">
 <div><h4>LINER NOTES</h4><a href="./story/">הסיפורים מאחורי האמנים</a><a href="./artists/">אינדקס האמנים</a><a href="./news/">ארכיון PULSE</a></div>
 <div><h4>LEARN</h4><a href="./guides.html">מדריכים</a><a href="./prompts/">Prompt Lab</a><a href="./resources/">ספריית משאבים</a><a href="./tips/">הטיפים</a></div>
-<div><h4>LISTEN</h4><a href="https://zikairadio.com/" target="_blank" rel="noreferrer">רדיו ZIK</a><a href="./radio/">106FM</a><a href="https://open.spotify.com/playlist/4gUqKPnJOkbHm9edItaR88" target="_blank" rel="noreferrer">Spotify</a></div>
+<div><h4>LISTEN</h4><a href="https://zikairadio.com/" target="_blank" rel="noreferrer">MUzik Radio</a><a href="./radio/">106FM</a><a href="https://open.spotify.com/playlist/4gUqKPnJOkbHm9edItaR88" target="_blank" rel="noreferrer">Spotify</a></div>
 <div><h4>CREATORS</h4><a href="https://forms.gle/3c4haMHFHPCWfAP59" target="_blank" rel="noreferrer">מאסטרינג</a><a href="./photo-update/">עדכון תמונת אמן</a><a href="https://links.payboxapp.com/W1pcrEOf5Zb" target="_blank" rel="noreferrer">תמיכה בקהילה</a></div>
 </div>
 <div class="fb"><span>© 2026 A.I.M.A · נבנה באהבה לקהילת המוזיקה החדשה בישראל</span><span>מייסד הקהילה: תומר יאיר</span><a href="mailto:tomeryairz1@gmail.com">יצירת קשר</a><a href="./privacy/">פרטיות ועוגיות</a><a href="./accessibility/">הצהרת נגישות</a><button class="linkbtn" type="button" id="pref">העדפות פרטיות</button></div>
@@ -609,7 +609,7 @@ var GUIDES=[['#start','המסלול הראשון: מרעיון לשיר'],['#heb
 var MOODS=[
 {k:'ליצור',go:function(){var i=idea();return{lab:'Idea machine',h:i.theme,p:i.prompt,ltr:1,copy:i.theme+'\n'+i.prompt,cta:'ל-Prompt Lab ←',href:'./prompts/',again:1}}},
 {k:'להכיר אמן',go:function(){var c=cands();if(!c.length)return{lab:'הליינאפ',h:'אינדקס האמנים',p:'מעל 100 יוצרים מחכים לכם.',cta:'לאינדקס ←',href:'./artists/'};var a=rnd(c);setNow(a);return{lab:'מהליינאפ · עכשיו גם בנגן למטה',h: a.name ,p:(a.genres?String(a.genres).replace(/,\s*$/,'')+'. ':'')+'תנו האזנה אחת, ואם אהבתם, תפרגנו.',cta:'להאזנה ↗',href:artLink(a),ext:1,again:1}}},
-{k:'להאזין',go:function(){return SINGLE?{lab:'Single of the week',h:(SINGLE.title?SINGLE.title+' · ':'')+(SINGLE.artist||''),p:SINGLE.description||'השיר שהקהילה בחרה השבוע.',cta:'▶ לשיר השבוע ↗',href:safe(SINGLE.href),ext:1,cta2:{t:'רדיו ZIK ↗',href:ZIK}}:{lab:'On air',h:'רדיו ZIK בשידור',p:'מוזיקה של יוצרים ישראלים, 24/7 .',cta:'▶ להאזנה ↗',href:ZIK,ext:1}}},
+{k:'להאזין',go:function(){return SINGLE?{lab:'Single of the week',h:(SINGLE.title?SINGLE.title+' · ':'')+(SINGLE.artist||''),p:SINGLE.description||'השיר שהקהילה בחרה השבוע.',cta:'▶ לשיר השבוע ↗',href:safe(SINGLE.href),ext:1,cta2:{t:'MUzik Radio ↗',href:ZIK}}:{lab:'On air',h:'רדיו ZIK בשידור',p:'מוזיקה של יוצרים ישראלים, 24/7 .',cta:'▶ להאזנה ↗',href:ZIK,ext:1}}},
 {k:'ללמוד',go:function(){var g=rnd(GUIDES);return{lab:'From the crate',h:g[1],p:'חמש דקות קריאה, ואתם יוצרים אחרת.',cta:'לשלוף את התקליט ←',href:'./guides.html'+g[0],again:1}}},
 {k:'לדבר',go:function(){return{lab:'The mixer',h:'הקהילה מחכה לכם',p:'שאלה, שיר חדש או סתם להגיד היי. מישהו כבר שם.',cta:'WhatsApp ↗',href:WA,ext:1,cta2:{t:'Facebook ↗',href:FB}}}},
 {k:'הפתעה',go:function(){var j=Math.random()*5|0,r=MOODS[j].go();r.lab='הפתעה ← '+MOODS[j].k;r.again=1;return r}}
@@ -656,6 +656,7 @@ fetch('/api/public/subscribe',{method:'POST',headers:{'content-type':'applicatio
 .catch(function(){msg.textContent='אין חיבור כרגע, נסו שוב.';sb.disabled=false})});
 })();
 </script>
-<script src="./aima-radio.js?v=2" defer></script>
+<script src="./aima-radio.js?v=4" defer></script>
+<script src="./aima-find.js?v=1" defer></script>
 </body>
 </html>

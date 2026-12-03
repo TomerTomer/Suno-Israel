@@ -1,0 +1,40 @@
+/* EN home in the same dark/pink music-app look as the Hebrew home */
+html,body{background:#070608!important;color:#f6f1f4!important;font-family:Rubik,system-ui,sans-serif!important}
+body{--paper:#070608;--ink:#f6f1f4;--line:#221e24}
+h1,h2,h3,h4{font-family:Rubik,system-ui,sans-serif!important;color:#f6f1f4}
+h1 em,h2 em,.eyebrow,.kicker{color:#ff2e88!important;font-style:normal}
+.kicker span{background:#ff2e88!important}
+.eyebrow,.kicker{font-family:"JetBrains Mono",ui-monospace,monospace;letter-spacing:.2em;font-size:12px}
+.site-header{background:rgba(7,6,8,.92)!important;border-bottom:1px solid #221e24}
+.site-header a,.main-nav a,.mobile-nav a{color:#f6f1f4!important}
+.main-nav a.active,.mobile-nav a.active{color:#ff2e88!important;border-color:#ff2e88!important}
+.mobile-nav{background:#0b090c!important}
+.header-cta,.button.primary,.button.r2-radio,.r2-btn,a.r2-btn{background:#ff2e88!important;color:#fff!important;border:0!important;box-shadow:none!important}
+.button.ghost,.lang-toggle{background:transparent!important;color:#f6f1f4!important;border:1px solid #3a313b!important}
+.hero.shell{background:radial-gradient(900px 420px at 80% -10%,rgba(255,46,136,.28),transparent 60%),#0b090c!important;border:1px solid #221e24;border-radius:28px;box-shadow:none!important}
+.hero.shell *{color:inherit}.hero .hero-lede,.hero .en-note{color:#b7adb3!important}.hero h1 em{color:#ff2e88!important}
+.r2-tile,.r2-card,.r2-art,.r2-track>*{background:#120e13!important;background-image:none!important;color:#f6f1f4!important;border:1px solid #221e24!important;box-shadow:none!important}
+.r2-tile h3{color:#f6f1f4!important}.r2-tile p{color:#9e959b!important}
+.r2-tile .go{color:#ff2e88!important}.r2-tile .n{color:#9e959b!important}
+.r2-tile .ic{background:rgba(255,46,136,.16)!important;color:#ff2e88!important}
+.r2-tile:hover{border-color:#ff2e88!important}
+.r2-dest>h2,.r2-journey>h2,.r2-artists h2{color:#f6f1f4!important}
+.r2-dest>h2 small,.r2-journey p{color:#9e959b!important}
+.manifesto,.shell.manifesto{background:#120e13!important;border:1px solid #221e24!important;color:#f6f1f4!important;--ink:#f6f1f4!important}
+.manifesto *{color:#f6f1f4}.manifesto-line{background:transparent!important;color:#f6f1f4!important}.manifesto-line em,.manifesto .pk,.manifesto-line span{color:#ff2e88!important}
+.aima-join{background:#1a0d15!important;border:1px solid #ff2e88!important;color:#f6f1f4!important}
+.aima-join a{background:#ff2e88!important;color:#fff!important}
+.aima-guide-start,.community-app-strip,.feature-story-card{background:#120e13!important;color:#f6f1f4!important;border:1px solid #221e24!important;--ink:#f6f1f4!important}
+.aima-guide-start *,.community-app-strip *,.feature-story-card *{color:#f6f1f4}
+.aima-guide-start a,.community-app-links a{background:#ff2e88!important;color:#fff!important;border:0!important}
+.r2-journey-row a{background:#120e13!important;color:#f6f1f4!important;border:1px solid #221e24!important}
+.r2-journey-row a:hover{border-color:#ff2e88!important}
+.en-foot,.en-foot a{color:#9e959b!important}.en-contact:hover{background:#ff2e88!important;color:#fff!important}
+.r2-progress{background:linear-gradient(90deg,#ff2e88,#b79cff)!important}
+:root,html.r2,body{--r2-lime:#ff2e88;--r2-mint:#ff8fc2;--r2-vio:#4a1030;--r2-pink:#ff2e88;--r2-ink:#0b090c;--r2-ink2:#120e13;--r2-cream:#f6f1f4}
+.hero.shell{background:radial-gradient(900px 420px at 80% -10%,rgba(255,46,136,.22),transparent 60%),#0b090c!important}
+.hero.shell:before,.hero.shell:after{opacity:.18!important}
+.r2-tile{--c:#ff2e88!important}
+.r2-tile:before,.r2-tile:after{background:none!important;background-image:none!important}
+.button.primary{color:#fff!important}
+.hero h1 em{background:linear-gradient(100deg,#ff2e88,#ff8fc2)!important;-webkit-background-clip:text;background-clip:text}

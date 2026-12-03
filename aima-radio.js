@@ -2,22 +2,23 @@
 'use strict';
 var STREAM='https://stream.zikairadio.com/zikair.mp3?src=aimawebsite';
 var NOW_URL='https://live.zikairadio.com/now-playing.json';
-var audio=document.getElementById('zikair-audio'),btn=document.getElementById('zikair-play'),
+var audio=document.getElementById('zikair-audio'),btn=document.getElementById('heroPlay'),
 nowEl=document.getElementById('zikair-now-text'),msg=document.getElementById('zikair-msg');
 if(!audio||!btn)return;
 var nowData=null,pollTimer=null,renderTimer=null,lastTry=0;
 function setMsg(t){msg.textContent=t||'';}
-function stop(){audio.pause();audio.removeAttribute('src');audio.load();btn.setAttribute('aria-pressed','false');btn.setAttribute('aria-label','נגן את רדיו ZIK.AIR');}
+var stateEl=document.getElementById('zikair-state');function setOn(on){document.body.classList.toggle('radio-on',on);if(stateEl)stateEl.textContent=on?'MUzik Radio · בשידור חי':'MUzik Radio · Fresh MUzik';}
+function stop(){audio.pause();audio.removeAttribute('src');audio.load();btn.setAttribute('aria-pressed','false');btn.setAttribute('aria-label','נגן את MUzik Radio');setOn(false);}
 function start(){
  var now=Date.now();
- if(lastTry&&now-lastTry<60000&&btn.dataset.failed==='1'){setMsg('ZIK.AIR לא זמין כאן כרגע. אפשר להאזין ישירות ב-zikairadio.com');return;}
+ if(lastTry&&now-lastTry<60000&&btn.dataset.failed==='1'){setMsg('MUzik Radio לא זמין כאן כרגע. אפשר להאזין ישירות ב-zikairadio.com');return;}
  lastTry=now;setMsg('מתחבר…');
  audio.src=STREAM;audio.load();
  var p=audio.play();
- btn.setAttribute('aria-pressed','true');btn.setAttribute('aria-label','עצור את רדיו ZIK.AIR');
+ btn.setAttribute('aria-pressed','true');btn.setAttribute('aria-label','עצור את MUzik Radio');setOn(true);
  if(p&&p.catch)p.catch(function(){fail();});
 }
-function fail(){btn.dataset.failed='1';stop();setMsg('ZIK.AIR לא זמין כאן כרגע. אפשר להאזין ישירות ב-zikairadio.com');}
+function fail(){btn.dataset.failed='1';stop();setMsg('MUzik Radio לא זמין כאן כרגע. אפשר להאזין ישירות ב-zikairadio.com');}
 btn.addEventListener('click',function(){
  if(audio.paused&&btn.getAttribute('aria-pressed')!=='true'){btn.dataset.failed='0';start();}else stop();
 });
@@ -39,7 +40,7 @@ function current(d,now){
 function render(){
  var it=current(nowData,Date.now());
  nowEl.textContent='';
- if(!it){nowEl.textContent='ZIK.AIR רדיו חי';return;}
+ if(!it){nowEl.textContent='Fresh MUzik';return;}
  var by=it.kind==='track'?it.artist:it.speaker;
  nowEl.append(it.title||'');
  if(!by)return;
@@ -54,9 +55,4 @@ function loop(){poll().then(render);}
 loop();
 pollTimer=setInterval(function(){if(!document.hidden)poll();},15000);
 renderTimer=setInterval(render,5000);
-var hero=document.getElementById('heroPlay');
-if(hero){
- hero.addEventListener('click',function(){btn.click();});
- new MutationObserver(function(){var on=btn.getAttribute('aria-pressed');hero.setAttribute('aria-pressed',on);hero.setAttribute('aria-label',on==='true'?'עצור את רדיו ZIK.AIR':'נגן את רדיו ZIK.AIR');}).observe(btn,{attributes:true,attributeFilter:['aria-pressed']});
-}
 })();

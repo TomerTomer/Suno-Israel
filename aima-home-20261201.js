@@ -17,7 +17,7 @@
  <div class="ph-hero-copy"><h1>קהילת יוצרי הבינה המוזיקלית <em>הגדולה בישראל</em></h1>
  <p class="ph-lede">מאות יוצרים, אלפי חברי קהילה, תחרויות, תמיכה, דחיפה, ומכלול שלם של קסם שנוצר מאנשים אמיתיים שיוצרים משהו חדש ומרגש.</p>
  <div class="ph-btns"><a class="ph-btn ph-b1" href="/community/">הצטרפו לקהילה</a><a class="ph-btn ph-b2" href="/artists/">הכירו יוצרים</a></div></div>
- <a class="ph-air" href="${ZIK}" rel="noreferrer" target="_blank" aria-label="רדיו ZIK בשידור חי"><span class="ph-live-dot">ON AIR · 24/7</span><strong>רדיו ZIK</strong><span class="ph-air-t">יוצרי הקהילה מנגנים מסביב לשעון</span>${eq}<span class="ph-play"><i>▶</i> להאזנה בשידור חי</span></a>
+ <a class="ph-air" href="${ZIK}" rel="noreferrer" target="_blank" aria-label="MUzik Radio בשידור חי"><span class="ph-live-dot">MUzik Radio · 24/7</span><strong>MUzik Radio</strong><span class="ph-air-t">יוצרי הקהילה מנגנים מסביב לשעון</span>${eq}<span class="ph-play"><i>▶</i> להאזנה בשידור חי</span></a>
 </div>
 <div class="ph-wrap"><div class="ph-art" id="ph-art"></div><div class="ph-row ph-art-row"><span class="ph-art-t"><span data-n="artists">116</span> אמנים בספרייה · רדיו 24/7 · וואטסאפ ופייסבוק</span><button type="button" class="ph-link" id="ph-surprise">תפתיעו אותי</button><a class="ph-link" href="/artists/">לכולם ←</a></div></div></section>
 
@@ -30,7 +30,7 @@
 <section class="ph-s ph-newsec" id="ph-newssec" hidden><div class="ph-wrap"><div class="ph-newshead"><div><span class="ph-pulse">PULSE</span><h2>המגזין של A.I.M.A</h2><p class="ph-sub2">חדשות Suno ומוזיקת AI, בעברית, עם הסבר קצר מה זה אומר לכם.</p><p class="ph-upd" id="ph-upd"></p></div><div class="ph-btns"><a class="ph-btn ph-b4" href="/news/">לכל העדכונים</a><a class="ph-link" href="/magazine/">למגזין ←</a></div></div><div class="ph-newsrow" id="ph-news"></div></div></section>
 
 <section class="ph-s"><div class="ph-wrap"><h2>מה בא לכם היום?</h2><div class="ph-doors">
- <a class="ph-door d1" href="/radio/"><b>להאזין</b><span>רדיו ZIK ותוכניות A.I.M.A ב-106FM</span><i>←</i></a>
+ <a class="ph-door d1" href="/radio/"><b>להאזין</b><span>MUzik Radio ותוכניות A.I.M.A ב-106FM</span><i>←</i></a>
  <a class="ph-door d2" href="/artists/"><b>להכיר יוצרים</b><span>כל היוצרים במקום אחד</span><i>←</i></a>
  <a class="ph-door d3" href="/resources/"><b>ללמוד</b><span>מדריכים, כלים ופרומפטים</span><i>←</i></a>
  <a class="ph-door d4" href="/news/"><b>להתעדכן בכותרות</b><span>PULSE: חדשות Suno ו-AI במוזיקה</span><i>←</i></a>
