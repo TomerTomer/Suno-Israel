@@ -1,5 +1,7 @@
 (function(){
 'use strict';
+var EN=document.documentElement.lang==='en';
+var S=EN?{play:'Play MUzik Radio',stop:'Stop MUzik Radio',live:'MUzik Radio · On air',idle:S.idle,conn:'Connecting…',na:'MUzik Radio is not available here right now. You can listen directly at zikairadio.com'}:{play:S.play,stop:S.stop,live:S.live,idle:S.idle,conn:S.conn,na:S.na};
 var STREAM='https://stream.zikairadio.com/zikair.mp3?src=aimawebsite';
 var NOW_URL='https://live.zikairadio.com/now-playing.json';
 var audio=document.getElementById('zikair-audio'),btn=document.getElementById('heroPlay'),
@@ -7,18 +9,18 @@ nowEl=document.getElementById('zikair-now-text'),msg=document.getElementById('zi
 if(!audio||!btn)return;
 var nowData=null,pollTimer=null,renderTimer=null,lastTry=0;
 function setMsg(t){msg.textContent=t||'';}
-var stateEl=document.getElementById('zikair-state');function setOn(on){document.body.classList.toggle('radio-on',on);if(stateEl)stateEl.textContent=on?'MUzik Radio · בשידור חי':'MUzik Radio · Fresh MUzik';}
-function stop(){audio.pause();audio.removeAttribute('src');audio.load();btn.setAttribute('aria-pressed','false');btn.setAttribute('aria-label','נגן את MUzik Radio');setOn(false);}
+var stateEl=document.getElementById('zikair-state');function setOn(on){document.body.classList.toggle('radio-on',on);if(stateEl)stateEl.textContent=on?S.live:S.idle;}
+function stop(){audio.pause();audio.removeAttribute('src');audio.load();btn.setAttribute('aria-pressed','false');btn.setAttribute('aria-label',S.play);setOn(false);}
 function start(){
  var now=Date.now();
- if(lastTry&&now-lastTry<60000&&btn.dataset.failed==='1'){setMsg('MUzik Radio לא זמין כאן כרגע. אפשר להאזין ישירות ב-zikairadio.com');return;}
- lastTry=now;setMsg('מתחבר…');
+ if(lastTry&&now-lastTry<60000&&btn.dataset.failed==='1'){setMsg(S.na);return;}
+ lastTry=now;setMsg(S.conn);
  audio.src=STREAM;audio.load();
  var p=audio.play();
- btn.setAttribute('aria-pressed','true');btn.setAttribute('aria-label','עצור את MUzik Radio');setOn(true);
+ btn.setAttribute('aria-pressed','true');btn.setAttribute('aria-label',S.stop);setOn(true);
  if(p&&p.catch)p.catch(function(){fail();});
 }
-function fail(){btn.dataset.failed='1';stop();setMsg('MUzik Radio לא זמין כאן כרגע. אפשר להאזין ישירות ב-zikairadio.com');}
+function fail(){btn.dataset.failed='1';stop();setMsg(S.na);}
 btn.addEventListener('click',function(){
  if(audio.paused&&btn.getAttribute('aria-pressed')!=='true'){btn.dataset.failed='0';start();}else stop();
 });

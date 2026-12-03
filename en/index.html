@@ -1,32 +1,663 @@
-<!doctype html><html lang="en" dir="ltr" class="r2"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>A.I.M.A | Israel's community of AI music creators</title>
-<meta name="description" content="A.I.M.A is the Israeli home for people who make music with AI. Discover artists, listen to MUzik Radio, read PULSE and find guides and tools. Most content is in Hebrew.">
-<link rel="canonical" href="https://sunoisrael.com/en/"><link rel="alternate" hreflang="he" href="https://sunoisrael.com/"><link rel="alternate" hreflang="en" href="https://sunoisrael.com/en/"><link rel="alternate" hreflang="x-default" href="https://sunoisrael.com/">
-<link rel="icon" type="image/svg+xml" href="../favicon.svg">
-<link rel="stylesheet" href="../aima-fonts.css?v=e3"><link rel="stylesheet" href="../assets/index-le9oFKTA.css"><link rel="stylesheet" href="../aima-redesign-r2f.css?v=20261128-b3b"><link rel="stylesheet" href="../aima-header.css?v=h3"><link rel="stylesheet" href="./en.css?v=20261127-e11"><link rel="stylesheet" href="../aima-bridge.css?v=8"><link rel="stylesheet" href="./en-dark.css?v=1">
-<style>.en-contact{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin:8px;padding:8px 20px;border:1px solid currentColor;border-radius:999px;text-decoration:none}.en-contact:hover,.en-contact:focus-visible{background:#d8ff3e;color:#141411;outline-offset:3px}</style><script defer src="../aima-counts-20261201.js?v=1"></script></head><body class="aima-fonts">
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header shell"><a aria-label="A.I.M.A, home" class="brand" href="./"><span class="brand-mark"><i></i><i></i><i></i></span><span class="brand-lockup"><span class="brand-name">A.I.M.A</span><span class="brand-sub">AI Music Artists</span></span></a>
-<nav aria-label="Main" class="main-nav"><a class="active" href="./">Home</a><a href="../artists/">Artists</a><a href="../resources/">Resources</a><a href="../prompts/">Prompt Lab</a><a href="../radio/">Radio</a><a href="../events/">Events</a><a href="../news/">PULSE</a><a href="../guides.html">Guides</a></nav>
-<div class="header-actions"><a class="lang-toggle" href="../" hreflang="he" lang="he" data-lang="he">עברית</a><a class="header-cta" href="https://www.facebook.com/groups/1601365750504814" rel="noreferrer" target="_blank">Join <span>↗</span></a></div></header>
-<nav aria-label="Quick" class="mobile-nav"><a class="active" href="./">Home</a><a href="../artists/">Artists</a><a href="../resources/">Resources</a><a href="../prompts/">Prompt Lab</a><a href="../radio/">Radio</a><a href="../events/">Events</a><a href="../news/">PULSE</a><a href="../guides.html">Guides</a></nav>
+<meta name="description" content="The largest community of AI music creators in Israel (AI Music Artists Israel). A.I.M.A: news, a lineup of community artists, a resource library and radio 24/7. Most of the site is in Hebrew.">
+<link rel="canonical" href="https://sunoisrael.com/en/">
+<link rel="alternate" hreflang="he" href="https://sunoisrael.com/">
+<link rel="alternate" hreflang="en" href="https://sunoisrael.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://sunoisrael.com/">
+<meta property="og:title" content="A.I.M.A | Israel's community of AI music creators">
+<meta property="og:description" content="The largest community of AI music creators in Israel (AI Music Artists Israel). News, artists, resources, radio and community.">
+<meta name="keywords" content="A.I.M.A, AI Music Artists Israel, Suno Israel, AI music, Israeli AI music creators, Suno community Israel">
+<meta name="twitter:title" content="A.I.M.A | Israel's community of AI music creators">
+<meta name="twitter:description" content="The largest community of AI music creators in Israel (AI Music Artists Israel).">
+<meta property="og:url" content="https://sunoisrael.com/en/">
+<meta property="og:site_name" content="A.I.M.A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://sunoisrael.com/assets/aima-share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sunoisrael.com/assets/aima-share.png">
+<meta name="theme-color" content="#070608">
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="/tracking-config.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sunoisrael.com/#org","name":"A.I.M.A","alternateName":["AI Music Artists Israel","Suno Israel"],"description":"The largest community of AI music creators in Israel","url":"https://sunoisrael.com/","logo":"https://sunoisrael.com/favicon.svg"},{"@type":"WebSite","@id":"https://sunoisrael.com/#site","url":"https://sunoisrael.com/","name":"A.I.M.A | AI Music Artists Israel","inLanguage":"en","publisher":{"@id":"https://sunoisrael.com/#org"}}]}</script>
+<style>
+:root{--bg:#070608;--panel:#120e13;--panel2:#1a141b;--line:#221e24;--ink:#f6f1f4;--muted:#9e959b;--pink:#ff2e88;--shell:min(1180px,calc(100% - 32px));--mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+body{margin:0;color:var(--ink);font:17px/1.6 Rubik,system-ui,"Segoe UI",Arial,sans-serif;overflow-x:clip;padding-bottom:calc(96px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.shell{width:var(--shell);margin-inline:auto}
+.mono{font-family:var(--mono);letter-spacing:.03em}
+.lab{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--muted);margin:0 0 10px;text-transform:uppercase}
+.pk{color:var(--pink)}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;inset-inline-start:12px;top:-80px;z-index:99;background:var(--pink);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600}.skip:focus{top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:1px solid transparent;font:inherit;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;background:var(--pink);color:#fff;transition:transform .15s,background .15s,border-color .15s}
+.btn:hover{background:#ff4b9a;transform:translateY(-1px)}
+.btn.line{background:transparent;border-color:rgba(255,255,255,.28);color:var(--ink)}.btn.line:hover{border-color:var(--pink)}
+. btn.sm {min-height:38px;padding:0 16px;font-size:14px}
+.sec{padding:clamp(56px,9vw,110px) 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(30px,4.6vw,54px);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02em}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.sh .d{margin:10px 0 0;color:var(--muted);max-width:540px}
+.mlink{color:var(--pink);text-decoration:none;font-weight:600;white-space:nowrap}
+
+/* header */
+.top{position:sticky;top:0;z-index:30;background:rgba(7,6,8,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.bar{display:flex;align-items:center;gap:16px;min-height:62px}
+.brand{text-decoration:none;font-weight:800;letter-spacing:.14em;font-size:19px;display:flex;align-items:center;gap:10px}
+.fm{font-family:var(--mono);font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 7px;letter-spacing:.1em;direction:ltr}
+.fm i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--pink);margin-inline-end:6px;vertical-align:1px;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.2}}
+.nav{display:flex;gap:2px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap;text-decoration:none;padding:7px 12px;border-radius:999px;font-size:14px;color:var(--muted)}
+.nav a:hover{color:var(--ink);background:var(--panel2)}
+@media(max-width:899px){.bar{flex-wrap:wrap;gap:8px;padding:8px 0}.nav{order:3;width:100%;margin:0}.top .btn{margin-inline-start:auto}}
+
+/* hero / now playing */
+.hero{position:relative;padding:clamp(40px,8vw,96px) 0 clamp(40px,6vw,70px)}
+.hero::before{content:"";position:absolute;top:-60px;inset-inline-end:-10vw;width:70vw;height:80vh;background:radial-gradient(ellipse at 40% 30%,rgba(255,46,136,.26),transparent 62%);pointer-events:none;z-index:-1}
+h1{font-size:clamp(48px,9vw,128px);line-height:.94;margin:0;font-weight:900;letter-spacing:-.035em}
+.lede{font-size:clamp(17px,2vw,21px);color:var(--muted);max-width:640px;margin:22px 0 0}
+.wave{display:flex;align-items:center;gap:2px;height:clamp(70px,10vw,112px);margin:clamp(28px,4vw,44px) 0 8px;cursor:pointer}
+.wave i{flex:1;min-width:1px;border-radius:2px;background:#3a323a;transition:background .25s}
+.wave i.on{background:var(--pink)}.wave i.head{background:#fff}
+.tl{display:flex;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:12px;color:var(--muted);direction:ltr}
+.tl b{color:var(--pink);font-weight:500}
+.transport{display:flex;align-items:center;justify-content:center;gap:28px;margin-top:24px;direction:ltr}
+.tbtn{width:54px;height:54px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:border-color .15s}
+.tbtn:hover{border-color:var(--pink)}.tbtn svg{width:20px;height:20px}
+.playbig{width:86px;height:86px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;text-decoration:none;box-shadow:0 0 0 10px rgba(255,46,136,.15),0 0 60px rgba(255,46,136,.55);animation:beat 2s ease-in-out infinite}
+.playbig svg{width:30px;height:30px;margin-left:4px}
+@keyframes beat{50%{box-shadow:0 0 0 18px rgba(255,46,136,.06),0 0 80px rgba(255,46,136,.7)}}
+.hint{text-align:center;color:var(--muted);font-size:14px;margin:14px 0 0}
+
+/* PULSE transport */
+.ptr{display:inline-flex;align-items:center;gap:10px}
+.ptr button{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}
+.ptr button:hover{border-color:var(--pink);color:var(--pink)}
+.ptr button svg{width:15px;height:15px}
+.ptr .pos{font-family:var(--mono);font-size:12px;color:var(--muted);min-width:44px;text-align:center}
+/* PULSE tracklist */
+.tracks{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.trk{border-bottom:1px solid var(--line);transition:background .2s}
+.trk>button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:26px 40px 1fr auto auto;gap:14px;align-items:center;width:100%;padding:16px 10px;cursor:pointer;border-radius:14px}
+.trk>button:focus-visible{outline:2px solid var(--pink)}
+.trk>button:hover .tt{color:#fff}
+.trk .ic{color:var(--muted);display:grid;place-items:center}.trk .ic svg{width:16px;height:16px}
+.trk .no{color:var(--muted);font-size:15px}
+.trk .tt{font-weight:600;line-height:1.35;color:#e9e2e6}
+.trk .tg,.trk .tm{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.trk.open{background:var(--panel);border:1px solid rgba(255,46,136,.45);border-radius:18px;margin:10px 0}
+.trk.open .no{color:var(--pink);font-size:28px}
+.trk.open .tt{font-size:clamp(20px,2.6vw,30px);font-weight:800;color:#fff}
+.trk.open .tg{color:var(--pink)}
+.body{padding:0 10px 20px;padding-inline-start:90px}
+.meta{display:flex;gap:12px;align-items:center;font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:8px}
+.meta .now{color:var(--pink);margin-inline-start:auto}
+.body>p{margin:0 0 14px;color:#cfc6cb}
+.sides{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin-bottom:16px}
+.side{border-inline-start:2px solid var(--pink);padding-inline-start:12px}.side.b{border-color:var(--ink)}
+.side small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--pink);margin-bottom:4px}.side.b small{color:var(--ink)}
+.side p{margin:0;color:#cfc6cb;font-size:15px}
+.prog{height:3px;background:#2a222a;border-radius:2px;margin-bottom:16px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--pink)}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.acts a,.acts button{font:inherit;font-size:14px;font-weight:600;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.acts a:hover,.acts button:hover{border-color:var(--pink)}
+.acts .p{background:var(--pink);border-color:var(--pink);color:#fff}
+.eqm{display:inline-flex;gap:2px;align-items:flex-end;height:14px}.eqm i{width:3px;background:var(--pink);border-radius:1px;animation:eqm .9s ease-in-out infinite}
+.eqm i:nth-child(2){animation-delay:.2s}.eqm i:nth-child(3){animation-delay:.4s}
+@keyframes eqm{0%,100%{height:30%}50%{height:100%}}
+@media(max-width:700px){.trk>button{grid-template-columns:22px 32px 1fr auto;gap:10px}.trk .tg{display:none}.body{padding-inline-start:10px}.sides{grid-template-columns:1fr}}
+
+/* crate */
+.cratebar{display:flex;gap:8px}
+.cratebar button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px;cursor:pointer}.cratebar button:hover{border-color:var(--pink)}
+.crate{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 8px 24px;scrollbar-width:none}.crate::-webkit-scrollbar{display:none}
+.rec{flex:none;width:clamp(170px,22vw,230px);scroll-snap-align:start;text-decoration:none;transition:transform .3s ease}
+.rec:nth-child(odd){transform:rotate(-3deg)}.rec:nth-child(even){transform:rotate(2.5deg)}
+.rec:hover,.rec:focus-visible{transform:translateY(-16px) rotate(0)}
+.sleeve{position:relative;aspect-ratio:1}
+.vin{position:absolute;inset:5%;border-radius:50%;background:repeating-radial-gradient(circle,#0c0c0c 0 2px,#222 3px 4px);transition:transform .45s cubic-bezier(.2,.9,.3,1)}
+.vin::after{content:"";position:absolute;inset:36%;border-radius:50%;background:var(--pink)}
+.rec:hover .vin,.rec:focus-visible .vin{transform:translateX(-30%) rotate(40deg)}
+.cover{position:absolute;inset:0;border-radius:8px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.cover .v{font-family:var(--mono);font-size:12px;letter-spacing:.12em}
+.cover strong{font-size:clamp(21px,2.3vw,28px);line-height:1.05;font-weight:800}
+.c1{background:var(--pink);color:#fff}
+.c2{background:#f6f1f4;color:#0a0a0b}
+.c3{background:#1a1219;color:var(--pink);box-shadow:inset 0 0 0 1px rgba(255,46,136,.55),0 18px 40px rgba(0,0,0,.6)}
+.c4{background:repeating-linear-gradient(45deg,var(--pink) 0 10px,#070608 10px 20px);color:#fff}
+.c4 .v,.c4 strong{background:#070608;padding:3px 7px;align-self:flex-start}
+.c5{background:#2b2129;color:var(--ink)}
+.c6{background:radial-gradient(circle at 78% 80%,var(--pink) 0 30%,transparent 31%),#0e0b0f;color:#fff}
+.cap{margin-top:14px}.cap b{display:block;font-size:15px}.cap span{color:var(--muted);font-size:13px}
+
+/* mood knob + drop */
+.moodgrid{display:grid;gap:34px;align-items:center}@media(min-width:900px){.moodgrid{grid-template-columns:auto 1fr}}
+.knobwrap{padding:0 34px}
+.knob{position:relative;width:min(300px,70vw);aspect-ratio:1;margin-inline:auto;user-select:none;-webkit-user-select:none}
+.knob svg{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.knob svg:active{cursor:grabbing}
+#grip{transform-box:view-box;transform-origin:110px 110px;transition:transform .4s cubic-bezier(.2,1.3,.4,1)}
+#grip.drag{transition:none}
+.opt{position:absolute;transform:translate(-50%,-50%);font:inherit;font-size:14px;font-weight:600;background:none;border:0;color:var(--muted);cursor:pointer;padding:6px 10px;border-radius:999px;white-space:nowrap;z-index:1}
+.opt[aria-pressed="true"]{color:var(--pink);background:rgba(255,46,136,.12)}
+.mout{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;min-height:230px;display:flex;flex-direction:column;gap:10px}
+.mout h3{margin:0;font-size:clamp(22px,2.8vw,30px);line-height:1.2}
+.mout>p{margin:0;color:#cfc6cb}
+pre.prompt{direction:ltr;text-align:left;white-space:pre-wrap;margin:0;background:#000;border:1px solid var(--line);border-radius:12px;padding:14px;font:14px/1.6 var(--mono);color:#ffe3f0}
+.drop{margin-top:16px;border:1px dashed rgba(255,46,136,.45);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.drop .tx{font-size:clamp(19px,2.4vw,26px);font-weight:800;line-height:1.3;margin:0}
+.dropbtn{display:flex;align-items:center;gap:14px;font:inherit;font-weight:700;font-size:17px;background:none;border:0;color:var(--ink);cursor:pointer;padding:0;text-align:start}
+.dropbtn .pb{width:52px;height:52px;border-radius:50%;background:var(--pink);display:grid;place-items:center;flex:none}
+.dropbtn .pb svg{width:20px;height:20px;margin-left:3px}
+.dropbtn.playing .pb{animation:beat .5s ease-in-out infinite}
+.stat{font-family:var(--mono);font-size:12px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap}.stat b{color:var(--pink);font-weight:500}
+
+/* lineup poster */
+.poster{text-align:center;padding:clamp(34px,6vw,70px) 18px;border-radius:26px;background:radial-gradient(ellipse at 50% 115%,rgba(255,46,136,.32),transparent 60%),var(--panel);border:1px solid var(--line)}
+.hav{width:84px;height:84px;border-radius:50%;margin:0 auto 14px;overflow:hidden;background:var(--pink);display:grid;place-items:center;font-weight:900;font-size:26px;box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--pink)}
+.hav img{width:100%;height:100%;object-fit:cover}
+.head{font-size:clamp(40px,8vw,100px);font-weight:900;letter-spacing:-.02em;line-height:.95;color:var(--pink);text-decoration:none;display:inline-block;text-transform:uppercase}
+.head:hover{color:#ff5fa8}
+.hdesc{color:var(--muted);max-width:560px;margin:14px auto 0}
+.r2{font-size:clamp(22px,3.4vw,40px);font-weight:800;line-height:1.35;margin-top:26px;text-transform:uppercase}
+.r3{font-size:clamp(14px,1.8vw,19px);color:#c9bfc5;line-height:1.9;margin-top:14px;text-transform:uppercase}
+.r2 a,.r3 a{text-decoration:none}.r2 bdi,.r3 bdi,.head{overflow-wrap:anywhere}.r2 a:hover,.r3 a:hover{color:var(--pink)}
+.dot{color:var(--pink);margin:0 .4em}
+.more{color:var(--muted);font-family:var(--mono);font-size:12px;letter-spacing:.12em;margin-top:16px}
+.single{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:18px;padding:18px 20px;border-radius:18px;border:1px solid var(--line);background:var(--panel);text-decoration:none;transition:border-color .2s}
+.single:hover{border-color:var(--pink)}
+.single .pb{width:50px;height:50px;border-radius:50%;background:var(--pink);display:grid;place-items:center;flex:none}.single .pb svg{width:18px;height:18px;margin-left:3px}
+.single .s{flex:1;min-width:200px}.single b{display:block;font-size:18px}.single span{color:var(--muted);font-size:14px}
+
+/* mixer */
+.mixer{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:760px){.mixer{grid-template-columns:repeat(3,1fr)}}@media(min-width:1040px){.mixer{grid-template-columns:repeat(6,1fr)}}
+.ch{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 12px;border-radius:16px;background:var(--panel);border:1px solid var(--line);text-decoration:none;text-align:center;transition:border-color .2s,transform .2s}
+.ch:hover{border-color:var(--pink);transform:translateY(-3px)}
+.ch.master{border-color:rgba(255,46,136,.5)}
+.ch .n{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.12em}.ch.master .n{color:var(--pink)}
+.meter{display:flex;gap:4px;align-items:flex-end;height:70px}
+.meter i{width:7px;height:100%;border-radius:2px;background:linear-gradient(to top,var(--pink) 0 68%,#ffb8d8 68% 86%,#fff 86%);transform-origin:bottom;animation:lv 1s ease-in-out infinite}
+.meter i:nth-child(2){animation-duration:.8s;animation-delay:.15s}.meter i:nth-child(3){animation-duration:1.15s;animation-delay:.3s}
+.ch:hover .meter i{animation-duration:.32s}
+@keyframes lv{0%,100%{transform:scaleY(.92)}50%{transform:scaleY(.32)}}
+.fader{width:80%;height:6px;border-radius:3px;background:#2a232a;position:relative;margin:6px 0}
+.fader b{position:absolute;top:50%;right:var(--f);width:16px;height:24px;border-radius:4px;background:#e9e2e6;transform:translate(50%,-50%)}
+.ch .t{font-size:15px;font-weight:700}.ch small{color:var(--muted);font-size:12px;line-height:1.4}
+
+/* b-side + liner notes */
+.bside{display:grid;gap:18px}@media(min-width:900px){.bside{grid-template-columns:1.2fr 1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,36px)}
+.panel h3{margin:0 0 8px;font-size:clamp(24px,3vw,34px);line-height:1.1}
+.panel>p{margin:0 0 18px;color:var(--muted)}
+#sf{display:grid;gap:10px;grid-template-columns:1fr auto}@media(max-width:560px){#sf{grid-template-columns:1fr}}
+#sf input[type=email]{font:inherit;min-height:48px;border-radius:999px;border:1px solid var(--line);padding:0 20px;min-width:0;color:#fff;background:#000}
+.cons{grid-column:1/-1;display:flex;gap:10px;font-size:14px;color:var(--muted)}.cons input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--pink)}.cons a{color:var(--pink)}
+.msg{grid-column:1/-1;margin:0;min-height:1.4em;font-weight:600}
+.hp{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.quote{font-size:clamp(26px,4.6vw,54px);font-weight:900;line-height:1.15;text-align:center;margin:0;padding:clamp(40px,7vw,80px) 0 clamp(20px,4vw,40px);letter-spacing:-.02em}
+footer{border-top:1px solid var(--line);padding:36px 0 40px;color:var(--muted);font-size:14px}
+.liner{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-bottom:26px}
+.liner h4{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--ink);margin:0 0 10px;font-weight:500}
+.liner a{display:block;text-decoration:none;padding:3px 0}.liner a:hover{color:var(--pink)}
+.fb{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+.linkbtn{font:inherit;background:none;border:0;color:inherit;cursor:pointer;padding:0;text-decoration:underline}
+
+/* mini player */
+.a11yfab{position:fixed;z-index:41;inset-inline-start:12px;bottom:calc(80px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(18,14,19,.92);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.a11yfab:hover{border-color:var(--pink);color:var(--pink)}
+.a11yfab svg{width:18px;height:18px}
+.mini.tucked{transform:translateY(calc(100% + 16px))!important;opacity:0;pointer-events:none}
+.mini{transition:transform .35s ease,opacity .35s ease;position:fixed;z-index:40;inset-inline:10px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:780px;margin-inline:auto;display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:16px;background:rgba(18,14,19,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #2c252d;box-shadow:0 20px 50px rgba(0,0,0,.65);overflow:hidden}
+.mini.bump{animation:bump .4s ease}@keyframes bump{40%{transform:translateY(-4px)}}
+.mprog{position:absolute;inset-inline:0;top:0;height:2px}.mprog i{display:block;height:100%;width:0;background:var(--pink)}
+.mav{width:44px;height:44px;border-radius:8px;flex:none;overflow:hidden;background:var(--pink);display:grid;place-items:center;font-weight:800;font-size:14px}
+.mav img{width:100%;height:100%;object-fit:cover}
+.mmeta{flex:1;min-width:0}
+.mmeta small{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--pink);display:block}
+.mmeta b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+.mmeta span{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctrls{display:flex;gap:2px;direction:ltr}
+.mbtn{width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;flex:none;text-decoration:none;font:inherit}
+.mbtn:hover{background:#2a232a}.mbtn svg{width:18px;height:18px}
+.mbtn.go{background:var(--pink)}.mbtn.go:hover{background:#ff4b9a}
+@media(max-width:480px){.mbtn.hide-s{display:none}}
+
+/* consent + a11y */
+#cb{position:fixed;inset-inline:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:45;background:#111;border:1px solid var(--line);color:#fff;border-radius:16px;padding:16px;display:none;gap:12px;flex-wrap:wrap;align-items:center;max-width:680px;margin-inline:auto;font-size:15px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#cb.on{display:flex}#cb p{margin:0;flex:1 1 260px}#cb a{color:var(--pink)}
+#a11y{position:fixed;z-index:46;inset-inline-end:16px;bottom:calc(84px + env(safe-area-inset-bottom));width:min(330px,calc(100vw - 32px));background:#0f0b10;border:1px solid var(--pink);border-radius:18px;padding:18px;box-shadow:0 20px 60px rgba(0,0,0,.7)}
+#a11y h2{font-size:20px;margin:0 0 12px}
+.aopts{display:grid;gap:8px;margin-bottom:12px}
+.aopts button{font:inherit;font-weight:600;text-align:start;min-height:46px;border:1px solid var(--line);border-radius:12px;background:#000;color:#fff;cursor:pointer;padding:0 14px}
+.aopts button[aria-pressed="true"]{border-color:var(--pink);background:var(--pink)}
+.x{position:absolute;top:8px;inset-inline-end:12px;background:none;border:0;color:#fff;font-size:24px;cursor:pointer}
+
+/* accessibility modes (same keys/classes as the rest of the site) */
+html.a11y-large body{font-size:20px}
+html.a11y-links a{text-decoration:underline!important;text-underline-offset:4px}
+html.a11y-contrast{--bg:#000;--panel:#000;--panel2:#000;--muted:#fff;--line:#fff}
+html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.btn.mag-cta{background:var(--pink);color:#fff}
+/* phones: the accessibility button is a slim labeled tab docked to the screen edge, so it never covers player controls or content */
+@media(max-width:700px){
+.a11yfab{left:0!important;right:auto!important;top:62%!important;bottom:auto!important;flex-direction:column;gap:6px;padding:12px 5px!important;width:30px;border-radius:0 14px 14px 0!important;border-left-width:0!important;font-size:12px!important;opacity:.92}
+.a11yfab span{writing-mode:vertical-rl;transform:rotate(180deg);line-height:1}
+.a11yfab svg{width:16px!important;height:16px!important}
+#a11y{bottom:auto!important;top:20%!important;inset-inline-end:12px!important}
+}
+.stl i{font-style:normal;white-space:nowrap}.stl{text-align:center;line-height:1.7}
+</style>
+<link rel="stylesheet" href="/aima-radio.css?v=4">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="top"><div class="shell bar">
+<a class="brand" href="/" aria-label="A.I.M.A, home">A.I.M.A<span class="fm"><i></i>FM 24/7</span></a>
+<nav class="nav" aria-label="Main navigation">
+<a href="#pulse">PULSE</a><a href="/magazine/">Magazine</a><a href="#crate">The crate</a><a href="#mood">Mood knob</a><a href="#lineup">Lineup</a><a href="#mixer">Mixer</a><a href="/guides.html">Guides</a><a href="/artists/">Artists</a><a href="/events/">Events</a>
+</nav>
+<a class="lang" href="/" hreflang="he" lang="he" aria-label="גרסה בעברית">עברית</a>
+<a class="btn sm" href="https://www.facebook.com/groups/1601365750504814" target="_blank" rel="noreferrer">Join ↗</a>
+</div></header>
+
 <main id="main">
-<section class="hero shell"><div class="hero-copy"><p class="kicker"><span></span> AI MUSIC ARTISTS ISRAEL</p><h1>The new music of Israel<br/><em>is born here.</em></h1><p class="hero-lede">The community for everyone who makes music with AI in Israel: Suno updates in Hebrew, prompts that work, radio 24/7 and artists to hear right now.</p><p class="en-note">Most of the site, including artist profiles, guides and news, is in Hebrew.</p><div class="hero-actions"><a class="button primary" href="../news/">What's new this week? <span>→</span></a><a class="button ghost" href="../artists/">Discover artists</a><a class="button r2-radio" href="https://zikairadio.com/" target="_blank" rel="noopener noreferrer">Listen to MUzik Radio</a></div><p class="r2-stat"><strong>116</strong> artists in the library · radio 24/7</p></div></section><section class="shell manifesto"><p class="eyebrow">What we believe</p><blockquote>“We did not come to let AI replace artists. We came to let more people <em>become artists.</em>”</blockquote><div class="manifesto-line"><span>A.I.M.A</span><i></i><span>2026</span></div></section>
-<section class="r2-dest"><h2>Where to start<small>Five ways into the community. Pick one, and there is always a next step.</small></h2><div class="r2-dest-grid"><a class="r2-tile" href="../news/" style="--c:#d9ff3f"><span class="ic" aria-hidden="true">✦</span><span class="n">01</span><h3>What's new this week</h3><p>Suno and AI music news, in clear Hebrew. Updated on Sundays.</p><span class="go">Open →</span></a><a class="r2-tile" href="../artists/" style="--c:#ff3d81"><span class="ic" aria-hidden="true">♪</span><span class="n">02</span><h3>Discover artists</h3><p>The community's artist library. Let us surprise you.</p><span class="go">Open →</span></a><a class="r2-tile" href="../radio/" style="--c:#38f2c0"><span class="ic" aria-hidden="true">◉</span><span class="n">03</span><h3>Radio</h3><p>MUzik Radio, the community radio, and A.I.M.A shows with Guy Rafael on 106FM.</p><span class="go">Open →</span></a><a class="r2-tile" href="../magazine/" style="--c:#a678ff"><span class="ic" aria-hidden="true">▤</span><span class="n">04</span><h3>PULSE magazine</h3><p>The designed magazine: articles, numbers and quotes.</p><span class="go">Open →</span></a><a class="r2-tile" href="../resources/" style="--c:#ffb23f"><span class="ic" aria-hidden="true">⚒</span><span class="n">05</span><h3>Resources</h3><p>Guides, tools and tips for every stage of making music.</p><span class="go">Open →</span></a></div></section>
-<section class="r2-artists" id="r2-artists"><div class="r2-art-head"><div><p class="eyebrow">OUR ARTISTS</p><h2>Four creators <em>to start with.</em></h2></div><div class="r2-art-ctl"><a class="r2-btn" href="../artists/">And 112 more in the library →</a></div></div><div class="r2-track" id="en-track" role="region" aria-label="Artists" tabindex="0"></div></section>
-<section class="aima-join"><div><h2>Make music with Suno? Join the library.</h2><p>Fill in a short form and submit your profile.</p></div><a href="https://docs.google.com/forms/d/e/1FAIpQLSfzCzlnnUf7rre6cR0HmpHOFyJypyrF_117DPCcn8c_nqKLoA/viewform" target="_blank" rel="noopener noreferrer">Add me to the library ↗</a></section><section class="shell aima-guide-start"><p><strong>New to Suno?</strong><br>Start here. An idea, a prompt and a first song, in Hebrew.</p><a class="button primary" href="../guides.html">Start here →</a></section><p class="r2-week"><strong>This week at A.I.M.A:</strong><a href="#en-pulse">Suno update</a><a href="#en-spot">Song of the week</a></p><section class="r2-dest en-pulse" id="en-pulse"><h2>PULSE: latest updates<small>Suno updates in plain Hebrew: what happened, what it means for you, what to try. Updated on Sundays.</small></h2><div class="r2-dest-grid en-g4" id="en-pulse-list"></div><p class="en-more"><a class="r2-btn" href="../news/">All PULSE updates (Hebrew) →</a> <a class="r2-btn" href="../magazine/">PULSE magazine (Hebrew) →</a> <a class="r2-btn" href="https://chat.whatsapp.com/Fszh7OgvNE082s4bOLvMuI?s=sh&amp;p=i&amp;iam=2" target="_blank" rel="noopener noreferrer">Join the WhatsApp group →</a></p></section>
-<section class="r2-dest en-spot" id="en-spot"><h2>Who is playing for us now.<small>One song a week. One artist a month. Chosen from the community.</small></h2><div class="r2-dest-grid en-g3" id="en-spot-list"></div></section>
-<section class="section shell home-feature-story"><a class="feature-story-card" href="../story/"><div class="feature-story-art"><span>AI</span><i></i><b>HUMAN<br/>HEART</b></div><div class="feature-story-copy"><p class="eyebrow">Community stories</p><h2>The people behind<br/><em>the new sounds.</em></h2><p>Creators from the community tell how pain, longing or an old dream became a song. The stories are in Hebrew.</p><strong>Read the stories <span>→</span></strong></div></a></section>
-<section class="r2-dest en-groups"><h2>Where the community is.<small>Questions, collaborations and people who get why you made 34 versions of one chorus.</small></h2><div class="r2-dest-grid en-g3">
-<a class="r2-tile" href="https://www.facebook.com/groups/1601365750504814" target="_blank" rel="noopener noreferrer" style="--c:#4c8bff"><span class="ic" aria-hidden="true">f</span><h3>Facebook group</h3><p>Creations, conversations, constructive feedback and everything happening now.</p><span class="go">Open ↗</span></a>
-<a class="r2-tile" href="https://chat.whatsapp.com/Fszh7OgvNE082s4bOLvMuI?s=sh&amp;p=i&amp;iam=2" target="_blank" rel="noopener noreferrer" style="--c:#38f2c0"><span class="ic" aria-hidden="true">w</span><h3>Main WhatsApp group</h3><p>Questions, collaborations and people who get it.</p><span class="go">Open ↗</span></a>
-<a class="r2-tile" href="../radio/" style="--c:#ffb23f"><span class="ic" aria-hidden="true">◉</span><h3>MUzik Radio</h3><p>The community's digital radio. Come in and listen to our new music.</p><span class="go">Open →</span></a></div></section>
-<section class="r2-journey"><h2>Not done yet? There is more.</h2><p>Every corner leads to the next one. Pick the closest.</p><div class="r2-journey-row"><a href="https://zikairadio.com/" target="_blank" rel="noopener noreferrer">Listen to MUzik Radio</a><a href="../magazine/">Browse PULSE magazine</a><a href="../artists/">Discover a new artist</a><a href="../guides.html">Start learning</a></div></section>
+
+<!-- NOW PLAYING -->
+<section class="shell hero" aria-labelledby="h1">
+<p class="lab">Now playing · AI Music Artists Israel</p>
+<h1 id="h1">The new music<br>of Israel <span class="pk">is born here.</span></h1>
+<p class="lede">The largest community of AI music creators in Israel.</p>
+<div class="wave" id="wave" aria-hidden="true" title="The waveform is the scrubber. Tap to jump"></div>
+<div class="tl"><span id="clock">00:00</span><span class="stl"><i><b id="sArt">100+</b> ARTISTS</i> · <i><b>8,000+</b> MEMBERS</i> · <i><b id="sRes">41</b> RESOURCES</i> · <i><b>LIVE</b></i></span><span>∞</span></div>
+<div class="transport">
+<button class="tbtn" type="button" id="heroPrev" aria-label="Previous artist" hidden></button>
+<button class="playbig" type="button" id="heroPlay" aria-pressed="false" aria-label="Play MUzik Radio"><svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<button class="tbtn" type="button" id="heroNext" aria-label="Next artist" hidden></button>
+</div>
+<audio id="zikair-audio" preload="none"></audio>
+<div class="radio-hero"><p class="radio-lab"><i class="dot" aria-hidden="true"></i><span id="zikair-state">MUzik Radio · Fresh MUzik</span></p><p class="radio-now" id="zikair-now-text" dir="auto">Fresh MUzik</p><p class="radio-msg" id="zikair-msg" role="status"></p><p class="radio-credit">Powered by <a href="https://zikairadio.com" target="_blank" rel="noopener">ZIK.AIR</a></p></div>
+</section>
+
+<!-- PULSE -->
+<section class="sec" id="pulse" aria-labelledby="pulseT"><div class="shell">
+<div class="sh">
+<div><p class="lab">PULSE · Tracklist · Week <span id="wk">--</span> · Updated <span id="upd">--</span></p><h2 id="pulseT">Suno and AI news,<br><span class="pk">like a playlist.</span></h2><p class="d">What happened, what it means for you, and what to try now. Written in Hebrew, every week.</p></div>
+<span style="display:flex;gap:18px;flex-wrap:wrap;align-items:center"><span class="ptr"><button type="button" id="puPrev" aria-label="Previous update"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 4v16L9 12zM5 4h2v16H5z"/></svg></button><span class="pos" id="puPos">1 / 8</span><button type="button" id="puNext" aria-label="Next update"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4v16l10-8zM17 4h2v16h-2z"/></svg></button></span><a class="btn mag-cta" href="/magazine/">To the PULSE magazine →</a><a class="mlink" href="/news/">Full archive →</a></span>
+</div>
+<ol class="tracks" id="tracks" aria-live="polite"><li class="trk"><button type="button" disabled><span class="ic"></span><span class="no mono">01</span><span class="tt">Loading the tracklist…</span><span></span><span></span></button></li></ol>
+</div></section>
+
+<!-- CRATE -->
+<section class="sec" id="crate" aria-labelledby="crateT" style="background:#0b090c"><div class="shell">
+<div class="sh">
+<div><p class="lab">The crate · <span id="nRes">41</span> resources in the crate</p><h2 id="crateT">Dig in the crate.<br><span class="pk">Every resource is a record.</span></h2><p class="d">Guides, tools and prompts from the community. Pull a record and start creating. Most guides are in Hebrew.</p></div>
+<div class="cratebar"><button type="button" id="crBack" aria-label="Previous records">›</button><button type="button" id="crFwd" aria-label="Next records">‹</button></div>
+</div>
+<div class="crate" id="crateRow">
+<a class="rec" href="/guides.html#start"><div class="sleeve"><span class="vin"></span><div class="cover c1"><span class="v">VOL.01</span><strong>Start<br>here</strong></div></div><div class="cap"><b>The first path</b><span>Idea → prompt → song</span></div></a>
+<a class="rec" href="/guides.html#hebrew"><div class="sleeve"><span class="vin"></span><div class="cover c2"><span class="v">VOL.02</span><strong>Hebrew<br>that sounds right</strong></div></div><div class="cap"><b>Pronunciation</b><span>Nikud, phonetics and word order</span></div></a>
+<a class="rec" href="/prompts/"><div class="sleeve"><span class="vin"></span><div class="cover c3"><span class="v">LAB</span><strong>Prompt<br>Lab</strong></div></div><div class="cap"><b>The prompt builder</b><span>Exclude, tags and recipes</span></div></a>
+<a class="rec" href="/guides.html#prompts"><div class="sleeve"><span class="vin"></span><div class="cover c6"><span class="v">VOL.03</span><strong>Ten<br>prompts</strong></div></div><div class="cap"><b>From the community</b><span>Copy, adapt, play</span></div></a>
+<a class="rec" href="/guides.html#sound"><div class="sleeve"><span class="vin"></span><div class="cover c4"><span class="v">VOL.04</span><strong>Sound<br>and editing</strong></div></div><div class="cap"><b>Once you have a song</b><span>Mastering, stems, DAW</span></div></a>
+<a class="rec" href="/guides.html#vocals"><div class="sleeve"><span class="vin"></span><div class="cover c5"><span class="v">VOL.05</span><strong>Vocals<br>and duets</strong></div></div><div class="cap"><b>Vocals and intros</b><span>Instrumental openings, duets</span></div></a>
+<a class="rec" href="/guides.html#modes"><div class="sleeve"><span class="vin"></span><div class="cover c2"><span class="v">VOL.06</span><strong>Scales<br>and modes</strong></div></div><div class="cap"><b>For advanced users</b><span>A mood language for prompts</span></div></a>
+<a class="rec" href="/guides.html#release"><div class="sleeve"><span class="vin"></span><div class="cover c1"><span class="v">VOL.07</span><strong>Video<br>and release</strong></div></div><div class="cap"><b>Going public</b><span>Clip, story and promotion</span></div></a>
+<a class="rec" href="/tips/"><div class="sleeve"><span class="vin"></span><div class="cover c3"><span class="v">TIPS</span><strong>Tips</strong></div></div><div class="cap"><b>Community experiments</b><span>What worked for others</span></div></a>
+<a class="rec" href="/resources/"><div class="sleeve"><span class="vin"></span><div class="cover c6"><span class="v">BOX SET</span><strong>The whole<br>crate</strong></div></div><div class="cap"><b>The resource library</b><span>All guides and tools</span></div></a>
+</div>
+</div></section>
+
+<!-- MOOD KNOB + DROP -->
+<section class="sec" id="mood" aria-labelledby="moodT"><div class="shell">
+<div class="sh"><div><p class="lab">Mood knob · What do you feel like today?</p><h2 id="moodT">Turn the knob.<br><span class="pk">The site tunes itself to you.</span></h2></div></div>
+<div class="moodgrid">
+<div class="knobwrap"><div class="knob" id="knob">
+<svg viewBox="0 0 220 220" id="dial" tabindex="0" role="slider" aria-label="What do you feel like today" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" aria-valuetext="Create">
+<circle cx="110" cy="110" r="74" fill="none" stroke="#221e24" stroke-width="10"/>
+<circle cx="110" cy="110" r="74" fill="none" stroke="#ff2e88" stroke-width="2" opacity=".7"/>
+<g id="ticks"></g>
+<g id="grip">
+<circle cx="110" cy="110" r="60" fill="#1a141b" stroke="#2c252d" stroke-width="1"/>
+<circle cx="110" cy="110" r="50" fill="#141015"/>
+<line x1="110" y1="110" x2="110" y2="58" stroke="#ff2e88" stroke-width="5" stroke-linecap="round"/>
+<circle cx="110" cy="56" r="4" fill="#fff"/>
+</g>
+<circle cx="110" cy="110" r="8" fill="#ff2e88"/>
+</svg>
+</div></div>
+<div>
+<div class="mout" id="mout" aria-live="polite"></div>
+<div class="drop" id="drop">
+<p class="lab" style="margin:0" id="dropLab">Drop of the day</p>
+<button class="dropbtn" type="button" id="dropBtn"><span class="pb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span>Play the daily drop: one new inspiration every day</button>
+<p class="tx" id="dropText" hidden tabindex="-1"></p>
+<div class="stat"><span>Streak: <b id="streak">0</b> days</span><span>Next drop in <b id="cd">--:--:--</b></span></div>
+<div class="acts" id="dropActs" hidden><a id="dropShare" href="#" target="_blank" rel="noopener">Send to a friend on WhatsApp</a></div>
+</div>
+</div>
+</div>
+</div></section>
+
+<!-- FIND -->
+<section class="sec" id="find" aria-labelledby="findT"><div class="shell">
+<div class="sh"><div><p class="lab">Find an artist</p><h2 id="findT">Find <span class="pk">an artist to listen to.</span></h2><p class="d">Search by name or genre, or let us surprise you.</p></div></div>
+<form class="find-box" id="findForm" role="search" onsubmit="return false"><input id="findQ" type="search" placeholder="Search an artist or genre" aria-label="Search an artist or genre" autocomplete="off"><button class="btn line" type="button" id="findRand">Random artist</button></form>
+<ul class="find-res" id="findRes" aria-live="polite"></ul>
+<p class="find-more"><a class="btn sm" href="/artists/">All artists →</a></p>
+</div></section>
+
+<!-- LINEUP -->
+<section class="sec" id="lineup" aria-labelledby="lineT"><div class="shell">
+<div class="sh"><div><p class="lab">The lineup · community artists</p><h2 id="lineT" class="vh-title">The community's <span class="pk">lineup.</span></h2></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn line sm" type="button" id="reshuffle">↻ New lineup</button><a class="btn sm" href="/artists/">All artists →</a></div></div>
+<div class="poster">
+<p class="lab" id="headLab" style="text-align:center">Artist of the month</p>
+<div class="hav" id="hav" aria-hidden="true">♪</div>
+<a class="head" id="headliner" href="/artists/" target="_blank" rel="noreferrer">A.I.M.A</a>
+<p class="hdesc" id="headDesc"></p>
+<div class="r2" id="r2"></div>
+<div class="r3" id="r3"></div>
+<p class="more" id="more"></p>
+</div>
+<a class="single" id="single" href="#" target="_blank" rel="noreferrer" hidden>
+<span class="pb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span>
+<span class="s"><small class="lab" style="display:block;margin:0 0 4px">Single of the week</small><b id="singleT"></b><span id="singleD"></span></span>
+<span class="mlink">Listen ↗</span>
+</a>
+</div></section>
+
+<!-- MIXER -->
+<section class="sec" id="mixer" aria-labelledby="mixT"><div class="shell">
+<div class="sh"><div><p class="lab">The mixer · where the community lives</p><h2 id="mixT">Every channel.<br><span class="pk">One master.</span></h2></div></div>
+<div class="mixer">
+<a class="ch" href="https://chat.whatsapp.com/Fszh7OgvNE082s4bOLvMuI?s=sh&p=i&iam=2" target="_blank" rel="noreferrer"><span class="n">CH 1</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:30%" aria-hidden="true"><b></b></span><span class="t">WhatsApp</span><small>Live chat, questions and collaborations</small></a>
+<a class="ch" href="https://www.facebook.com/groups/1601365750504814" target="_blank" rel="noreferrer"><span class="n">CH 2</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:22%" aria-hidden="true"><b></b></span><span class="t">Facebook</span><small>Creations, feedback and guides</small></a>
+<a class="ch" href="https://zikairadio.com/" target="_blank" rel="noreferrer"><span class="n">CH 3</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:45%" aria-hidden="true"><b></b></span><span class="t">MUzik Radio</span><small>Music by Israeli creators, 24/7</small></a>
+<a class="ch" href="/radio/"><span class="n">CH 4</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:60%" aria-hidden="true"><b></b></span><span class="t">106FM</span><small>Archive of shows and interviews</small></a>
+<a class="ch" href="/events/"><span class="n">CH 5</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:38%" aria-hidden="true"><b></b></span><span class="t">Events</span><small>Lives, meetups and shows</small></a>
+<a class="ch master" href="https://links.payboxapp.com/W1pcrEOf5Zb" target="_blank" rel="noreferrer"><span class="n">MASTER</span><span class="meter" aria-hidden="true"><i></i><i></i><i></i></span><span class="fader" style="--f:18%" aria-hidden="true"><b></b></span><span class="t">Support the community</span><small>PayBox, so we can keep playing</small></a>
+</div>
+</div></section>
+
+<!-- B-SIDE -->
+<section class="sec" aria-label="Newsletter and joining the library"><div class="shell">
+<div class="bside">
+<div class="panel">
+<p class="lab">B-side · the newsletter</p>
+<h3>The weekly tracklist, straight to your inbox.</h3>
+<p>Suno news, new artists and community events. No spam, unsubscribe any time.</p>
+<form id="sf" novalidate>
+<input type="email" required autocomplete="email" dir="ltr" placeholder=" you@email.com " aria-label="Email address">
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Subscribe →</button>
+<label class="cons"><input type="checkbox"><span>I agree to receive email updates from A.I.M.A. Your email is used only to send updates. <a href="/privacy/">Privacy and cookies</a></span></label>
+<p class="msg" role="status" aria-live="polite"></p>
+</form>
+</div>
+<div class="panel">
+<p class="lab">Join the lineup</p>
+<h3>Make music with Suno? Join the lineup.</h3>
+<p>A short form and you are in the community artist index.</p>
+<div class="acts"><a class="p" href="https://docs.google.com/forms/d/e/1FAIpQLSfzCzlnnUf7rre6cR0HmpHOFyJypyrF_117DPCcn8c_nqKLoA/viewform" target="_blank" rel="noreferrer">Add me ↗</a><a href="/photo-update/">Update an artist photo</a></div>
+<p style="margin:22px 0 6px" class="lab">A.I.M.A supports</p>
+<p style="margin:0 0 12px;color:var(--muted)"><b style="color:var(--ink)">Shir BeKlik</b>, a free Israeli app for making songs from your phone. In beta, and your feedback shapes it. The app is in Hebrew.</p>
+<div class="acts"><a href="https://play.google.com/store/apps/details?id=il.co.djkingteddy.songmaker" target="_blank" rel="noreferrer">Android ↗</a><a href="https://songmaker.djkingteddy.co.il/" target="_blank" rel="noreferrer">iPhone and browser ↗</a></div>
+</div>
+</div>
+<p class="quote">“We did not come to let AI replace artists.<br>We came to let more people <span class="pk">become artists.</span>”</p>
+</div></section>
 </main>
-<div class="en-app"><section aria-label="App supported by the community" class="shell community-app-strip"><span>Supported by us</span><div><h2 lang="he" dir="rtl">שיר בקליק</h2><p>A free Israeli app for making songs from your phone. Still in beta, and your feedback shapes it. The app is in Hebrew.</p></div><div class="community-app-links"><a href="https://play.google.com/store/apps/details?id=il.co.djkingteddy.songmaker" rel="noreferrer" target="_blank">Android ↗</a><a href="https://songmaker.djkingteddy.co.il/" rel="noreferrer" target="_blank">iPhone and browser ↗</a></div></section></div>
-<footer class="en-foot shell"><p>Community founder: Tomer Yair.</p><p><a class="en-contact" href="mailto:tomeryairz1@gmail.com">Contact by email</a></p><p>All rights reserved. <bdi>© 2026 A.I.M.A</bdi></p><p><a href="https://chat.whatsapp.com/Fszh7OgvNE082s4bOLvMuI?s=sh&amp;p=i&amp;iam=2" target="_blank" rel="noopener noreferrer">WhatsApp</a> · <a href="../privacy/">Privacy and cookies</a> · <a href="../" hreflang="he" lang="he" data-lang="he">עברית</a></p></footer>
-<script>(function(){var t=document.getElementById('en-track');if(!t)return;fetch('../content/artists.json').then(function(r){return r.ok?r.json():[]}).then(function(a){a=(a||[]).filter(function(x){return x&&x.name});var u=function(x){var k=['spotify','youtube','soundcloud','other','instagram','tiktok','facebook'];for(var i=0;i<k.length;i++){var v=x[k[i]];if(v&&/^https?:\/\//i.test(v))return v}return ''};a=a.filter(function(x){return u(x)});for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var s=a[i];a[i]=a[j];a[j]=s}a.slice(0,4).forEach(function(x){var c=document.createElement('a');c.className='r2-card';c.href=u(x);c.target='_blank';c.rel='noopener noreferrer';var h=0;for(var q=0;q<x.name.length;q++)h=(h*31+x.name.charCodeAt(q))%360;c.style.setProperty('--h',h);c.style.setProperty('--c','hsl('+h+' 80% 55%)');var pic=document.createElement('div');pic.className='pic';var b=document.createElement('b');b.textContent=x.name.trim().charAt(0);pic.appendChild(b);var tx=document.createElement('div');tx.className='txt';var n=document.createElement('h3');n.textContent=x.name;var g=document.createElement('span');g.className='g';g.textContent=String(x.genres||'').split(/[,;/]+/).slice(0,3).join(' · ');var l=document.createElement('span');l.className='l';l.textContent='Listen ↗';tx.appendChild(n);tx.appendChild(g);tx.appendChild(l);c.appendChild(pic);c.appendChild(tx);t.appendChild(c)})}).catch(function(){})})();</script><script>(function(){var ok=function(u){return /^https?:\/\//i.test(u||'')};var mk=function(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n};
-fetch('/api/public/content?type=news&limit=4',{headers:{accept:'application/json'}}).then(function(r){return r.ok?r.json():{items:[]}}).then(function(d){var box=document.getElementById('en-pulse-list');(d.items||[]).slice(0,4).forEach(function(it,i){if(!it.title)return;var a=mk('a','r2-tile');a.href=ok(it.url)?it.url:'../news/index.html';a.target='_blank';a.rel='noopener noreferrer';a.style.setProperty('--c',['#d9ff3f','#ff3d81','#38f2c0','#a678ff'][i%4]);a.appendChild(mk('span','n',(it.publishedAt||'')+' · Hebrew'));var h=mk('h3',null,it.title);h.lang='he';h.dir='rtl';a.appendChild(h);var p=mk('p',null,it.summary||'');p.lang='he';p.dir='rtl';a.appendChild(p);a.appendChild(mk('span','go','Source ↗'));box.appendChild(a)})}).catch(function(){});
-fetch('/content/community-overrides.json').then(function(r){return r.ok?r.json():{}}).then(function(d){var m=d.monthlyArtist;var box=document.getElementById('en-spot-list');var ws=(d.weeklySongs||[]).filter(function(x){return x&&x.title&&x.href&&/^https:\/\//.test(x.href)});if(ws.length){var n=new Date(),t=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate())),dy=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-dy);var y0=new Date(Date.UTC(t.getUTCFullYear(),0,1)),wk=Math.ceil(((t-y0)/864e5+1)/7),sg=ws[(t.getUTCFullYear()*53+wk)%ws.length];var sa=mk('a','r2-tile');sa.href=sg.href;sa.target='_blank';sa.rel='noopener noreferrer';sa.style.setProperty('--c','#d8ff3e');sa.appendChild(mk('span','n','Song of the week'));sa.appendChild(mk('h3',null,sg.title));sa.appendChild(mk('p',null,sg.artist||''));if(sg.description){var sq=mk('p',null,sg.description);sq.lang='he';sq.dir='rtl';sa.appendChild(sq)}sa.appendChild(mk('span','go','Listen on YouTube \u2197'));box.appendChild(sa)}if(!m||!m.name){if(!ws.length)document.getElementById('en-spot').hidden=true;return}var a=mk('a','r2-tile');a.href=ok(m.href)?m.href:'../artists/index.html';a.target='_blank';a.rel='noopener noreferrer';a.style.setProperty('--c','#ff3d81');a.appendChild(mk('span','n','Artist of the month'));a.appendChild(mk('h3',null,m.name));a.appendChild(mk('p',null,m.genre||''));var go=mk('span','go','Meet and listen ↗');a.appendChild(go);if(m.description){var q=mk('p',null,m.description);q.lang='he';q.dir='rtl';a.insertBefore(q,go)}box.appendChild(a)}).catch(function(){});})();</script><script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('aima-lang',a.getAttribute('data-lang'))}catch(e){}})});</script>
-<script src="../aima-a11y-fab.js?v=2" defer></script>
-</body></html>
+
+<footer><div class="shell">
+<div class="liner">
+<div><h4>LINER NOTES</h4><a href="/story/">The stories behind the artists</a><a href="/artists/">Artist index</a><a href="/news/">PULSE archive</a></div>
+<div><h4>LEARN</h4><a href="/guides.html">Guides</a><a href="/prompts/">Prompt Lab</a><a href="/resources/">Resource library</a><a href="/tips/">Tips</a></div>
+<div><h4>LISTEN</h4><a href="https://zikairadio.com/" target="_blank" rel="noreferrer">MUzik Radio</a><a href="/radio/">106FM</a><a href="https://open.spotify.com/playlist/4gUqKPnJOkbHm9edItaR88" target="_blank" rel="noreferrer">Spotify</a></div>
+<div><h4>CREATORS</h4><a href="https://forms.gle/3c4haMHFHPCWfAP59" target="_blank" rel="noreferrer">Mastering</a><a href="/photo-update/">Update an artist photo</a><a href="https://links.payboxapp.com/W1pcrEOf5Zb" target="_blank" rel="noreferrer">Support the community</a></div>
+</div>
+<div class="fb"><span>© 2026 A.I.M.A · built with love for the new music community in Israel</span><span>Community founder: Tomer Yair</span><a href="mailto:tomeryairz1@gmail.com">Contact</a><a href="/privacy/">Privacy and cookies</a><a href="/accessibility/">Accessibility statement</a><button class="linkbtn" type="button" id="pref">Privacy preferences</button></div>
+</div></footer>
+
+<!-- MINI PLAYER -->
+<div class="mini" id="mini" role="region" aria-label="Artist player">
+<span class="mprog" aria-hidden="true"><i id="mprog"></i></span>
+<span class="mav" id="mav" aria-hidden="true">♪</span>
+<span class="mmeta"><small>NOW PLAYING · from the lineup</small><b id="mname">A.I.M.A</b><span id="msub">Loading artists…</span></span>
+<span class="ctrls">
+<button class="mbtn hide-s" type="button" id="mPrev" aria-label="Previous artist"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 4v16L9 12zM5 4h2v16H5z"/></svg></button>
+<a class="mbtn go" id="mGo" href="/artists/" target="_blank" rel="noreferrer" aria-label="Listen"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></a>
+<button class="mbtn" type="button" id="mNext" aria-label="Next artist"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4v16l10-8zM17 4h2v16h-2z"/></svg></button>
+<a class="mbtn hide-s" href="#mood" aria-label="Mood of the day"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 12l4-4" stroke-linecap="round"/></svg></a>
+<button class="mbtn" type="button" id="a11yBtn" aria-expanded="false" aria-controls="a11y" aria-label="Accessibility"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="4.5" r="1.6"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5M9 21l3-6.5 3 6.5"/></svg></button>
+</span>
+</div>
+
+<button class="a11yfab" type="button" id="a11yFab" aria-expanded="false" aria-controls="a11y" aria-label="Accessibility"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="4.5" r="1.6"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5M9 21l3-6.5 3 6.5"/></svg><span>Accessibility</span></button>
+<div id="a11y" hidden role="region" aria-label="Accessibility settings">
+<button class="x" type="button" id="a11yClose" aria-label="Close accessibility menu">×</button>
+<h2>Adjust the site to you</h2>
+<div class="aopts">
+<button type="button" data-a="largeText" aria-pressed="false">A+ Larger text</button>
+<button type="button" data-a="contrast" aria-pressed="false">◐ High contrast</button>
+<button type="button" data-a="links" aria-pressed="false">_ Underline links</button>
+<button type="button" data-a="motion" aria-pressed="false">Ⅱ Pause animations</button>
+</div>
+<button class="linkbtn" type="button" id="a11yReset">Reset</button> · <a href="/accessibility/">Accessibility statement</a>
+</div>
+
+<div id="cb" role="dialog" aria-label="Privacy preferences"><p>We can turn on anonymous statistics to help us improve. Without your consent no tracking tool is loaded. <a href="/privacy/">Details</a></p><button class="btn sm" type="button" id="yes">Accept</button><button class="btn line sm" type="button" id="no">No, thanks</button></div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function safe(u){return /^https?:\/\//i.test(u||'')?u:'#'}
+function rnd(a){return a[Math.random()*a.length|0]}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.random()*(i+1)|0,t=a[i];a[i]=a[j];a[j]=t}return a}
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+function copy(t){if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(t);var a=el('textarea');a.value=t;document.body.append(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();return Promise.resolve()}
+function calm(){return matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.classList.contains('a11y-motion')}
+function getJSON(u,fb,opt){return fetch(u,opt||{headers:{accept:'application/json'}}).then(function(r){return r.ok?r.json():fb}).catch(function(){return fb})}
+function track(n,p){if(window.gtag)try{gtag('event',n,p||{})}catch(e){}}
+/* content guard, same behavior as the rest of the site (prompt text stays copyable) */
+var __ed=function(t){return t instanceof Element&&t.closest('input,textarea,select,[contenteditable="true"],.allow-copy,pre.prompt')};
+document.addEventListener('copy',function(e){if(!__ed(e.target))e.preventDefault()});
+document.addEventListener('contextmenu',function(e){if(!__ed(e.target))e.preventDefault()});
+var PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>';
+var EQ='<span class="eqm" aria-hidden="true"><i></i><i></i><i></i></span>';
+var FB='https://www.facebook.com/groups/1601365750504814',WA='https://chat.whatsapp.com/Fszh7OgvNE082s4bOLvMuI?s=sh&p=i&iam=2',ZIK='https://zikairadio.com/';
+
+/* consent + GA (same storage key as the rest of the site) */
+var CKEY='aima-cookie-consent-v1';
+function loadGA(){var id=(window.AIMA_TRACKING_CONFIG||{}).gaMeasurementId;if(!/^G-[A-Z0-9]+$/i.test(id||'')||document.querySelector('script[data-aima-ga]'))return;
+var s=el('script');s.async=true;s.dataset.aimaGa=id;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.append(s) ;
+window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id,{anonymize_ip:true})}
+function setConsent(a){store(CKEY,{analytics:a,marketing:false,version:1,decidedAt:new Date().toISOString()});$('#cb').classList.remove('on');if(a)loadGA()}
+var c=store(CKEY);if(!c)$('#cb').classList.add('on');else if(c.analytics===true)loadGA();
+$('#yes').onclick=function(){setConsent(true)};$('#no').onclick=function(){setConsent(false)};$('#pref').onclick=function(){$('#cb').classList.add('on')};
+
+/* accessibility (same key + html classes as the rest of the site) */
+var AKEY='aima-accessibility-v1',ADEF={largeText:false,contrast:false,links:false,motion:false},aS=Object.assign({},ADEF,store(AKEY)||{});
+function aApply(){var h=document.documentElement;h.classList.toggle('a11y-large',!!aS.largeText);h.classList.toggle('a11y-contrast',!!aS.contrast);h.classList.toggle('a11y-links',!!aS.links);h.classList.toggle('a11y-motion',!!aS.motion);
+$$('[data-a]').forEach(function(b){b.setAttribute('aria-pressed',aS[b.dataset.a]?'true':'false')})}
+$$('[data-a]').forEach(function(b){b.onclick=function(){aS[b.dataset.a]=!aS[b.dataset.a];store(AKEY,aS);aApply()}});
+$('#a11yReset').onclick=function(){aS=Object.assign({},ADEF);try{localStorage.removeItem(AKEY)}catch(e){}aApply()};
+function a11yToggle(o){$('#a11y').hidden=!o;$('#a11yBtn').setAttribute('aria-expanded',o?'true':'false');var f=$('#a11yFab');if(f)f.setAttribute('aria-expanded',o?'true':'false')}
+$('#a11yBtn').onclick=function(){a11yToggle($('#a11y').hidden)};$('#a11yFab').onclick=function(){a11yToggle($('#a11y').hidden)};
+if('IntersectionObserver' in window){var heroEl=$('.hero'),miniEl=$('#mini');if(heroEl&&miniEl)new IntersectionObserver(function(en){miniEl.classList.toggle('tucked',en[0].isIntersecting)},{threshold:.12}).observe(heroEl)}$('#a11yClose').onclick=function(){a11yToggle(false);$('#a11yBtn').focus()};
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('#a11y').hidden){a11yToggle(false);$('#a11yBtn').focus()}});
+aApply();
+
+/* hero waveform = page progress; click to scrub the page */
+var wave=$('#wave'),N=innerWidth<700?64:120,bars=[];
+for(var i=0;i<N;i++){var b=el('i');b.style.height=Math.min(100,Math.round(22+Math.abs(Math.sin(i*.37)*52+Math.sin(i*1.31)*20+Math.sin(i*.09)*12)))+'%';wave.append(b);bars.push(b)}
+var lastOn=-1,ticking=false,mprog=$('#mprog');
+function prog(){ticking=false;var max=document.documentElement.scrollHeight-innerHeight,p=max>0?Math.min(1,Math.max(0,scrollY/max)):0,on=Math.round(p*N);
+if(on!==lastOn){for(var i=0;i<N;i++)bars[i].className=i<on?'on':(i===on?'head':'');lastOn=on}
+mprog.style.width=(p*100).toFixed(1)+'%'}
+addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(prog)}},{passive:true});addEventListener('resize',prog);prog();
+wave.addEventListener('click',function(e){var r=wave.getBoundingClientRect(),rtl=getComputedStyle(wave).direction==='rtl',f=rtl?(r.right-e.clientX)/r.width:(e.clientX-r.left)/r.width;
+scrollTo({top:Math.max(0,f)*(document.documentElement.scrollHeight-innerHeight),behavior:calm()?'auto':'smooth'});track('wave_scrub')});
+var t0=Date.now();setInterval(function(){var s=(Date.now()-t0)/1000|0;$('#clock').textContent=String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},1000);
+
+/* state */
+var ART=[],IMG={},OV={},NEWS=[],Q=[],qi=0,SINGLE=null;
+function artLink(x){return safe(x.spotify|| x.youtube ||x.suno||x.instagram||x.facebook||x.tiktok||x.soundcloud||x.other||x.href)}
+function initials(n){return String(n||'').replace(/[^\p{L}\s]/gu,'').split(/\s+/).filter(Boolean).slice(0,2).map(function(s){return s[0]}).join('').toUpperCase()||'♪'}
+function avatarInto(box,name){box.textContent='';var im=IMG[String(name||'').toLowerCase()];if(im){var i=el('img');i.src=im;i.alt='';i.loading='lazy';box.append(i)}else box.textContent=initials(name)}
+function cands(){return ART.filter(function(x){return x.name &&artLink(x)!=='#'})}
+
+/* mini player */
+function setNow(a){if(!a)return;avatarInto($('#mav'), a.name );$('#mname').textContent= a.name ;$('#msub').textContent=String(a.genres||'Community creator').replace(/,\s*$/,'');
+var g=$('#mGo');g.href=artLink(a);g.setAttribute('aria-label','Listen to '+ a.name );var m=$('#mini');m.classList.remove('bump');void m.offsetWidth;m.classList.add('bump')}
+function step(d){if(!Q.length)return;qi=(qi+d+Q.length)%Q.length;setNow(Q[qi]);track('artist_skip')}
+$('#mNext').onclick=$('#heroNext').onclick=function(){step(1)};$('#mPrev').onclick=$('#heroPrev').onclick=function(){step(-1)};
+
+/* lineup poster */
+function nameLink(x){var a=el('a');a.href=artLink(x);a.target='_blank';a.rel='noreferrer';a.append(el('bdi','', x.name ));return a}
+function renderLineup(){var cand=cands(),m=OV.monthlyArtist,head=$('#headliner');
+if(m&& m.name ){head.textContent= m.name ;head.href=safe(m.href);$('#headDesc').textContent=m.description||'';avatarInto($('#hav'), m.name )}
+else if(cand.length){var h=rnd(cand);head.textContent= h.name ;head.href=artLink(h);$('#headLab').textContent='Headliner · in tonight\'s lineup';avatarInto($('#hav'), h.name )}
+var pool=shuffle(cand.filter(function(x){return !m|| x.name !== m.name })),r2=$('#r2'),r3=$('#r3');r2.textContent='';r3.textContent='';
+pool.slice(0,4).forEach(function(x,i){if(i)r2.append(el('span','dot','·'));r2.append(nameLink(x))});
+pool.slice(4,16).forEach(function(x,i){if(i)r3.append(el('span','dot','·'));r3.append(nameLink(x))});
+var rest=Math.max(0,pool.length-16);$('#more').textContent=rest?'and '+rest+' more artists in the lineup · changes every visit':''}
+$('#reshuffle').onclick=function(){renderLineup();track('lineup_shuffle')};
+
+Promise.all([getJSON('/content/community-overrides.json',{},{cache:'no-store'}),getJSON('/content/artists.json',[]),getJSON('/api/public/artist-images',{items:[]},{cache:'no-store'})]).then(function(r){
+OV=r[0]||{};ART=Array.isArray(r[1])?r[1]:[];((r[2]||{}).items||[]).forEach(function(i){if(i&&i.artistName)IMG[String(i.artistName).toLowerCase()]=i.image});
+if(ART.length)$('#sArt').textContent=ART.length;
+var m=OV.monthlyArtist;Q=shuffle(cands());if(m&& m.name )Q.unshift({name: m.name ,genres:m.genre,href:m.href});qi=0;setNow(Q[0]);
+var wk=Array.isArray(OV.weeklySongs)?OV.weeklySongs:[];
+if(wk.length){SINGLE=wk[Math.floor(Date.now()/604800000)%wk.length];var s=$('#single');s.href=safe(SINGLE.href);$('#singleT').textContent=(SINGLE.title?SINGLE.title+' · ':'')+(SINGLE.artist||'');$('#singleD').textContent=SINGLE.description||'';s.hidden=false}
+renderLineup();if(mi===1||mi===2)renderMood(mi);
+});
+
+/* PULSE tracklist */
+var FALLBACK=[{id:'',label:'SUNO UPDATE',publishedAt:'2026-08-20',title:'Suno playlists now work offline',summary:'You can save playlists in the Suno app and listen even without a connection.',impact:'You can build a playlist from your own songs and listen on a flight, a train or anywhere without signal.',action:'Update the app, open a playlist and check the download option for offline listening.',url:'https://suno.com/release-notes'} ];
+function fmt(d){var p=String(d||'').slice(0,10).split('-');return p.length===3?p[2]+'.'+p[1]+'.'+p[0]:''}
+function secs(it){var w=[it.title,it.summary,it.impact,it.action].join(' ').split(/\s+/).filter(Boolean).length;return Math.max(45,Math.round(w/180*60))}
+function mmss(s){return (s/60|0)+':'+String(s%60).padStart(2,'0')}
+(function(){var d=new Date(),j=new Date(d.getFullYear(),0,1);$('#wk').textContent=Math.ceil(((d-j)/864e5+j.getDay()+1)/7)})();
+var tracks=$('#tracks');
+function renderNews(list){tracks.textContent='';list.slice(0,8).forEach(function(it,i){
+var li=el('li','trk'),b=el('button');b.type='button';b.setAttribute('aria-expanded','false');
+var ic=el('span','ic');ic.innerHTML=PLAY;b.append(ic,el('span','no mono',String(i+1).padStart(2,'0')),el('span','tt',it.title),el('span','tg',String(it.label||'UPDATE').toUpperCase()),el('span','tm',mmss(secs(it))));
+var body=el('div','body');body.hidden=true;var meta=el('div','meta');meta.append(el('span','',fmt(it.publishedAt)),el('span','',mmss(secs(it))+' read'),el('span','now','● Now playing'));body.append(meta);
+if(it.summary)body.append(el('p','',it.summary));
+if(it.impact||it.action){var sd=el('div','sides');if(it.impact){var a=el('div','side');a.append(el('small','','SIDE A · What it means for me'),el('p','',it.impact));sd.append(a)}if(it.action){var bb=el('div','side b');bb.append(el('small','','SIDE B · Try it now'),el('p','',it.action));sd.append(bb)}body.append(sd)}
+var pr=el('div','prog');pr.append(el('i'));body.append(pr);
+var u=new URL('/news/',location.href);if( it.id )u.hash= it.id ;var acts=el('div','acts');
+var full=el('a','p','Read the full story');full.href=u.href;acts.append(full);
+var sh=el('button','','Share');sh.type='button';sh.onclick=function(){if(navigator.share)navigator.share({title:it.title,url:u.href}).catch(function(){});else copy(u.href).then(function(){sh.textContent='Link copied ✓'})};acts.append(sh);
+var wa=el('a','','WhatsApp');wa.href='https://wa.me/?text='+encodeURIComponent(it.title+ ' | A.I.M.A PULSE\n'+u.href);wa.target='_blank';wa.rel='noopener';acts.append(wa);
+if(it.url){var so=el('a','','Source ↗');so.href=safe(it.url);so.target='_blank';so.rel='noreferrer';acts.append(so)}
+body.append(acts);li.append(b,body);tracks.append(li);
+b.onclick=function(){openTrack(i,true)}});
+openTrack(0,false)}
+var curTrack=0;
+function puPos(i,n){var p=$('#puPos');if(p)p.textContent=(i+1)+' / '+n}
+function openTrack(i,user){var lis=$$('.trk',tracks),target=lis[i],was=target&&target.classList.contains('open');
+lis.forEach(function(li){li.classList.remove('open');$('button',li).setAttribute('aria-expanded','false');$('.body',li).hidden=true;$('.ic',li).innerHTML=PLAY});
+if(!target||(user&&was))return;
+target.classList.add('open');$('button',target).setAttribute('aria-expanded','true');$('.body',target).hidden=false;$('.ic',target).innerHTML=EQ;
+var bar=$('.prog i',target),s=secs((NEWS.length? NEWS:FALLBACK )[i]);bar.style.transition='none';bar.style.width='0';void bar.offsetWidth;
+if(calm())bar.style.width='100%';else{bar.style.transition='width '+s+'s linear';bar.style.width='100%'}
+curTrack=i;puPos(i,lis.length);
+if(user)track('news_play',{position:i+1})}
+function trackStep(d){var lis=$$('.trk',tracks);if(!lis.length)return;openTrack((curTrack+d+lis.length)%lis.length,true);var t=lis[curTrack];if(t&&t.scrollIntoView)t.scrollIntoView({block:'nearest',behavior:calm()?'auto':'smooth'})}
+$('#puPrev').onclick=function(){trackStep(-1)};$('#puNext').onclick=function(){trackStep(1)}
+getJSON('/api/public/content?type=news&limit=8',{items:[]}).then(function(d){NEWS=((d||{}).items||[]).filter(function(x){return x&&x.title});
+NEWS.sort(function(a,b){return String(b.publishedAt||'').localeCompare(String(a.publishedAt||''))});
+var u=$('#upd');if(u)u.textContent=fmt((NEWS[0]||{}).publishedAt)||'--';
+renderNews(NEWS.length? NEWS:FALLBACK )});
+getJSON('/content/resources.json',null).then(function(d){var l=Array.isArray(d)?d:(d&&d.items);if(l&&l.length){var a=$('#sRes'),b=$('#nRes');if(a)a.textContent=l.length;if(b)b.textContent=l.length}});
+
+/* crate arrows */
+var crate=$('#crateRow');
+function cratePitch(){var r=crate.querySelector('.rec');return r?r.getBoundingClientRect().width+26:280}
+$('#crFwd').onclick=function(){crate.scrollBy({left:(getComputedStyle(crate).direction==='rtl'?-1:1)*cratePitch(),behavior:calm()?'auto':'smooth'})};
+$('#crBack').onclick=function(){crate.scrollBy({left:(getComputedStyle(crate).direction==='rtl'?1:-1)*cratePitch(),behavior:calm()?'auto':'smooth'})};
+
+/* idea machine + daily drop content */
+var G=['Mizrahi pop','dark synthwave','Israeli indie rock','psytrance','lo-fi hip hop','cinematic ballad','Yemenite funk','emo trap','acoustic folk','disco house','symphonic metal','Mediterranean reggaeton'],
+M=['bittersweet','euphoric','nostalgic','rebellious','dreamy','heartbroken','playful','defiant'],
+T=['warm oud and 808s','glittering synths','raw live drums','darbuka and grand piano','stacked choir harmonies','vintage tape saturation','breathy female vocals','gritty male vocals'],
+TH=['Missing a friend who moved abroad','The last ride on bus line 5','Falling in love in the supermarket queue','Mom calling at the worst possible moment','The dream you gave up on comes back','An Israeli summer without air conditioning','The message that was never sent','A rooftop party in Tel Aviv','The silence after the argument','Starting over at 40','The dog waiting by the door','Saturday morning at grandma\'s'];
+function idea(){return{theme:rnd(TH),prompt:rnd(G)+', '+rnd(M)+', '+rnd(T)+', catchy chorus, '+(70+(Math.random()*80|0))+' BPM'}}
+var INS=['Write a song about the oldest object in your home. What did it see that you forgot?','Take the last WhatsApp message you sent and turn it into a chorus line.','A song made only of questions. No answers.','Pick a genre you never listen to and combine it with your own voice.','A thank-you letter to someone who does not know they helped you. Now set it to music.','A song set entirely at a bus stop at 2 a.m.','A chorus of only four words. Make it unforgettable.','Mizrahi + synthwave. Don\'t ask, just try.','A lullaby for a tired adult.','Start with the bridge. Only then decide what the verse is.','The smell of Friday morning. What does it sound like?','A love song to the city you grew up in, potholes included.','Change one thing in the prompt of the last song you loved. Just one.','A song that could have played on your grandmother\'s radio in 1975.','Write from the point of view of the neighbors\' cat.','A small protest song against something everyday and annoying. Queues, for example.','The first rain. Only three instruments.','Take a line you once wrote and deleted. Give it a second chance.','A duet between who you were ten years ago and who you are today.','The Dead Sea at noon: slow, heavy, salty. Translate it into sound.','Cheer on one creator in the community today, then write a song about what you heard from them.','A love song without the word "love".','Pick a BPM from the current time. 14:20? Then 142.','A theme song for a series that does not exist yet. What is it called?','Write the lyrics on your phone while walking, without stopping.','Three languages, one song.','The night before something big.','A song that ends quietly. Just dare.','A birthday song for someone who does not like birthdays.','Describe a color that has no name. Now give it a melody.'];
+function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+var now=new Date(),TODAY=ymd(now),insText=INS[Math.floor(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/864e5)%INS.length],SKEY='aima-inspiration-v1';
+
+/* mood knob */
+var GUIDES=[['#start','The first path: from idea to song'],['#hebrew','Making Hebrew sound right'],['#vocals','Instrumental openings and duets'],['#structure','Song structure and tags'],['#edit','Improving an existing version'],['#modes','Scales and modes as a mood language'],['#prompts','Ten prompts from the community']];
+var MOODS=[
+{k:'Create',go:function(){var i=idea();return{lab:'Idea machine',h:i.theme,p:i.prompt,ltr:1,copy:i.theme+'\n'+i.prompt,cta:'To Prompt Lab →',href:'/prompts/',again:1}}},
+{k:'Meet an artist',go:function(){var c=cands();if(!c.length)return{lab:'The lineup',h:'The artist index',p:'Over 100 creators are waiting for you.',cta:'To the index →',href:'/artists/'};var a=rnd(c);setNow(a);return{lab:'From the lineup · now also in the player below',h: a.name ,p:(a.genres?String(a.genres).replace(/,\s*$/,'')+'. ':'')+'Give one listen, and if you like it, show some love.',cta:'Listen ↗',href:artLink(a),ext:1,again:1}}},
+{k:'Listen',go:function(){return SINGLE?{lab:'Single of the week',h:(SINGLE.title?SINGLE.title+' · ':'')+(SINGLE.artist||''),p:SINGLE.description||'The song the community picked this week.',cta:'▶ To the single of the week ↗',href:safe(SINGLE.href),ext:1,cta2:{t:'MUzik Radio ↗',href:ZIK}}:{lab:'On air',h:'MUzik Radio is on air',p:'Music by Israeli creators, 24/7.',cta:'▶ Listen ↗',href:ZIK,ext:1}}},
+{k:'Learn',go:function(){var g=rnd(GUIDES);return{lab:'From the crate',h:g[1],p:'Five minutes of reading, and you will create differently.',cta:'Pull the record →',href:'/guides.html'+g[0],again:1}}},
+{k:'Talk',go:function(){return{lab:'The mixer',h:'The community is waiting for you',p:'A question, a new song, or just saying hi. Someone is already there.',cta:'WhatsApp ↗',href:WA,ext:1,cta2:{t:'Facebook ↗',href:FB}}}},
+{k:'Surprise',go:function(){var j=Math.random()*5|0,r=MOODS[j].go();r.lab='Surprise → '+MOODS[j].k;r.again=1;return r}}
+];
+var knob=$('#knob'),dial=$('#dial'),grip=$('#grip'),mi=0,curAng=0,dragging=false;
+(function(){var g=$('#ticks'),ns='http://www.w3.org/2000/svg';for(var i=0;i<36;i++){var a=i*10*Math.PI/180,l=document.createElementNS(ns,'line'),r1=i%6===0?84:86,r2=92;l.setAttribute('x1',110+Math.sin(a)*r1);l.setAttribute('y1',110-Math.cos(a)*r1);l.setAttribute('x2',110+Math.sin(a)*r2);l.setAttribute('y2',110-Math.cos(a)*r2);l.setAttribute('stroke',i%6===0?'#ff2e88':'#3a323a');l.setAttribute('stroke-width',i%6===0?2.5:1.5);g.append(l)}})();
+MOODS.forEach(function(m,i){var b=el('button','opt',m.k);b.type='button';b.setAttribute('aria-pressed','false');var a=i*60*Math.PI/180;b.style.left=(50+Math.sin(a)*47)+'%';b.style.top=(50-Math.cos(a)*47)+'%';b.onclick=function(){setMood(i,true)};knob.append(b)});
+function rotTo(deg){var d=((deg-curAng)%360+540)%360-180;curAng+=d;grip.style.transform='rotate('+curAng+'deg)'}
+function mark(i){$$('.opt',knob).forEach(function(b,j){b.setAttribute('aria-pressed',j===i?'true':'false')});dial.setAttribute('aria-valuenow',i);dial.setAttribute('aria-valuetext',MOODS[i].k)}
+function setMood(i,user){mi=i;rotTo(i*60);mark(i);renderMood(i);if(user)track('mood',{mood:MOODS[i].k})}
+function renderMood(i){var r=MOODS[i].go(),o=$('#mout');o.textContent='';o.append(el('p','lab',r.lab||MOODS[i].k));o.lastChild.style.margin='0';o.append(el('h3','',r.h));
+if(r.ltr)o.append(el('pre','prompt',r.p));else o.append(el('p','',r.p));
+var acts=el('div','acts'),a=el('a','p',r.cta);a.href=r.href;if(r.ext){a.target='_blank';a.rel='noreferrer'}acts.append(a);
+if(r.cta2){var a2=el('a','',r.cta2.t);a2.href=r.cta2.href;a2.target='_blank';a2.rel='noreferrer';acts.append(a2)}
+if(r.copy){var cb=el('button','','Copy');cb.type='button';cb.onclick=function(){copy(r.copy).then(function(){cb.textContent='Copied ✓'})};acts.append(cb)}
+if(r.again){var ag=el('button','','↻ Another one');ag.type='button';ag.onclick=function(){renderMood(i);track('mood_again',{mood:MOODS[i].k})};acts.append(ag)}
+o.append(acts)}
+function angOf(e){var r=dial.getBoundingClientRect(),x=e.clientX-(r.left+r.width/2),y=e.clientY-(r.top+r.height/2);return (Math.atan2(x,-y)*180/Math.PI+360)%360}
+dial.addEventListener('pointerdown',function(e){dragging=true;try{dial.setPointerCapture(e.pointerId)}catch(_){}grip.classList.add('drag');moveK(e)});
+function moveK(e){if(!dragging)return;rotTo(angOf(e));var i=Math.round((((curAng%360)+360)%360)/60)%6;if(i!==mi){mi=i;mark(i)}}
+function endK(){if(!dragging)return;dragging=false;grip.classList.remove('drag');setMood(mi,true)}
+dial.addEventListener('pointermove',moveK);dial.addEventListener('pointerup',endK);dial.addEventListener('pointercancel',endK);
+dial.addEventListener('keydown',function(e){var k=e.key;if(k==='ArrowRight'||k==='ArrowUp'){e.preventDefault();setMood((mi+1)%6,true)}else if(k==='ArrowLeft'||k==='ArrowDown'){e.preventDefault();setMood((mi+5)%6,true)}else if(k==='Home'){e.preventDefault();setMood(0,true)}});
+setMood(0,false);
+
+/* daily drop */
+function showDrop(){var s=store(SKEY)||{};if(s.last!==TODAY){var y=new Date();y.setDate(y.getDate()-1);s.streak=(s.last===ymd(y)?(s.streak||0)+1:1);s.last=TODAY;store(SKEY,s)}
+$('#dropBtn').hidden=true;var t=$('#dropText');t.textContent=insText;t.hidden=false;$('#streak').textContent=s.streak||1;$('#dropLab').textContent='Drop of the day · '+now.getDate()+'.'+(now.getMonth()+1);
+$('#dropShare').href='https://wa.me/?text='+encodeURIComponent(' The A.I.M.A daily drop:\n'+insText+'\n'+location.origin+'/#mood');$('#dropActs').hidden=false}
+$('#dropBtn').onclick=function(){var b=this;track('drop_play');if(calm()){showDrop();$('#dropText').focus();return}b.classList.add('playing');setTimeout(function(){b.classList.remove('playing');showDrop();$('#dropText').focus({preventScroll:true})},900)};
+var st=store(SKEY)||{};$('#streak').textContent=st.streak||0;if(st.last===TODAY)showDrop();
+function cd(){var n=new Date(),m=new Date(n);m.setHours(24,0,0,0);var s=Math.max(0,(m-n)/1000|0);$('#cd').textContent=[s/3600|0,(s%3600)/60|0,s%60].map(function(v){return String(v).padStart(2,'0')}).join(':')}
+cd();setInterval(cd,1000);
+
+/* newsletter */
+var f=$('#sf'),msg=$('.msg',f),sb=$('button',f);
+f.addEventListener('submit',function(e){e.preventDefault();var em=$('input[type=email]',f).value.trim();
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){msg.textContent='That email address does not look valid.';return}
+if(!$('input[type=checkbox]',f).checked){msg.textContent='Please agree to receive updates to subscribe.';return}
+sb.disabled=true;msg.textContent='Sending…';
+fetch('/api/public/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em,consent:true,source:'home',website:$('.hp',f).value})})
+.then(function(r){return r.json().catch(function(){return{}}).then(function(j){return{ok:r.ok,j:j}})})
+.then(function(x){if(x.ok){msg.textContent='You are subscribed. The next tracklist is on its way.';f.reset();track('subscribe')}else msg.textContent=x.j.message||'Something went wrong, please try again in a moment.';sb.disabled=false})
+.catch(function(){msg.textContent='No connection right now, please try again.';sb.disabled=false})});
+})();
+</script>
+<script src="/aima-radio.js?v=5" defer></script>
+<script src="/aima-find.js?v=2" defer></script>
+</body>
+</html>

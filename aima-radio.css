@@ -26,3 +26,5 @@ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))!important}
 .find-res b{display:block;font-size:15px;line-height:1.3;overflow-wrap:anywhere}.find-res small{display:block;color:var(--muted);font-size:12px;overflow-wrap:anywhere}
 .find-res .none{grid-column:1/-1;color:var(--muted);padding:8px 2px}
 .find-more{margin:18px 0 0}
+.lang{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid #3a313b;color:var(--ink,#f6f1f4);font-size:13px;font-weight:800;text-decoration:none;direction:ltr;margin-inline-end:8px;flex:none}
+.lang:hover,.lang:focus-visible{border-color:#ff2e88;color:#ff2e88}
