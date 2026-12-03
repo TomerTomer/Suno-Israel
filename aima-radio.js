@@ -54,4 +54,9 @@ function loop(){poll().then(render);}
 loop();
 pollTimer=setInterval(function(){if(!document.hidden)poll();},15000);
 renderTimer=setInterval(render,5000);
+var hero=document.getElementById('heroPlay');
+if(hero){
+ hero.addEventListener('click',function(){btn.click();});
+ new MutationObserver(function(){var on=btn.getAttribute('aria-pressed');hero.setAttribute('aria-pressed',on);hero.setAttribute('aria-label',on==='true'?'עצור את רדיו ZIK.AIR':'נגן את רדיו ZIK.AIR');}).observe(btn,{attributes:true,attributeFilter:['aria-pressed']});
+}
 })();

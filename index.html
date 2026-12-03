@@ -262,7 +262,7 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 }
 .stl i{font-style:normal;white-space:nowrap}.stl{text-align:center;line-height:1.7}
 </style>
-<link rel="stylesheet" href="./aima-radio.css?v=1">
+<link rel="stylesheet" href="./aima-radio.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">דלג לתוכן המרכזי</a>
@@ -286,10 +286,10 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 <div class="tl"><span id="clock">00:00</span><span class="stl"><i><b id="sArt">100+</b> ARTISTS</i> · <i><b>8,000+</b> MEMBERS</i> · <i><b id="sRes">41</b> RESOURCES</i> · <i><b>LIVE</b></i></span><span>∞</span></div>
 <div class="transport">
 <button class="tbtn" type="button" id="heroPrev" aria-label="האמן הקודם"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 4v16L9 12zM5 4h2v16H5z"/></svg></button>
-<a class="playbig" href="https://www.facebook.com/groups/1601365750504814" target="_blank" rel="noreferrer" aria-label="היכנסו לקהילה בפייסבוק"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></a>
+<button class="playbig" type="button" id="heroPlay" aria-pressed="false" aria-label="נגן את רדיו ZIK.AIR"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
 <button class="tbtn" type="button" id="heroNext" aria-label="אמן הבא"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4v16l10-8zM17 4h2v16h-2z"/></svg></button>
 </div>
-<p class="hint">Play מכניס אתכם לקהילה · Next מגריל לכם אמן לנגן</p>
+<p class="hint">Play מנגן את רדיו ZIK.AIR · Next מגריל לכם אמן לנגן</p>
 </section>
 
 <!-- RADIO -->
@@ -656,6 +656,6 @@ fetch('/api/public/subscribe',{method:'POST',headers:{'content-type':'applicatio
 .catch(function(){msg.textContent='אין חיבור כרגע, נסו שוב.';sb.disabled=false})});
 })();
 </script>
-<script src="./aima-radio.js?v=1" defer></script>
+<script src="./aima-radio.js?v=2" defer></script>
 </body>
 </html>

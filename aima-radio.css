@@ -13,3 +13,5 @@
 .radio-credit a{color:var(--ink)}
 .radio-btn.live::after{content:"";position:absolute}
 @media(max-width:700px){.radio-card{padding:16px}.radio-credit{width:100%}}
+.playbig{border:0;cursor:pointer;font:inherit}
+.playbig .i-pause{display:none;margin-left:0}.playbig[aria-pressed=true] .i-play{display:none}.playbig[aria-pressed=true] .i-pause{display:block}
