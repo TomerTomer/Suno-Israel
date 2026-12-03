@@ -262,6 +262,7 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 }
 .stl i{font-style:normal;white-space:nowrap}.stl{text-align:center;line-height:1.7}
 </style>
+<link rel="stylesheet" href="./aima-radio.css?v=1">
 </head>
 <body>
 <a class="skip" href="#main">דלג לתוכן המרכזי</a>
@@ -290,6 +291,15 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 </div>
 <p class="hint">Play מכניס אתכם לקהילה · Next מגריל לכם אמן לנגן</p>
 </section>
+
+<!-- RADIO -->
+<section class="sec radio" id="radio" aria-labelledby="radioT"><div class="shell">
+<div class="radio-card">
+<audio id="zikair-audio" preload="none"></audio>
+<button class="radio-btn" type="button" id="zikair-play" aria-pressed="false" aria-label="נגן את רדיו ZIK.AIR"><svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<div class="radio-info"><p class="lab" id="radioT">ON AIR · רדיו חי של מוזיקת AI</p><p class="radio-now" id="zikair-now-text" dir="auto" aria-live="off">ZIK.AIR רדיו חי</p><p class="radio-msg" id="zikair-msg" role="status"></p></div>
+<p class="radio-credit">מופעל על ידי <a href="https://zikairadio.com" target="_blank" rel="noopener">ZIK.AIR</a></p>
+</div></div></section>
 
 <!-- PULSE -->
 <section class="sec" id="pulse" aria-labelledby="pulseT"><div class="shell">
@@ -646,5 +656,6 @@ fetch('/api/public/subscribe',{method:'POST',headers:{'content-type':'applicatio
 .catch(function(){msg.textContent='אין חיבור כרגע, נסו שוב.';sb.disabled=false})});
 })();
 </script>
+<script src="./aima-radio.js?v=1" defer></script>
 </body>
 </html>
