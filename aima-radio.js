@@ -1,7 +1,7 @@
 (function(){
 'use strict';
 var EN=document.documentElement.lang==='en';
-var S=EN?{play:'Play MUzik Radio',stop:'Stop MUzik Radio',live:'MUzik Radio · On air',idle:S.idle,conn:'Connecting…',na:'MUzik Radio is not available here right now. You can listen directly at zikairadio.com'}:{play:S.play,stop:S.stop,live:S.live,idle:S.idle,conn:S.conn,na:S.na};
+var S=EN?{play:'Play MUzik Radio',stop:'Stop MUzik Radio',live:'MUzik Radio · On air',idle:'MUzik Radio · Fresh MUzik',conn:'Connecting…',na:'MUzik Radio is not available here right now. You can listen directly at zikairadio.com'}:{play:'נגן את MUzik Radio',stop:'עצור את MUzik Radio',live:'MUzik Radio · בשידור חי',idle:'MUzik Radio · Fresh MUzik',conn:'מתחבר…',na:'MUzik Radio לא זמין כאן כרגע. אפשר להאזין ישירות ב-zikairadio.com'};
 var STREAM='https://stream.zikairadio.com/zikair.mp3?src=aimawebsite';
 var NOW_URL='https://live.zikairadio.com/now-playing.json';
 var audio=document.getElementById('zikair-audio'),btn=document.getElementById('heroPlay'),
