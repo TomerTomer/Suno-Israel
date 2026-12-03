@@ -1,0 +1,15 @@
+.radio{padding:8px 0 28px}
+.radio-card{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:18px 22px}
+.radio-btn{flex:none;width:60px;height:60px;border-radius:50%;border:0;background:var(--pink);color:#fff;cursor:pointer;display:grid;place-items:center;transition:transform .15s}
+.radio-btn:hover{transform:scale(1.05)}
+.radio-btn svg{width:26px;height:26px}
+.radio-btn .i-pause{display:none}.radio-btn[aria-pressed=true] .i-play{display:none}.radio-btn[aria-pressed=true] .i-pause{display:block}
+.radio-info{flex:1;min-width:200px}
+.radio-info .lab{margin:0 0 4px}
+.radio-now{margin:0;font-size:18px;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+.radio-now a{color:var(--pink);text-decoration:none}.radio-now a:hover{text-decoration:underline}
+.radio-msg{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.radio-credit{margin:0;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--muted)}
+.radio-credit a{color:var(--ink)}
+.radio-btn.live::after{content:"";position:absolute}
+@media(max-width:700px){.radio-card{padding:16px}.radio-credit{width:100%}}
