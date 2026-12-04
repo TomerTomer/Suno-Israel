@@ -95,7 +95,7 @@ A.getJSON('../content/resources.json',null).then(function(d){var list=Array.isAr
 var cats={};ALL.forEach(function(r){cats[ r.cat ]=(cats[ r.cat ]||0)+1});
 $('#nR').textContent=ALL.length;$('#nC').textContent=Object.keys(cats).length;
 var picks=$('#picks');ALL.filter(function(r){return r.featured}).slice(0,8).forEach(function(r,i){picks.append(recEl(r,i))});if(!picks.children.length)picks.closest('section').hidden=true;
-var ch=$('#chips');[''].concat(Object.keys(cats).sort(function(a,b){return cats[b]-cats[a]})).forEach(function(k){var b=el('button','chip',k?k+' · '+cats[k]:'הכול · '+ALL.length);b.type='button';b.setAttribute('aria-pressed',k===cat?'true':'false');
+var ch=$('#chips');[''].concat(Object.keys(cats).sort(function(a,b){if(a==='קידום')return -1;if(b==='קידום')return 1;return cats[b]-cats[a]})).forEach(function(k){var b=el('button','chip',k?k+' · '+cats[k]:'הכול · '+ALL.length);b.type='button';b.setAttribute('aria-pressed',k===cat?'true':'false');
 b.onclick=function(){cat=k;$$('.chip',ch).forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');render();A.track('resource_filter',{cat:k||'all'})};ch.append(b)});
 render()});
 function render(){var bins=$('#bins'),list=ALL.filter(function(r){if(cat&& r.cat !==cat)return false;return !term||(r.title+' '+r.desc+' '+ r.cat ).toLowerCase().indexOf(term)>-1});
