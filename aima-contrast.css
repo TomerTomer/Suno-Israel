@@ -1,0 +1,44 @@
+/* Readability fixes for old-style pages (Dec 4, 2026).
+   The bundle was built for a light page: surfaces used var(--ink) as a background
+   and hardcoded dark greys for text. On the dark palette those became light-on-light. */
+/* dark surfaces that used var(--ink) as background */
+.dark-panel,.week-song-card,.builder-output,.pulse-side,.feature-story-art{background:#17111a;color:#f6f1f4;border-color:rgba(246,241,244,.16)}
+/* buttons that used var(--ink) as background: pink with white text */
+.header-cta,.button.primary,.platform-links a,.filter-row button.active,.filter-row button:hover,.load-more:hover,.builder-tricks button[aria-pressed=true],.accessibility-options button[aria-pressed=true],.article-song>span{background:#e11d7a;color:#fff;border-color:#e11d7a}
+.filter-row button{color:#f6f1f4}
+/* light cards become dark cards */
+.lead-story,.news-intro-grid,.tag-bank,.micro-tricks,.resource-search,.resource-card,.radio-community-grid>*,.artist-search,.directory-card,.photo-request-form,.article-song,.recipe-card,.featured-artist:hover,.resource-card:hover,.recipe-card:hover,.directory-card:hover{background:rgba(255,255,255,.06);color:#f6f1f4;border-color:rgba(246,241,244,.18)}
+.radio-community-grid>*.radio-support-card,.resource-card.featured{background:#ffd2df;color:#10100f}
+.sound-card{background:rgba(22,16,26,.94);color:#f6f1f4}
+.aima-next{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.2)!important;color:#fff!important}
+.aima-next p{color:#fff!important}.aima-next a{color:#fff!important;border-color:rgba(255,255,255,.4)!important}
+/* form fields keep readable text */
+input,select,textarea{color:#10100f}
+/* hardcoded dark greys on the dark page */
+.hero-lede,.section-head>p,.featured-artist p,.week-song-footer span,.news-intro-grid p,.lead-copy p,.editorial-card p,.guides-grid p,.news-list p,.prompt-library-head>p,.tag-bank>p,.tag-bank span,.micro-tricks p,.resource-search small,.resource-card p,.resource-card-bottom small,.radio-community .section-head>p,.radio-notes p,.event-card p,.events-empty p,.inner-hero>p:last-child,.artist-search small,.artist-sync-note,.artist-sort,.directory-copy p,.artist-action-message,.empty-state span,.photo-update-intro p,.photo-request-preview p,.photo-form-status,.article-question,.article-toc a,.article-song p,.article-song-intro,.legal-page p,.cookie-preferences small,.pulse-meta,.pulse-summary,.brand-sub{color:#cfc6cb}
+.radio-community-grid>*>p:not(.eyebrow){color:#cfc6cb}
+.radio-community-grid>.radio-support-card>p:not(.eyebrow){color:#3a3236}
+.article-body>p{color:#eee8ec}
+.article-subtitle,.photo-consent a,.legal-page a{color:#ff8fbf}
+.article-toc a:hover{color:#ff8fbf}
+.tag{color:#10100f}
+.builder-tricks button{color:#10100f}
+.builder-tricks button[aria-pressed=true]{background:#10100f;color:#fff;border-color:#10100f}
+.prompt-clinic,.prompt-clinic small,.prompt-clinic p{color:#fff}
+.prompt-clinic .copy-prompt{color:#fff;border-color:#fff}
+.prompt-builder em,.prompt-builder h2 em{color:#a3004f}
+.article-ai,.article-hero-art small{color:#fff}
+.radio-support-card>span,.radio-support-card span{color:#3a3236}
+.site-header .brand-sub,.brand-sub{color:#b7adb3!important}
+#promotion-guide,#promotion-guide *{color:#10100f}
+#promotion-guide a,#promotion-guide b{color:#7a0036}
+main a:not([class]),.legal-page a,.photo-request-form a:not([class]){color:#ff8fbf}
+.photo-file-field small{color:#fff}
+pre{background:#120e13;color:#f6f1f4}
+details{background:#16101a;color:#f6f1f4}
+details p.source,.source{color:#b7adb3}
+.pulse-admin,.pulse-admin-card{background:#17111a;color:#f6f1f4}
+.legal-summary,.legal-summary p{color:#10100f}
+.card .tag{color:#b7adb3}
+p.lead{color:#cfc6cb}
+.pulse-admin p{color:#cfc6cb}
