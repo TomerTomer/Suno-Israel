@@ -1,0 +1,32 @@
+/* Events page: dark footer, readable buttons, card layout (Dec 4) */
+.footer{background:#070608;color:#fff;border-top:1px solid rgba(255,255,255,.1)}
+.footer h4,.community-app-strip>span,.footer-brand p{color:#ff4b9a}
+.footer a{color:#d9d1d6}.footer a:hover{color:#fff}
+.footer-bottom{color:#a79ea4;border-top-color:rgba(255,255,255,.14)}
+.footer-bottom a,.footer-legal button{color:#d9d1d6}
+.community-app-strip{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.22)}
+.community-app-strip h2{color:#fff}.community-app-strip p{color:#cfc6cb}
+.community-app-links a{color:#fff;border-color:rgba(255,255,255,.4)}
+.community-app-links a:hover{color:#ff4b9a;border-color:#ff4b9a}
+.button.primary{background:#ff3f73;border-color:#ff3f73;color:#fff}
+.button.primary:hover{background:#ff5a8a;border-color:#ff5a8a}
+.button.ghost{background:transparent;border-color:rgba(255,255,255,.38);color:#fff}
+.button.ghost:hover{background:#ff3f73;border-color:#ff3f73;color:#fff}
+.events-hero{padding-block:48px 28px}
+.events-head h2{color:#fff}
+.event-grid{display:grid;gap:14px}
+.event-card{border:1px solid rgba(255,255,255,.14);border-radius:20px;background:linear-gradient(135deg,rgba(255,63,115,.12),rgba(255,255,255,.03));min-height:0;padding:24px 26px;color:#fff}
+.event-card:hover{background:linear-gradient(135deg,rgba(255,63,115,.24),rgba(255,255,255,.05));border-color:#ff3f73;padding-inline:26px;transform:translateY(-2px)}
+.event-card h2{color:#fff;font-size:clamp(22px,4.2vw,30px)}
+.event-card p{color:#cfc6cb}
+.event-card>div:nth-child(2)>b{color:#ff4b9a}
+.event-date span{color:#ff3f73}.event-date small{color:#e9e2e6}
+.event-card>strong{color:#fff;border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:9px 16px;white-space:nowrap}
+.event-card:hover>strong{background:#ff3f73;border-color:#ff3f73}
+.events-empty{margin-top:72px}
+.events-empty p{color:#cfc6cb}
+.ev-note{color:#cfc6cb}
+@media(max-width:700px){.event-card{padding:20px}.event-card:hover{padding-inline:20px}.events-hero{padding-block:36px 20px}.events-empty{margin-top:48px;gap:34px}}
+.utility-button{background:#17131a;color:#fff;border:1px solid rgba(255,255,255,.3)}
+.aima-next{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.2)!important;color:#fff!important}
+.aima-next p{color:#fff!important}.aima-next a{color:#fff!important;border-color:rgba(255,255,255,.4)!important}
