@@ -6,7 +6,7 @@
   const WA = 'https://chat.whatsapp.com/Fszh7OgvNE082s4bOLvMuI?s=sh&p=i&iam=2';
   const FB = 'https://www.facebook.com/groups/1601365750504814';
   const ZIK = 'https://zikairadio.com/';
-  const LIVE = 'https://sunoisrael.com/hg-Y-vraj-i/?live=ldRN9L5tS';
+  const LIVE = 'https://sunoisrael.com/hg-Y-vraj-i/?live=ly7KaKqew';
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const bdi = (h) => h.replace(/(>[^<]*)/g, (t) => t.replace(/\b(A\.I\.M\.A|Suno|ZIK|106FM|PULSE)\b/g, '<bdi dir="ltr">$1</bdi>'));
   const safe = (u) => { try { const x = new URL(u, location.href); return /^https?:$/.test(x.protocol) ? x.href : '#'; } catch (e) { return '#'; } };
