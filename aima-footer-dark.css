@@ -8,3 +8,5 @@
 .community-app-strip h2{color:#fff}.community-app-strip p{color:#cfc6cb}
 .community-app-links a{color:#fff;border-color:rgba(255,255,255,.4)}
 .community-app-links a:hover{color:#ff4b9a;border-color:#ff4b9a}
+/* Dark accessibility button, same as events page */
+.utility-button{background:#17131a;color:#fff;border:1px solid rgba(255,255,255,.3)}
