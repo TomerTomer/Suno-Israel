@@ -1532,5 +1532,57 @@
     "suno": "",
     "soundcloud": "",
     "image": ""
+  },
+  {
+    "name": "MoshDa",
+    "genres": "Pop, ישראלי, רוסית",
+    "spotify": "",
+    "youtube": "https://www.youtube.com/@moshikoda",
+    "other": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "suno": "",
+    "soundcloud": "",
+    "image": ""
+  },
+  {
+    "name": "אביתר פרץ",
+    "genres": "",
+    "spotify": "",
+    "youtube": "https://youtube.com/@aimusic079?si=1tMX7iM6CXyOR8s2",
+    "other": "",
+    "instagram": "https://www.instagram.com/ai.music079?knvt=YXUzbjNxanI0M21j",
+    "facebook": "",
+    "tiktok": "https://www.tiktok.com/@ai.music079?_r=1&_t=ZS-9BwkdwL5K0E",
+    "suno": "https://suno.com/@eviatarperets",
+    "soundcloud": "",
+    "image": ""
+  },
+  {
+    "name": "fly high",
+    "genres": "Rock, Hip-Hop, Turkish, Authentic",
+    "spotify": "",
+    "youtube": "",
+    "other": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "suno": "https://suno.com/@satumbensatum",
+    "soundcloud": "",
+    "image": ""
+  },
+  {
+    "name": "איתן נצר",
+    "genres": "פופ ישראלי, בלדות, שירי אהבה ותקווה",
+    "spotify": "https://open.spotify.com/artist/6eWRiBMewom5anjTgf9lri",
+    "youtube": "https://www.youtube.com/@eitan.Netzer",
+    "other": "https://eitan-netzer.pages.dev/",
+    "instagram": "https://www.instagram.com/eitan_netzer/",
+    "facebook": "https://www.facebook.com/profile.php?id=61596225236426",
+    "tiktok": "https://www.tiktok.com/@eitan.netzer",
+    "suno": "",
+    "soundcloud": "",
+    "image": ""
   }
 ]
