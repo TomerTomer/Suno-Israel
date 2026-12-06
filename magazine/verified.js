@@ -39,6 +39,41 @@ window.AIMA_MAG={
  },
  "stories": [
   {
+   "id": "youtube",
+   "kind": "thumb",
+   "tag": "פלטפורמות",
+   "date": "04.12.2026",
+   "site": "YouTube Blog, Digital Music News ו-Axios",
+   "img": "img/youtube-app.jpg",
+   "alt": "יד מחזיקה טלפון שעל מסכו מסך הפתיחה של אפליקציית YouTube",
+   "credit": "צילום: SCBY, CC BY-SA 4.0, דרך Wikimedia Commons (צילום מ-2015)",
+   "head": "יוטיוב מוציאה מוזיקה שנוצרה כולה ב-AI מקופת תשלומי המנויים",
+   "body": "בהודעה מ-4 בדצמבר יוטיוב מודיעה על שלושה שינויים: זיהוי קול שמאתר חיקויי AI של קול השירה של אמנים שמצטרפים לתוכנית, עם אפשרות לבקש הסרה. הוצאת שירים שנוצרו כולם ב-AI מקופת תשלומי המנויים. הם יוכלו עדיין להרוויח מפרסומות, אבל לא מהקופה המשותפת. ועדכון המלצות שמעדיף מוזיקה שנוצרה בידי אדם ומסמן שירים שבהם ל-AI תפקיד משמעותי. בניגוד ל-Tidal, יוטיוב לא אוסרת מוזיקת AI אלא מסמנת לה גבולות.",
+   "src": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+   "urls": [
+    "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+    "https://www.digitalmusicnews.com/2026/12/04/youtube-ai-guardrails-announced/",
+    "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+   ],
+   "iso": "2026-12-04"
+  },
+  {
+   "id": "prs",
+   "kind": "quote",
+   "tag": "משפט",
+   "date": "03.12.2026",
+   "site": "MBW",
+   "quote": "\"Music is not simply data to be mined.\"",
+   "head": "PRS הבריטית מצטרפת לתביעת Koda נגד Suno בדנמרק",
+   "body": "כך אמר מנכ\"ל PRS, Ben McOwen Wilson, בהודעה מ-3 בדצמבר. ארגון הזכויות הבריטי מצטרף לתביעה שהגישה Koda הדנית בנובמבר 2025, ומוסיף לראיות יצירות כמו Take On Me של a-ha, Fix You של Coldplay, Wonderwall של Oasis ו-Last Christmas של Wham!. חוות דעת מוזיקולוגית בתיק קבעה שתוצר של Suno הוא \"ללא כל ספק\" גרסת כיסוי של Take On Me. התיק נמצא בבית המשפט הגבוה המזרחי של דנמרק, אחרי ש-GEMA הגרמנית כבר ניצחה נגד Suno בערכאה ראשונה במינכן ביולי.",
+   "src": "https://www.musicbusinessworldwide.com/prs-joins-kodas-copyright-lawsuit-against-suno-in-denmark-citing-music-by-a-ha-coldplay-oasis-and-wham/",
+   "urls": [
+    "https://www.musicbusinessworldwide.com/prs-joins-kodas-copyright-lawsuit-against-suno-in-denmark-citing-music-by-a-ha-coldplay-oasis-and-wham/",
+    "https://www.digitalmusicnews.com/2026/12/03/prs-for-music-koda-suno-suit/"
+   ],
+   "iso": "2026-12-03"
+  },
+  {
    "id": "elevenlabs",
    "kind": "text",
    "tag": "כסף",
