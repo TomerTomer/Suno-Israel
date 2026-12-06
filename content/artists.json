@@ -1584,5 +1584,31 @@
     "suno": "",
     "soundcloud": "",
     "image": ""
+  },
+  {
+    "name": "MYCO",
+    "genres": "",
+    "spotify": "",
+    "youtube": "https://youtube.com/@omerkimchi?si=Yt8w3fTb2tf9Oui2",
+    "other": "",
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "suno": "https://suno.com/@itsmyco",
+    "soundcloud": "",
+    "image": ""
+  },
+  {
+    "name": "אורלי שוקרון אלגמיל",
+    "genres": "פופ ישראלי בלדות מרגשות פופ ים־תיכוני מוזיקת השראה מוזיקה רוחנית ואמונה",
+    "spotify": "",
+    "youtube": "https://youtube.com/@orli277",
+    "other": "",
+    "instagram": "https://www.instagram.com/orlichocron1/",
+    "facebook": "https://www.facebook.com/orli.elgamil",
+    "tiktok": "https://www.tiktok.com/@lovelight120",
+    "suno": "https://suno.com/@orli277",
+    "soundcloud": "https://on.soundcloud.com/ePoPJCV0Gg9o0LkTK5",
+    "image": ""
   }
 ]
