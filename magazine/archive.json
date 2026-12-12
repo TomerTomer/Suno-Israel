@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "title": "מהי המשמעות למוזיקה של פסיקת בית המשפט בעניין ⁦Getty Images⁩ ו-⁦Stability AI⁩?",
+      "originalTitle": "What does the Getty Images / Stability AI ruling mean for music?",
+      "url": "https://musically.com/2026/12/11/what-does-the-getty-images-stability-ai-ruling-mean-for-music/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "title": "⁦Bond Capital⁩ מנצחת בחלק מהמאבק על צווי צירוף בתיק UMG נגד Suno",
+      "originalTitle": "Bond Capital Scores Partial UMG v. Suno Subpoena Battle Win, MLC Reiterates Its Opposition to Udio's ‘Unprecedented' Streaming Data Demand",
+      "url": "https://www.digitalmusicnews.com/2026/12/10/umg-v-suno-subpoena-updates/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "title": "מפיצי מוזיקה מתמודדים עם מוזיקה מלאכותית",
+      "originalTitle": "How are distributors tackling AI music? We asked three to find out",
+      "url": "https://musically.com/2026/12/10/how-are-distributors-tackling-ai-music-we-asked-three-to-find-out/",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "title": "LANDR פותחת תוכנית רישוי AI הוגנת לאמנים",
+      "originalTitle": "LANDR opens Fair Trade AI licensing program to artists on any distributor, offering $10 per-track advances",
+      "url": "https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "title": "Suno מבקשת מבית משפט לבטל תביעה קבוצתית",
+      "originalTitle": "Suno asks court to dismiss Jason Isbell and The Chicks' expanded class action, claiming it would create a ‘shadow state law IP regime'",
+      "url": "https://www.musicbusinessworldwide.com/suno-asks-court-to-dismiss-jason-isbell-and-the-chicks-expanded-class-action-claiming-it-would-create-a-shadow-state-law-ip-regime/",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "title": "AI הפכה הונאת סטרימינג לתעשייה",
+      "originalTitle": "AI turned streaming fraud into an industry. The fix starts at the upload gate.",
+      "url": "https://www.musicbusinessworldwide.com/ai-turned-streaming-fraud-into-an-industry-the-fix-starts-at-the-upload-gate/",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "title": "רוב השוודים רוצים סימון ברור של מוזיקה שנוצרה באמצעות AI",
+      "originalTitle": "New Study From IFPI Sweden Finds Four in Five Swedes Want Fully AI-Generated Music to Be Clearly Labeled",
+      "url": "https://www.digitalmusicnews.com/2026/12/09/ifpi-sweden-ai-music-labels-study/",
+      "publishedAt": "2026-12-09"
+    },
     {
       "title": "⁦Migu Music⁩ משיקה מודל AI למוזיקת 'Guofeng' סינית",
       "originalTitle": "China Mobile's Migu Music launches AI model for Chinese ‘Guofeng' music, says it beats Google's Lyria",
@@ -11,6 +53,18 @@
       "title": "פרסי המלחינים ⁦The Ivors⁩ אוסרים שירים עם תוכן AI",
       "originalTitle": "UK's Ivors songwriter awards bar works containing AI-generated material, replacing 90% human-authorship rule",
       "url": "https://www.musicbusinessworldwide.com/uks-ivors-songwriter-awards-bar-works-containing-ai-generated-material-replacing-90-human-authorship-rule/",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "title": "⁦The Ivors⁩ מחמירה את הכללים לשימוש בבינה מלאכותית",
+      "originalTitle": "The Ivors songwriting awards toughen up rules on use of AI",
+      "url": "https://musically.com/2026/12/08/the-ivors-songwriting-awards-toughen-up-rules-on-use-of-ai/",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "title": "Korg מרחיבה את '⁦logue SDK⁩ עם פיתוחים קהילתיים ובינה מלאכותית",
+      "originalTitle": "Korg’s ‘logue SDK Renaissance: AI And Community Developers Expanding Platform's Options",
+      "url": "https://www.synthtopia.com/content/2026/12/08/korgs-logue-sdk-renaissance-ai-and-community-developers-expanding-platforms-options/",
       "publishedAt": "2026-12-08"
     },
     {
@@ -42,6 +96,24 @@
       "originalTitle": "Electronic Artist Zanther Slaps Udio With DMCA and Infringement Lawsuit, Citing Multiple Soundalike Outputs from Earlier in 2026",
       "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/",
       "publishedAt": "2026-12-07"
+    },
+    {
+      "title": "Tidal מסירה 29 מיליון שירים שנוצרו ב-AI",
+      "originalTitle": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "title": "Zanther תובע את Udio על שימוש בבינה מלאכותית",
+      "originalTitle": "Indie artist Zanther sues Udio, alleging AI generator recreated his song's chorus from a prompt naming only him",
+      "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "title": "YouTube קוטעת שירים 'של רק AI' מתשלומי מנוי",
+      "originalTitle": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "publishedAt": "2026-12-05"
     },
     {
       "title": "⁦Universal Music⁩ מגיבה להתנגדות של Nvidia לצו הקריאה",
