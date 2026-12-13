@@ -176,3 +176,6 @@
 .mag-brand { display: flex; flex-direction: column; align-items: flex-start; line-height: 1; }
 .mag-brand-sub { font-size: 9px; font-weight: 400; letter-spacing: .2em; opacity: .6; margin-top: 4px; direction: ltr; }
 .mag-page .mag-quotecard { background: #171219; color: #f6f1f4; }
+
+/* Keep the illustration credit legible on its light label in dark mode. */
+.mag-page .mag .mag-cover-img figcaption { color: #302736; }

@@ -4,40 +4,95 @@ window.AIMA_MAG={
   "urls": [
    "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/",
    "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-   "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/"
+   "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+   "https://tidal.com/magazine/article/our-defense-of-human-creativity-begins/1-99824",
+   "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+   "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
   ],
-  "kicker": "הכתבה המרכזית · 24.11.2026",
-  "head": "Tidal תסרב לכל מוזיקה שנוצרה כולה ב-AI",
-  "body": "מה-9 בדצמבר Tidal תדחה ותסיר כל רצועה שנוצרה כולה ב-AI. רצועות שנעזרו בכלי AI אבל לא נוצרו רק בהם יתקבלו. לפי Tidal, 43% מהרצועות שנשלחו אליה ב-90 הימים האחרונים זוהו ככאלה.",
-  "src": "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/",
-  "site": "MBW",
+  "kicker": "הכתבה המרכזית · 09.12.2026",
+  "head": "Tidal החלה להסיר מוזיקה שנוצרה כולה בבינה מלאכותית",
+  "body": "מ-9 בדצמבר Tidal דוחה העלאות חדשות שהיא מזהה כרצועות שנוצרו כולן ב-AI, והחלה להסיר אותן גם מהקטלוג. ב-WIRED דווח על כ-29 מיליון רצועות שמיועדות להסרה, לא על הסרה שהושלמה. הקלטות שמשלבות חומר שיצר אדם עדיין עשויות להתקבל, בכפוף למדיניות. יוצרים שחושבים שרצועה שלהם סומנה בטעות יכולים לבקש בדיקה חוזרת.",
+  "src": "https://tidal.com/magazine/article/our-defense-of-human-creativity-begins/1-99824",
+  "site": "Tidal",
   "img": "img/tidal-headphones.jpg",
   "alt": "אוזניות על שולחן כהה ולידן טלפון",
   "credit": "תמונה להמחשה: wu yi takeshi2, CC0 (Unsplash), דרך Wikimedia Commons"
  },
  "numbers": {
-  "head": "המספרים מאחורי ההחלטה, לפי Tidal",
-  "note": "כל המספרים מהודעת Tidal כפי שדווחה ב-MBW.",
+  "head": "מה עומד מאחורי ההסרה של Tidal",
+  "note": "נתוני ההגשות וההסרות הצפויות מדיווח WIRED שפורסם ב-Ars Technica. מספר הרצועות שהוסרו בגלל התחזות מגיע מ-Tidal.",
   "items": [
    [
-    "27M",
-    "רצועות בקטלוג מסומנות כ-AI מלא, 6.3% מכל המוזיקה"
+    "29M",
+    "רצועות שמיועדות להסרה, לפי הערכה שדווחה ב-WIRED"
    ],
    [
-    "96%",
-    "מהן לא קיבלו אף השמעה ב-3 החודשים האחרונים"
+    "43%",
+    "מהרצועות שהוגשו בשלושת החודשים שלפני השינוי סומנו כ-AI מלא"
    ],
    [
-    "94%",
-    "מהרצועות עם תג ה-AI מיוחסות ל-Suno"
+    "85K",
+    "רצועות שסומנו כ-AI מלא נשלחו בממוצע ביום באותה תקופה"
    ],
    [
-    "65K",
-    "רצועות הוסרו אוטומטית בחשד להתחזות לאמנים"
+    "96.9K",
+    "רצועות ש-Tidal אומרת שכבר הסירה בגלל התחזות לפני תחילת האיסור"
    ]
   ]
  },
  "stories": [
+  {
+   "id": "landr-access",
+   "kind": "stat",
+   "tag": "רישוי",
+   "date": "10.12.2026",
+   "iso": "2026-12-10",
+   "site": "LANDR",
+   "big": "$10",
+   "hue": 315,
+   "head": "LANDR פותחת את תוכנית הרישוי לאימון AI גם לאמנים שלא מפיצים דרכה",
+   "body": "אפשר להגיש הקלטות שכבר יצאו דרך כל מפיץ, בלי להעביר את ההפצה או את הבעלות. LANDR מציעה מקדמה של 10 דולר לרצועות שתבחר, והיא מתקזזת מהכנסות הרישוי העתידיות. כדי להגיש צריך להחזיק בכל הזכויות בהקלטה וביצירה, והתוכנית לא מקבלת רצועות שנוצרו ב-AI, גם לא חלקית.",
+   "mean": "אם מקבלים מקדמה, הרצועה נשארת בתוכנית עד שהסכום מתקזז או עד 24 חודשים, המוקדם מביניהם. הגשה לא מבטיחה תשלום.",
+   "src": "https://www.landr.com/fair-trade-ai-access",
+   "urls": [
+    "https://www.landr.com/fair-trade-ai-access",
+    "https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/"
+   ]
+  },
+  {
+   "id": "ivors-2027",
+   "kind": "text",
+   "tag": "פרסים",
+   "date": "07.12.2026",
+   "iso": "2026-12-07",
+   "site": "The Ivors Academy",
+   "head": "פרסי The Ivors לא יקבלו שירים שמכילים חומר שנוצר ב-AI",
+   "body": "בתקנון פרסי כתיבת השירים ל-2027 הוחלף הכלל שלפיו נדרשו לפחות 90% יצירה אנושית. כעת יצירה שמכילה חומר שנוצר בבינה מלאכותית אינה זכאית להישקל לפרס. זה כלל זכאות של הפרס, לא מגבלה על הפצה בסטרימינג.",
+   "src": "https://ivorsacademy.com/news/entries-open-for-the-72nd-ivor-novello-awards-as-the-ivors-enters-a-new-era/",
+   "urls": [
+    "https://ivorsacademy.com/news/entries-open-for-the-72nd-ivor-novello-awards-as-the-ivors-enters-a-new-era/",
+    "https://ivorsacademy.com/wp-content/uploads/2026/12/TheIvors2027_Rulebook.pdf",
+    "https://musically.com/2026/12/08/the-ivors-songwriting-awards-toughen-up-rules-on-use-of-ai/",
+    "https://www.musicbusinessworldwide.com/uks-ivors-songwriter-awards-bar-works-containing-ai-generated-material-replacing-90-human-authorship-rule/"
+   ]
+  },
+  {
+   "id": "suno-liner-notes",
+   "kind": "quote",
+   "tag": "כלים ליוצרים",
+   "date": "07.12.2026",
+   "iso": "2026-12-07",
+   "site": "Suno",
+   "quote": "Liner Notes / Human-Authored",
+   "head": "Suno מתכננת לתת ליוצרים דרך להראות מה הם עשו בעצמם",
+   "body": "Suno הודיעה שבשבועות הקרובים תוסיף שני כלים. Liner Notes יהיו קישורים פרטיים לקריאה בלבד, שבהם יוצרים יוכלו להציג את התרומה האנושית לשיר ולשתף אותה עם מפיצים או שותפים לפי בחירתם. תג Human-Authored יהיה אופציונלי לשירים שיעמדו ברף של תרומה אנושית שאפשר לאמת. Suno לא פירטה בהודעה איך ייקבע הרף, והתג כשלעצמו אינו מבטיח תמלוגים בפלטפורמות אחרות.",
+   "src": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+   "urls": [
+    "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "https://musically.com/2026/12/07/suno-to-add-liner-notes-and-human-authored-labels-in-coming-weeks/"
+   ]
+  },
   {
    "id": "youtube",
    "kind": "thumb",
