@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "title": "YouTube אינה תשלם תמלוגים על מוזיקה מלאכותית ב-Premium",
+      "originalTitle": "YouTube's New AI Music Royalty Policy Leaves Questions for Human Songwriters",
+      "url": "https://www.digitalmusicnews.com/2026/12/13/youtube-ai-music-royalty-policy/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "title": "ה-BBC לא תשדר שיר מחאה בבינה מלאכותית",
+      "originalTitle": "BBC's chart show won't play AI protest song ‘Touched by the BBC'",
+      "url": "https://musically.com/2026/12/14/bbcs-chart-show-wont-play-ai-protest-song-touched-by-the-bbc/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "title": "Tensorpunk השיקה את VAELIS, מחולל קול עם ריסמפלר נוירוני",
+      "originalTitle": "Tensorpunk Releases VAELIS Neural Resampler For Sound Design, DJ Performance",
+      "url": "https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/",
+      "publishedAt": "2026-12-13"
+    },
     {
       "title": "מהי המשמעות למוזיקה של פסיקת בית המשפט בעניין ⁦Getty Images⁩ ו-⁦Stability AI⁩?",
       "originalTitle": "What does the Getty Images / Stability AI ruling mean for music?",
@@ -11,6 +29,12 @@
       "title": "⁦Bond Capital⁩ מנצחת בחלק מהמאבק על צווי צירוף בתיק UMG נגד Suno",
       "originalTitle": "Bond Capital Scores Partial UMG v. Suno Subpoena Battle Win, MLC Reiterates Its Opposition to Udio's ‘Unprecedented' Streaming Data Demand",
       "url": "https://www.digitalmusicnews.com/2026/12/10/umg-v-suno-subpoena-updates/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "title": "Landr פותחת את '⁦Fair Trade AI'⁩ לאמנים בחברות הפצה אחרות",
+      "originalTitle": "Landr opens up ‘Fair Trade AI’ to artists on other distributors",
+      "url": "https://musically.com/2026/12/11/landr-opens-up-fair-trade-ai-to-artists-on-other-distributors/",
       "publishedAt": "2026-12-11"
     },
     {
