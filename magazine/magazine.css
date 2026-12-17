@@ -189,3 +189,7 @@
 .mag .mag-leads a { display: inline-flex; align-items: center; min-height: 44px; padding: 3px 8px; color: #ffaccb; font-size: 15px; font-weight: 750; text-underline-offset: 4px; }
 .mag .mag-editions a:focus-visible, .mag .mag-leads a:focus-visible { outline: 2px solid #ff9ac4; outline-offset: 2px; }
 .mag #mag-cover, .mag article[id^=mag-story-] { scroll-margin-top: 62px; }
+
+/* Keep an external listening link on top of the artwork, inside the player. */
+.mag-current-edition .mag-audio > .mag-av { grid-area: 1 / 1; min-height: 0; }
+.mag-current-edition .mag-audio > a.mag-btn { grid-area: 1 / 1; align-self: end; z-index: 1; }
