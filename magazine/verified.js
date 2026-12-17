@@ -1,46 +1,99 @@
-/* Reviewed editorial content. Items here were checked against the original articles. Feed items not listed here show as "unreviewed". */
+/* Reviewed editorial stories. Feed items not matched by a source URL show as unreviewed. */
 window.AIMA_MAG={
  "cover": {
   "urls": [
-   "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/",
-   "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-   "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-   "https://tidal.com/magazine/article/our-defense-of-human-creativity-begins/1-99824",
-   "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
-   "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+   "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+   "https://help.suno.com/en/articles/15140993",
+   "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/"
   ],
-  "kicker": "הכתבה המרכזית · 09.12.2026",
-  "head": "Tidal החלה להסיר מוזיקה שנוצרה כולה בבינה מלאכותית",
-  "body": "מ-9 בדצמבר Tidal דוחה העלאות חדשות שהיא מזהה כרצועות שנוצרו כולן ב-AI, והחלה להסיר אותן גם מהקטלוג. ב-WIRED דווח על כ-29 מיליון רצועות שמיועדות להסרה, לא על הסרה שהושלמה. הקלטות שמשלבות חומר שיצר אדם עדיין עשויות להתקבל, בכפוף למדיניות. יוצרים שחושבים שרצועה שלהם סומנה בטעות יכולים לבקש בדיקה חוזרת.",
-  "src": "https://tidal.com/magazine/article/our-defense-of-human-creativity-begins/1-99824",
-  "site": "Tidal",
-  "img": "img/tidal-headphones.jpg",
-  "alt": "אוזניות על שולחן כהה ולידן טלפון",
-  "credit": "תמונה להמחשה: wu yi takeshi2, CC0 (Unsplash), דרך Wikimedia Commons"
+  "kicker": "הכתבה המרכזית · 14.12.2026",
+  "head": "Suno משיקה את v6.1 ואת v6.1-wild",
+  "body": "Suno החלה להפיץ את שני המודלים למנויים ב-14 בדצמבר. לפי החברה, v6.1 מגיבה לתלונות על סאונד עמום וירידה באיכות בשירים ארוכים: השירה ברורה יותר, יש פחות זליגה בין הערוצים, והמודל נצמד טוב יותר לפרומפטים מפורטים ולקובצי MIDI. גרסת wild נותנת יותר גיוון בין ניסיונות, במחיר של פחות צפיוּת.",
+  "src": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+  "site": "Suno",
+  "img": "img/pulse-issue-02.svg",
+  "alt": "איור טיפוגרפי של v6.1 על רקע ערוצי שמע מופשטים",
+  "credit": "איור מערכתי: A.I.M.A PULSE. לא צילום מסך."
  },
  "numbers": {
-  "head": "מה עומד מאחורי ההסרה של Tidal",
-  "note": "נתוני ההגשות וההסרות הצפויות מדיווח WIRED שפורסם ב-Ars Technica. מספר הרצועות שהוסרו בגלל התחזות מגיע מ-Tidal.",
+  "head": "מה השתנה ב-v6.1?",
+  "note": "לפי הודעת ההשקה ומרכז העזרה של Suno. השיפורים הם תיאור של החברה, לא תוצאות של בדיקה עצמאית.",
   "items": [
    [
-    "29M",
-    "רצועות שמיועדות להסרה, לפי הערכה שדווחה ב-WIRED"
+    "v6.1",
+    "שירה וכלים ברורים יותר, לפי Suno"
    ],
    [
-    "43%",
-    "מהרצועות שהוגשו בשלושת החודשים שלפני השינוי סומנו כ-AI מלא"
+    "STEMS",
+    "פחות זליגה בין הקול לכלים בערוצים נפרדים"
    ],
    [
-    "85K",
-    "רצועות שסומנו כ-AI מלא נשלחו בממוצע ביום באותה תקופה"
+    "MIDI",
+    "היצמדות טובה יותר למלודיה ולפרומפט מפורט"
    ],
    [
-    "96.9K",
-    "רצועות ש-Tidal אומרת שכבר הסירה בגלל התחזות לפני תחילת האיסור"
+    "WILD",
+    "יותר גיוון במלודיות ובתוצאות בין ניסיונות"
    ]
   ]
  },
  "stories": [
+  {
+   "id": "taylor-swift-ai",
+   "kind": "quote",
+   "lead": 2,
+   "tag": "קולות בתעשייה",
+   "date": "02.12.2026",
+   "iso": "2026-12-02",
+   "site": "The Hollywood Reporter",
+   "quote": "We still need guardrails and gatekeeping.",
+   "head": "טיילור סוויפט: צריך להגן על המוזיקה ועל הקול שלנו",
+   "body": "בראיון עם ג׳וליה רוברטס ב-The Hollywood Reporter, סוויפט אמרה שתעשה מה שצריך כדי להגן על המוזיקה שלה מפני שימוש מחדש בידי AI או אחרים. היא דיברה גם על חיקוי קולות ועל מילים שלא אמרה. היא מאמינה שהחוויה האנושית תמשיך לנצח, אבל לדבריה עדיין צריך כללים והגנות מפני הטעיה.",
+   "src": "https://www.hollywoodreporter.com/music/music-features/taylor-swift-interview-julia-roberts-1236766228/",
+   "urls": [
+    "https://www.hollywoodreporter.com/music/music-features/taylor-swift-interview-julia-roberts-1236766228/",
+    "https://musically.com/2026/12/03/taylor-swift-talks-ai-music-we-still-need-guardrails-and-gatekeeping/",
+    "https://www.digitalmusicnews.com/2026/12/02/taylor-swift-weighs-in-on-ai-in-new-interview-ill-do-whatever-to-protect-my-music-from-being-repurposed-by-ai-or-other-people/"
+   ]
+  },
+  {
+   "id": "lyria-4",
+   "kind": "text",
+   "tag": "כלים ליוצרים",
+   "date": "15.12.2026",
+   "iso": "2026-12-15",
+   "site": "Google",
+   "head": "Google משיקה את Lyria 4 ב-Flow Music",
+   "body": "לפי Google, אפשר להעלות הקלטה כרפרנס, להפוך מנגינה מזומזמת לערוץ כלי, לערוך ערוץ נפרד בלי להתחיל מחדש ולתרגם מילים בלי לאבד את המלודיה. גם כאן השינוי הוא במידת השליטה שאפשר לשמור לאורך העריכה, ולא רק ביכולת לקבל שיר מפרומפט.",
+   "src": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+   "urls": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+    "https://musically.com/2026/12/16/googles-lyria-4-is-pitched-as-a-studio-partner-for-musicians/",
+    "https://www.digitalmusicnews.com/2026/12/15/google-flow-music-lyria-4/"
+   ]
+  },
+  {
+   "urls": [
+    "https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/",
+    "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
+    "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+    "https://tidal.com/magazine/article/our-defense-of-human-creativity-begins/1-99824",
+    "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy",
+    "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+   ],
+   "head": "Tidal החלה להסיר מוזיקה שנוצרה כולה בבינה מלאכותית",
+   "body": "מ-9 בדצמבר Tidal דוחה העלאות חדשות שהיא מזהה כרצועות שנוצרו כולן ב-AI, והחלה להסיר אותן גם מהקטלוג. ב-WIRED דווח על כ-29 מיליון רצועות שמיועדות להסרה, לא על הסרה שהושלמה. הקלטות שמשלבות חומר שיצר אדם עדיין עשויות להתקבל, בכפוף למדיניות. יוצרים שחושבים שרצועה שלהם סומנה בטעות יכולים לבקש בדיקה חוזרת.",
+   "src": "https://tidal.com/magazine/article/our-defense-of-human-creativity-begins/1-99824",
+   "site": "Tidal",
+   "img": "img/tidal-headphones.jpg",
+   "alt": "אוזניות על שולחן כהה ולידן טלפון",
+   "credit": "תמונה להמחשה: wu yi takeshi2, CC0 (Unsplash), דרך Wikimedia Commons",
+   "id": "tidal-dec09",
+   "kind": "thumb",
+   "tag": "פלטפורמות",
+   "date": "09.12.2026",
+   "iso": "2026-12-09"
+  },
   {
    "id": "landr-access",
    "kind": "stat",
@@ -98,19 +151,25 @@ window.AIMA_MAG={
    "kind": "thumb",
    "tag": "פלטפורמות",
    "date": "04.12.2026",
-   "site": "YouTube Blog, Digital Music News ו-Axios",
+   "site": "YouTube",
    "img": "img/youtube-app.jpg",
    "alt": "יד מחזיקה טלפון שעל מסכו מסך הפתיחה של אפליקציית YouTube",
    "credit": "צילום: SCBY, CC BY-SA 4.0, דרך Wikimedia Commons (צילום מ-2015)",
-   "head": "יוטיוב מוציאה מוזיקה שנוצרה כולה ב-AI מקופת תשלומי המנויים",
-   "body": "בהודעה מ-4 בדצמבר יוטיוב מודיעה על שלושה שינויים: זיהוי קול שמאתר חיקויי AI של קול השירה של אמנים שמצטרפים לתוכנית, עם אפשרות לבקש הסרה. הוצאת שירים שנוצרו כולם ב-AI מקופת תשלומי המנויים. הם יוכלו עדיין להרוויח מפרסומות, אבל לא מהקופה המשותפת. ועדכון המלצות שמעדיף מוזיקה שנוצרה בידי אדם ומסמן שירים שבהם ל-AI תפקיד משמעותי. בניגוד ל-Tidal, יוטיוב לא אוסרת מוזיקת AI אלא מסמנת לה גבולות.",
+   "head": "YouTube משנה את חלוקת תשלומי המנויים, לא את כל המונטיזציה",
+   "body": "ב-4 בדצמבר הודיעה YouTube שהיא מתחילה להוציא רצועות שנוצרו כולן ב-AI מחלוקת ההכנסות ממנויים. ההודעה לא אסרה העלאה של רצועות כאלה ולא הכריזה על ביטול הכנסות מפרסומות. ב-13 בדצמבר דיווח Digital Music News על יוצרים שאמרו שעבודות שנוצרו רק בחלקן בעזרת AI סווגו כמוזיקה שנוצרה כולה כך.",
    "src": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+   "moreSrc": "https://www.digitalmusicnews.com/2026/12/13/youtube-ai-music-royalty-policy/",
+   "moreSite": "Digital Music News",
    "urls": [
     "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
     "https://www.digitalmusicnews.com/2026/12/04/youtube-ai-guardrails-announced/",
-    "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+    "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+    "https://www.digitalmusicnews.com/2026/12/13/youtube-ai-music-royalty-policy/",
+    "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
    ],
-   "iso": "2026-12-04"
+   "iso": "2026-12-04",
+   "lead": 1,
+   "mean": "אם חסרים תשלומי Premium לרצועה ששילבה עבודה אנושית, כדאי לברר מול המפיץ איך היא סווגה. אין בהודעה כלל שפוסל כל שימוש ב-AI."
   },
   {
    "id": "prs",
@@ -371,5 +430,9 @@ window.AIMA_MAG={
    "t": "מזמור ט\"ו, מי יגור באהלך",
    "a": "דוד ולוי (David and Levi)"
   }
- ]
+ ],
+ "issue": {
+  "number": 2,
+  "date": "17.12.2026"
+ }
 };

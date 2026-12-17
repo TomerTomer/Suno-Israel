@@ -179,3 +179,13 @@
 
 /* Keep the illustration credit legible on its light label in dark mode. */
 .mag-page .mag .mag-cover-img figcaption { color: #302736; }
+
+/* Dated issue navigation and the three current lead stories. */
+.mag .mag-editions, .mag .mag-leads { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+.mag .mag-editions { margin: 0 auto 14px; }
+.mag .mag-leads { margin: 0 auto 12px; }
+.mag .mag-editions a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 5px 14px; border: 1px solid #765768; border-radius: 999px; background: #211821; color: #f6eff3; font-size: 14px; font-weight: 750; text-decoration: none; white-space: nowrap; }
+.mag .mag-editions a[aria-current=page] { border-color: #ff6ba7; color: #ffe0ed; background: #421a34; }
+.mag .mag-leads a { display: inline-flex; align-items: center; min-height: 44px; padding: 3px 8px; color: #ffaccb; font-size: 15px; font-weight: 750; text-underline-offset: 4px; }
+.mag .mag-editions a:focus-visible, .mag .mag-leads a:focus-visible { outline: 2px solid #ff9ac4; outline-offset: 2px; }
+.mag #mag-cover, .mag article[id^=mag-story-] { scroll-margin-top: 62px; }

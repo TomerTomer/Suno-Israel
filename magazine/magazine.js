@@ -32,6 +32,7 @@
     var body = [meta(m), h('h3', { text: m.head }), h('p', { text: m.body })];
     if (m.mean) body.push(h('p', { class: 'mag-mean' }, h('b', { text: 'מה זה אומר לנו: ' }), m.mean));
     body.push(link(m.src, m.site));
+    if (m.moreSrc && m.moreSite) body.push(link(m.moreSrc, m.moreSite));
     var txt = function (kids) { var d = h('div', { class: 'mag-txt' }); kids.forEach(function (k) { d.appendChild(k); }); return d; };
     switch (m.kind) {
       case 'feature': case 'flip':
@@ -109,15 +110,26 @@
     return sec;
   }
 
+  function issueNav() {
+    var issue = D.issue;
+    if (!issue) return null;
+    var nav = h('nav', { class: 'mag-editions', 'aria-label': 'גיליונות PULSE' });
+    [[2, '17.12.2026', './'], [1, '13.12.2026', 'issue-01.html']].forEach(function (item) {
+      var label = h('span', { text: 'גיליון ' + item[0] + ' · ' + item[1] });
+      var current = issue.number === item[0];
+      nav.appendChild(h('a', { href: item[2], 'aria-current': current ? 'page' : null }, label));
+    });
+    return nav;
+  }
   function head() {
     return h('header', { class: 'mag-mast' },
       h('div', { class: 'mag-mast-top' }, h('span', { class: 'mag-brand' }, 'A.I.M.A', h('small', { class: 'mag-brand-sub', text: 'AI Music Artists' })), h('span', { id: 'mag-issue', text: '' })),
       h('h1', null, 'PULSE', h('i', { text: '.' })),
-      h('p', { class: 'mag-sub', text: 'מה קורה במוזיקת ה-AI, ומה זה משנה ליוצרים. בעברית, עם קישור למקור בכל כתבה.' }));
+      h('p', { class: 'mag-sub', text: 'מה קורה במוזיקת ה-AI, ומה זה משנה ליוצרים. בעברית, עם קישור למקור בכל כתבה.' }), issueNav());
   }
   function cover() {
     var c = D.cover;
-    return rv(h('section', { class: 'mag-cover', 'aria-label': 'הכתבה המרכזית' },
+    return rv(h('section', { id: 'mag-cover', class: 'mag-cover', 'aria-label': 'הכתבה המרכזית' },
       h('figure', { class: 'mag-cover-img' }, h('img', { src: c.img, alt: c.alt }), h('figcaption', { text: c.credit })),
       h('div', { class: 'mag-cover-in' }, h('span', { class: 'mag-kicker', text: c.kicker }), h('h2', { text: c.head }), h('p', { text: c.body }),
         h('a', { class: 'mag-btn', href: safeUrl(c.src), target: '_blank', rel: 'noopener noreferrer' }, 'לכתבה ב-', h('bdi', { text: c.site }), ' ↗'))));
@@ -165,7 +177,7 @@
     D.cover.urls.forEach(function (u) { covered[u] = 1; });
     D.stories.forEach(function (s) { s.urls.forEach(function (u) { covered[u] = 1; }); });
     var list = [];
-    D.stories.filter(function (s) { return !s.archive; }).forEach(function (s) { list.push({ iso: s.iso, rank: 1, build: function () { return module_(s); } }); });
+    D.stories.filter(function (s) { return !s.archive; }).forEach(function (s) { list.push({ iso: s.iso, rank: 1, lead: s.lead, build: function () { var el = module_(s); el.id = 'mag-story-' + s.id; return el; } }); });
     var liveUrls = {};
     (feed || []).forEach(function (f) {
       if (!f || !f.url || covered[f.url]) return;
@@ -174,7 +186,7 @@
     });
     var V = list.filter(function (x) { return x.rank === 1; }), R = list.filter(function (x) { return x.rank === 0; });
     var byDate = function (a, b) { return a.iso < b.iso ? 1 : a.iso > b.iso ? -1 : 0; };
-    V.sort(byDate); R.sort(byDate);
+    V.sort(function (a, b) { return (a.lead || 99) - (b.lead || 99) || byDate(a, b); }); R.sort(byDate);
     /* weave: two designed stories, then two new feed rows, so fresh items surface early without flattening the page */
     var out = [];
     while (V.length || R.length) {
@@ -198,11 +210,17 @@
     items = out;
     var latest = list.reduce(function (m, x) { return x.iso > m ? x.iso : m; }, '');
     var el = document.getElementById('mag-issue');
-    if (el) el.textContent = (stale ? 'גרסה שמורה · ' : 'גיליון ') + (fmt(latest) || '');
+    if (el) el.textContent = D.issue ? (stale ? 'גרסה שמורה · ' : '') + 'גיליון ' + D.issue.number + ' · ' + D.issue.date : (stale ? 'גרסה שמורה · ' : 'גיליון ') + (fmt(latest) || '');
   }
 
   function start(feed, stale, archiveItems) {
     compose(feed, stale, archiveItems);
+    if (D.issue && D.issue.number === 2 && !root.querySelector('.mag-leads')) {
+      root.querySelector('.mag-mast').appendChild(h('nav', { class: 'mag-leads', 'aria-label': 'כותרות הגיליון' },
+        h('a', { href: '#mag-cover', text: 'Suno v6.1' }),
+        h('a', { href: '#mag-story-youtube', text: 'תשלומי YouTube' }),
+        h('a', { href: '#mag-story-taylor-swift-ai', text: 'טיילור סוויפט' })));
+    }
     stream.textContent = '';
     stream.appendChild(rv(h('h2', { class: 'mag-h', text: 'עוד מהשבוע' })));
     stream.appendChild(sentinel); stream.appendChild(more); stream.appendChild(end);
@@ -218,7 +236,7 @@
   root.appendChild(cover());
   root.appendChild(numbers());
   root.appendChild(stream);
-  root.appendChild(h('footer', { class: 'mag-foot' }, h('b', { text: 'A.I.M.A PULSE' }), h('span', { text: 'כתבות עם תמונה נבדקו מול המקור. תמונות לפי הקרדיט שליד כל אחת. שורות "טרם נבדק" מגיעות אוטומטית מהפיד ועדיין לא עברו בדיקה.' })));
+  root.appendChild(h('footer', { class: 'mag-foot' }, h('b', { text: 'A.I.M.A PULSE' }), h('span', { text: 'כתבות ערוכות נבדקו מול המקור. תמונות לפי הקרדיט שליד כל אחת. שורות "טרם נבדק" מגיעות אוטומטית מהפיד ועדיין לא עברו בדיקה.' })));
   document.documentElement.classList.add('mag-js');
 
   /* Brand lockup on this standalone page (aima-static.js is not loaded here):
@@ -240,6 +258,10 @@
   reveal.io = null;
   var cov = root.querySelectorAll('.mag-cover,.mag-numbers'); Array.prototype.forEach.call(cov, function (e) { e.classList.add('is-in'); });
 
+  if (D.issue && D.issue.frozen && window.AIMA_FROZEN_ISSUE) {
+    start(window.AIMA_FROZEN_ISSUE.feed, false, window.AIMA_FROZEN_ISSUE.archive);
+    return;
+  }
   var started = false;
   var archP = fetch(ARCHIVE + '?fresh=' + Date.now(), { cache: 'no-store', headers: { accept: 'application/json' } })
     .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('archive')); })
