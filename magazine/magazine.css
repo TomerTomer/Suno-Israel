@@ -224,3 +224,9 @@
 .mag-current-edition .mag-weekend-card.is-text-led .mag-weekend-card-copy { padding-top: 20px; }
 .mag-current-edition .mag-weekend-steps { display: grid; gap: 5px; width: 100%; padding: 8px 30px 8px 12px; margin: 4px 0; background: #32233d; border-radius: 9px; color: #f5e6ff; }
 .mag-current-edition .mag-weekend-steps li::marker { color: #e1aefb; font-weight: 800; }
+
+/* Issue 2 news cards: use a story icon and keep the full source date secondary. */
+.mag-current-edition .mag-date-compact { gap: 5px; padding-top: 2px; }
+.mag-current-edition .mag-date-compact .mag-date-icon { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid #68405d; border-radius: 10px; color: #ec9fc6; background: #2b1d2b; }
+.mag-current-edition .mag-date-compact svg { display: block; width: 18px; height: 18px; }
+.mag-current-edition .mag-date-compact time { color: #c8bbc8; font: 600 11px/1.2 "Assistant", system-ui, sans-serif; font-variant-numeric: tabular-nums; white-space: nowrap; }

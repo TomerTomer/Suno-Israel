@@ -33,6 +33,27 @@
   }
   function fig(m) { return h('figure', null, h('img', { src: m.img, alt: m.alt, loading: 'lazy' }), credit(m)); }
   function rv(el) { el.classList.add('mag-rv'); return el; }
+  function cardDate(date, iso) {
+    if (!D.issue || D.issue.number !== 2) {
+      var p = date.split('.');
+      return h('div', { class: 'mag-date' }, h('b', { text: p[0] || '' }), h('span', { text: p.slice(1).join('.') }));
+    }
+    var ns = 'http://www.w3.org/2000/svg';
+    var svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '1.6');
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('stroke-linejoin', 'round');
+    var page = document.createElementNS(ns, 'path');
+    page.setAttribute('d', 'M5 19V5a2 2 0 0 1 2-2h10l2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z M8.5 8h7 M8.5 12h7 M8.5 16h4');
+    svg.appendChild(page);
+    return h('div', { class: 'mag-date mag-date-compact' },
+      h('div', { class: 'mag-date-icon', 'aria-hidden': 'true' }, svg),
+      date ? h('time', { datetime: /^\d{4}-\d{2}-\d{2}/.test(iso || '') ? iso.slice(0, 10) : null, text: date }) : null);
+  }
+
 
   function module_(m) {
     var body = [meta(m), h('h3', { text: m.head }), h('p', { text: m.body })];
@@ -57,17 +78,15 @@
       case 'pick':
         return rv(h('article', { class: 'mag-mod mag-pick', style: '--h:' + (m.hue || 285) }, h('span', { class: 'mag-kicker', text: m.tag }), h('h3', { dir: 'ltr', text: m.head }), h('p', { text: m.body }), link(m.src, m.site)));
       default:
-        var p = m.date.split('.');
-        return rv(h('article', { class: 'mag-mod mag-text' }, h('div', { class: 'mag-date' }, h('b', { text: p[0] }), h('span', { text: p.slice(1).join('.') })), txt(body)));
+        return rv(h('article', { class: 'mag-mod mag-text' }, cardDate(m.date, m.iso), txt(body)));
     }
   }
 
   /* Feed items that nobody has checked yet: headline, original headline, link, clear label. No feed summary. */
   function rawItem(it) {
     var site = host(it.url);
-    var d = fmt(it.publishedAt).split('.');
     return rv(h('article', { class: 'mag-mod mag-raw' },
-      h('div', { class: 'mag-date' }, h('b', { text: d[0] || '' }), h('span', { text: d.slice(1).join('.') })),
+      cardDate(fmt(it.publishedAt), it.publishedAt),
       h('div', { class: 'mag-txt' },
         h('div', { class: 'mag-meta' }, h('b', { class: 'mag-auto', text: 'עדכון אוטומטי · טרם נבדק מול המקור' })),
         h('h3', { text: it.title }),
