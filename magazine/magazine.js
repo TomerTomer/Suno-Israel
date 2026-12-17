@@ -25,11 +25,18 @@
   function fmt(iso) { var p = String(iso || '').slice(0, 10).split('-'); return p.length === 3 ? p[2] + '.' + p[1] + '.' + p[0] : ''; }
   function link(href, site) { return h('a', { class: 'mag-src', href: safeUrl(href), target: '_blank', rel: 'noopener noreferrer' }, 'לכתבה ב-', h('bdi', { text: site }), ' ↗'); }
   function meta(m) { return h('div', { class: 'mag-meta' }, h('b', { text: m.tag }), h('span', { text: m.date })); }
-  function fig(m) { return h('figure', null, h('img', { src: m.img, alt: m.alt, loading: 'lazy' }), h('figcaption', { text: m.credit })); }
+  function credit(m) {
+    if (!m.creditUrl) return h('figcaption', { text: m.credit });
+    var photo = h('a', { href: safeUrl(m.creditUrl), target: '_blank', rel: 'noopener noreferrer', text: m.credit });
+    var license = m.licenseUrl ? h('bdi', null, h('a', { href: safeUrl(m.licenseUrl), target: '_blank', rel: 'noopener noreferrer', text: m.license })) : null;
+    return h('figcaption', null, photo, license ? ' · ' : null, license);
+  }
+  function fig(m) { return h('figure', null, h('img', { src: m.img, alt: m.alt, loading: 'lazy' }), credit(m)); }
   function rv(el) { el.classList.add('mag-rv'); return el; }
 
   function module_(m) {
     var body = [meta(m), h('h3', { text: m.head }), h('p', { text: m.body })];
+    if (m.detail) body.push(h('p', { text: m.detail }));
     if (m.mean) body.push(h('p', { class: 'mag-mean' }, h('b', { text: 'מה זה אומר לנו: ' }), m.mean));
     body.push(link(m.src, m.site));
     if (m.moreSrc && m.moreSite) body.push(link(m.moreSrc, m.moreSite));
@@ -44,7 +51,7 @@
       case 'stat':
         return rv(h('article', { class: 'mag-mod mag-stat', style: '--h:' + (m.hue || 330) }, h('b', { class: 'mag-big', text: m.big }), txt(body)));
       case 'quote':
-        return rv(h('article', { class: 'mag-mod mag-quotecard' }, meta(m), h('blockquote', { dir: 'ltr', text: m.quote }), h('h3', { text: m.head }), h('p', { text: m.body }), link(m.src, m.site)));
+        return rv(h('article', { class: 'mag-mod mag-quotecard' }, meta(m), h('blockquote', { dir: 'ltr', text: m.quote }), h('h3', { text: m.head }), h('p', { text: m.body }), m.detail ? h('p', { text: m.detail }) : null, link(m.src, m.site), m.moreSrc && m.moreSite ? link(m.moreSrc, m.moreSite) : null));
       case 'thumb':
         return rv(h('article', { class: 'mag-mod mag-thumb' }, fig(m), txt(body)));
       case 'pick':
@@ -102,7 +109,7 @@
       b.addEventListener('click', function () { cur = i; on = !!s.audio; paint(); });
       list.appendChild(h('li', null, b));
     });
-    var sec = rv(h('section', { class: 'mag-listen', 'aria-label': 'האזנה' },
+    var sec = rv(h('section', { class: 'mag-listen', id: D.weekend ? 'mag-listening' : null, 'aria-label': 'האזנה' },
       h('span', { class: 'mag-kicker', text: 'מהקהילה' }), h('h2', { text: 'פינת ההאזנה' }),
       h('p', { class: 'mag-lp', text: 'שירים של יוצרים מהקהילה, מהקישורים בספריית האמנים באתר. ההשמעה כאן מתחילה רק אחרי לחיצה.' }),
       h('div', { class: 'mag-player' }, screen, now), list));
@@ -125,19 +132,36 @@
     return h('header', { class: 'mag-mast' },
       h('div', { class: 'mag-mast-top' }, h('span', { class: 'mag-brand' }, 'A.I.M.A', h('small', { class: 'mag-brand-sub', text: 'AI Music Artists' })), h('span', { id: 'mag-issue', text: '' })),
       h('h1', null, 'PULSE', h('i', { text: '.' })),
-      h('p', { class: 'mag-sub', text: 'מה קורה במוזיקת ה-AI, ומה זה משנה ליוצרים. בעברית, עם קישור למקור בכל כתבה.' }), issueNav());
+      h('p', { class: 'mag-sub', text: D.weekend ? 'מגזין הסופ״ש על מוזיקה, כלים והאנשים שעושים איתם משהו.' : 'מה קורה במוזיקת ה-AI, ומה זה משנה ליוצרים. בעברית, עם קישור למקור בכל כתבה.' }), issueNav());
   }
   function cover() {
     var c = D.cover;
     return rv(h('section', { id: 'mag-cover', class: 'mag-cover', 'aria-label': 'הכתבה המרכזית' },
-      h('figure', { class: 'mag-cover-img' }, h('img', { src: c.img, alt: c.alt }), h('figcaption', { text: c.credit })),
+      h('figure', { class: 'mag-cover-img' }, h('img', { src: c.img, alt: c.alt }), credit(c)),
       h('div', { class: 'mag-cover-in' }, h('span', { class: 'mag-kicker', text: c.kicker }), h('h2', { text: c.head }), h('p', { text: c.body }),
+        c.detail ? h('p', { class: 'mag-weekend-tip' }, h('b', { text: 'נסו באולפן: ' }), c.detail) : null,
         h('a', { class: 'mag-btn', href: safeUrl(c.src), target: '_blank', rel: 'noopener noreferrer' }, 'לכתבה ב-', h('bdi', { text: c.site }), ' ↗'))));
   }
   function numbers() {
     var n = D.numbers, g = h('div', { class: 'mag-stats' });
     n.items.forEach(function (x) { g.appendChild(h('div', null, h('b', { text: x[0] }), h('span', { text: x[1] }))); });
     return rv(h('section', { class: 'mag-numbers', 'aria-label': n.head }, h('h2', { class: 'mag-h', text: n.head }), g, h('p', { class: 'mag-note', text: n.note })));
+  }
+
+  function weekend() {
+    if (!D.weekend) return null;
+    var grid = h('div', { class: 'mag-weekend-grid' });
+    D.weekend.forEach(function (m) {
+      var steps = m.steps ? h('ol', { class: 'mag-weekend-steps', 'aria-label': 'איך זה עובד' }) : null;
+      if (steps) m.steps.forEach(function (step) { steps.appendChild(h('li', { text: step })); });
+      grid.appendChild(h('article', { class: 'mag-weekend-card' + (m.img ? '' : ' is-text-led'), id: 'mag-story-' + m.id }, m.img ? fig(m) : null,
+        h('div', { class: 'mag-weekend-card-copy' }, meta(m), h('h3', { text: m.head }),
+          h('p', { text: m.body }), h('p', { text: m.detail }), steps,
+          h('div', { class: 'mag-weekend-sources' }, link(m.src, m.site), link(m.moreSrc, m.moreSite)))));
+    });
+    return h('section', { class: 'mag-weekend', id: 'mag-weekend', 'aria-labelledby': 'mag-weekend-title' },
+      h('header', { class: 'mag-weekend-heading' }, h('span', { class: 'mag-kicker', text: 'סיבוב בסוף השבוע' }),
+        h('h2', { id: 'mag-weekend-title', class: 'mag-h', text: 'עוד שלוש כותרות ששווה לפתוח' })), grid);
   }
 
   var items = [];   // [{key, build}]
@@ -175,7 +199,7 @@
   function compose(feed, stale, archiveItems) {
     var covered = {};
     D.cover.urls.forEach(function (u) { covered[u] = 1; });
-    D.stories.forEach(function (s) { s.urls.forEach(function (u) { covered[u] = 1; }); });
+    D.stories.concat(D.weekend || []).forEach(function (s) { s.urls.forEach(function (u) { covered[u] = 1; }); });
     var list = [];
     D.stories.filter(function (s) { return !s.archive; }).forEach(function (s) { list.push({ iso: s.iso, rank: 1, lead: s.lead, build: function () { var el = module_(s); el.id = 'mag-story-' + s.id; return el; } }); });
     var liveUrls = {};
@@ -189,13 +213,14 @@
     V.sort(function (a, b) { return (a.lead || 99) - (b.lead || 99) || byDate(a, b); }); R.sort(byDate);
     /* weave: two designed stories, then two new feed rows, so fresh items surface early without flattening the page */
     var out = [];
+    if (D.weekend) { out = V.splice(0, 3); out.push({ build: listen }); }
     while (V.length || R.length) {
       for (var i = 0; i < 2 && V.length; i++) out.push(V.shift());
       if (R.length) { var pr = R.splice(0, 2); out.push({ iso: pr[0].iso, rank: 0, build: (function (p) { return function () { var d = h('div', { class: 'mag-pair' }); p.forEach(function (x) { d.appendChild(x.build()); }); return d; }; })(pr) }); }
     }
     list = out.slice();
     var at = Math.min(3, out.length);
-    out.splice(at, 0, { build: listen });
+    if (!D.weekend) out.splice(at, 0, { build: listen });
     /* Older items that already rolled out of the live feed: kept by the daily archive job, shown below as unreviewed rows */
     var old = (archiveItems || []).filter(function (a) { return a && a.url && !covered[a.url] && !liveUrls[a.url]; });
     old.sort(function (a, b) { var x = String(a.publishedAt || ''), y = String(b.publishedAt || ''); return x < y ? 1 : x > y ? -1 : 0; });
@@ -219,7 +244,9 @@
       root.querySelector('.mag-mast').appendChild(h('nav', { class: 'mag-leads', 'aria-label': 'כותרות הגיליון' },
         h('a', { href: '#mag-cover', text: 'Suno v6.1' }),
         h('a', { href: '#mag-story-youtube', text: 'תשלומי YouTube' }),
-        h('a', { href: '#mag-story-taylor-swift-ai', text: 'טיילור סוויפט' })));
+        h('a', { href: '#mag-story-taylor-swift-ai', text: 'טיילור סוויפט' }),
+        D.weekend ? h('a', { href: '#mag-weekend', text: 'עוד כותרות' }) : null,
+        D.weekend ? h('a', { href: '#mag-listening', text: 'פינת ההאזנה' }) : null));
     }
     stream.textContent = '';
     stream.appendChild(rv(h('h2', { class: 'mag-h', text: 'עוד מהשבוע' })));
@@ -235,6 +262,7 @@
   root.appendChild(head());
   root.appendChild(cover());
   root.appendChild(numbers());
+  if (D.weekend) root.appendChild(weekend());
   root.appendChild(stream);
   root.appendChild(h('footer', { class: 'mag-foot' }, h('b', { text: 'A.I.M.A PULSE' }), h('span', { text: 'כתבות ערוכות נבדקו מול המקור. תמונות לפי הקרדיט שליד כל אחת. שורות "טרם נבדק" מגיעות אוטומטית מהפיד ועדיין לא עברו בדיקה.' })));
   document.documentElement.classList.add('mag-js');

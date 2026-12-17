@@ -193,3 +193,34 @@
 /* Keep an external listening link on top of the artwork, inside the player. */
 .mag-current-edition .mag-audio > .mag-av { grid-area: 1 / 1; min-height: 0; }
 .mag-current-edition .mag-audio > a.mag-btn { grid-area: 1 / 1; align-self: end; z-index: 1; }
+
+/* Issue 2 weekend spread. */
+.mag-current-edition .mag-weekend { padding: 30px 12px 10px; display: grid; gap: 16px; }
+.mag-current-edition .mag-weekend-heading { display: grid; gap: 3px; padding-inline: 8px; }
+.mag-current-edition .mag-weekend-heading h2 { line-height: 1.15; }
+.mag-current-edition .mag-weekend-grid { display: grid; gap: 16px; }
+.mag-current-edition .mag-weekend-card { display: grid; grid-template-rows: auto 1fr; min-width: 0; overflow: hidden; background: #1a151f; border: 1px solid #3e2a42; border-radius: 22px; }
+.mag-current-edition .mag-weekend-card figure img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.mag-current-edition .mag-weekend-card figure figcaption { padding: 5px 16px 0; color: #c7b4cc; }
+.mag-current-edition .mag-weekend-card-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; min-width: 0; padding: 12px 16px 18px; }
+.mag-current-edition .mag-weekend-card h3 { color: #fff5f9; font-size: clamp(24px,4.5vw,30px); line-height: 1.14; font-weight: 850; }
+.mag-current-edition .mag-weekend-card p { color: #eadfec; line-height: 1.52; }
+.mag-current-edition .mag-weekend-card .mag-meta span { color: #cab7ce; }
+.mag-current-edition .mag-weekend-card .mag-meta b { background: #482941; color: #ffe0ef; }
+.mag-current-edition .mag-weekend-sources { display: flex; flex-wrap: wrap; gap: 7px 12px; align-items: center; margin-top: auto; }
+.mag-current-edition .mag-weekend-card .mag-src { min-height: 30px; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 3px; color: #ffd1e6; font-size: 14px; }
+.mag-current-edition .mag-weekend-card .mag-src:focus-visible { outline: 2px solid #ff9ac4; outline-offset: 2px; }
+.mag-current-edition #mag-weekend, .mag-current-edition #mag-listening { scroll-margin-top: 66px; }
+.mag-current-edition .mag-cover .mag-weekend-tip { padding: 10px 12px; border-inline-start: 2px solid #ff87b1; background: #2b1933; border-radius: 6px; font-size: 15px; }
+.mag-current-edition .mag-cover .mag-weekend-tip b { color: #ffd2e4; }
+@media (min-width: 820px) {
+  .mag-current-edition .mag-weekend { padding: 42px 40px 16px; }
+  .mag-current-edition .mag-weekend-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .mag-current-edition .mag-weekend-heading { padding-inline: 0; }
+}
+.mag-current-edition .mag figcaption a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.mag-current-edition .mag-cover-img figcaption { max-width: calc(100% - 20px); }
+.mag-current-edition .mag-weekend-card.is-text-led { grid-template-rows: 1fr; background: linear-gradient(150deg,#24182e,#19141f 58%); border-top: 3px solid #b787e1; }
+.mag-current-edition .mag-weekend-card.is-text-led .mag-weekend-card-copy { padding-top: 20px; }
+.mag-current-edition .mag-weekend-steps { display: grid; gap: 5px; width: 100%; padding: 8px 30px 8px 12px; margin: 4px 0; background: #32233d; border-radius: 9px; color: #f5e6ff; }
+.mag-current-edition .mag-weekend-steps li::marker { color: #e1aefb; font-weight: 800; }
