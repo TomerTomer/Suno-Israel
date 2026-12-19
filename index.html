@@ -556,7 +556,9 @@ OV=r[0]||{};ART=Array.isArray(r[1])?r[1]:[];((r[2]||{}).items||[]).forEach(funct
 if(ART.length)$('#sArt').textContent=ART.length;
 var m=OV.monthlyArtist;Q=shuffle(cands());if(m&& m.name )Q.unshift({name: m.name ,genres:m.genre,href:m.href});qi=0;setNow(Q[0]);
 var wk=Array.isArray(OV.weeklySongs)?OV.weeklySongs:[];
-if(wk.length){SINGLE=wk[Math.floor(Date.now()/604800000)%wk.length];var s=$('#single');s.href=safe(SINGLE.href);$('#singleT').textContent=(SINGLE.title?SINGLE.title+' · ':'')+(SINGLE.artist||'');$('#singleD').textContent=SINGLE.description||'';s.hidden=false}
+var week=Math.floor(Date.now()/604800000), featured=OV.weeklyFeaturedSong;
+SINGLE=featured&&featured.week===week&&featured.href?featured:(wk.length?wk[week%wk.length]:null);
+if(SINGLE){var s=$('#single');s.href=safe(SINGLE.href);$('#singleT').textContent=(SINGLE.title?SINGLE.title+' · ':'')+(SINGLE.artist||'');$('#singleD').textContent=SINGLE.description||'';s.hidden=false}
 renderLineup();if(mi===1||mi===2)renderMood(mi);
 });
 
