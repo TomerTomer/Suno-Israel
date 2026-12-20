@@ -30,6 +30,27 @@
       s.mean = 'לניסוי קטן, התחילו מארבע תיבות שהקלטתם בעצמכם. נסו לשנות רק את הכלי, ובדקו אם הקצב והמרווחים שחשובים לכם נשמרים.';
     }
   });
+  // Dec 20 editorial follow-up. Keep the approved cover and the three main stories in place.
+  d.stories.push(
+    {
+      id: 'suno-spin-dec17', kind: 'text', tag: 'חדש באולפן', date: '17.12.2026', iso: '2026-12-17',
+      head: 'Suno Spin: משנים את הסאונד תוך כדי האזנה',
+      body: 'ב-Spin בוחרים נקודת פתיחה ומשנים מרכיבים כמו סגנון, קצב, כלי נגינה או שירה מתוך הנגן. לפי Suno, השינויים משפיעים על השירים הבאים ברצף, לא על השיר שמתנגן כרגע. אפשר לחזור לשילוב קודם דרך ההיסטוריה.',
+      mean: 'חפשו Start a Spin במסך הבית באפליקציית Suno (גרסה 1.101 ומעלה, ב-iOS או ב-Android). נסו לשנות רק מרכיב אחד כדי לשמוע מה הוא עושה. ל-Spin יש מכסה חודשית נפרדת מהקרדיטים הרגילים.',
+      src: 'https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno', site: 'Suno',
+      moreSrc: 'https://help.suno.com/en/articles/15345601', moreSite: 'מרכז העזרה של Suno',
+      urls: ['https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno', 'https://help.suno.com/en/articles/15345601', 'https://musically.com/2026/12/18/suno-launches-spin-feature-and-rolls-out-v6-1-model-updates/']
+    },
+    {
+      id: 'spotify-remix-royalties-dec17', kind: 'text', tag: 'רישוי ותמלוגים', date: '17.12.2026', iso: '2026-12-17',
+      head: 'איך Spotify עשויה לשלם על רמיקסים ב-AI?',
+      body: 'לפי דיווח של Billboard, התוכנית לכלי הרמיקסים העתידי כוללת שלושה מסלולי תשלום לכותבי שירים: על שימוש ביצירה לאימון, על יצירת רמיקס או קאבר שמסתמך עליה, ועל השמעות של הגרסה החדשה. זו תוכנית שדווחה, לא תעריפים רשמיים או תשלום שאפשר לקבל כיום מהכלי.',
+      mean: 'לפי אותו דיווח, Kobalt ו-Peermusic הודיעו לכותבים שלהן על מנגנון שההשתתפות בו היא ברירת המחדל, אלא אם מבקשים לצאת. זה לא כלל לכל היוצרים: אם קיבלתם הודעה, בדקו אצל המו״ל מה היא כוללת ואם צריך להשיב.',
+      src: 'https://www.billboard.com/pro/how-payments-from-spotify-ai-remixing-will-work/', site: 'Billboard',
+      moreSrc: 'https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/', moreSite: 'Music Ally',
+      urls: ['https://www.billboard.com/pro/how-payments-from-spotify-ai-remixing-will-work/', 'https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/']
+    }
+  );
   d.weekend = [
     {
       id: 'bbc-chart', tag: 'רדיו ומצעדים', date: '14.12.2026',
