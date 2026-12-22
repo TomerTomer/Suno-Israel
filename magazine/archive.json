@@ -1,10 +1,76 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "title": "⁦Wise Music Group⁩ תובעת את Suno ו-Anthropic בסך מעל מיליארד דולר",
+      "originalTitle": "Exclusive: Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
+      "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "title": "Deezer מפעילה פילטר מוזיקה בינה",
+      "originalTitle": "Another Strike Against Slop: Deezer Activates a Highly Requested AI Music Filter",
+      "url": "https://www.digitalmusicnews.com/2026/12/21/deezer-activates-ai-music-filter/",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "title": "חדש ב-Suno: Studio 2.1",
+      "originalTitle": "Studio 2.1",
+      "url": "https://suno.com/release-notes/studio-2-1",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "title": "HAUTLLE משיקה כלי ג'נרטיבי שהופך תנאי ביצות למוזיקה",
+      "originalTitle": "HAUTLLE’s Plains Signal Turns Wetland Conditions Into Generative Music",
+      "url": "https://www.synthtopia.com/content/2026/12/20/hautlle-plains-signal-generative-field-instrument/",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "title": "R&B/Soul הוא הז'אנר הפופולרי ביותר במוזיקה עם AI",
+      "originalTitle": "R&B/Soul leads SIQA’s analysis of top AI-music genres of 2026",
+      "url": "https://musically.com/2026/12/18/rb-soul-leads-siqas-analysis-of-top-ai-music-genres-of-2026/",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "title": "Suno משיקה את התכונה 'Spin'",
+      "originalTitle": "Suno launches ‘Spin’ feature and rolls out v6.1 model updates",
+      "url": "https://musically.com/2026/12/18/suno-launches-spin-feature-and-rolls-out-v6-1-model-updates/",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "title": "איגוד המוזיקאים האמריקאי מרחיב תביעה נגד ⁦Universal Music⁩ ו-⁦Warner Music⁩",
+      "originalTitle": "Exclusive: AFM Moves to Expand Its AI-Focused Labor Lawsuit Against Universal Music and Warner Music — Both Major Labels Promptly Fire Back",
+      "url": "https://www.digitalmusicnews.com/2026/12/18/afm-warner-music-lawsuit-leave-to-amend/",
+      "publishedAt": "2026-12-18"
+    },
     {
       "title": "2027: העסקים של מוזיקה פורחים",
       "originalTitle": "Looking Ahead: 2027",
       "url": "https://www.digitalmusicnews.com/2026/12/16/looking-ahead-2027/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "title": "מלחין תובע Suno ואחרים ב-180 מיליון דולר",
+      "originalTitle": "Songwriter who made 400 tracks with Suno sues Suno, RIAA, A2IM, YouTube, Tidal, and more for $180 million in antitrust damages over AI labels",
+      "url": "https://www.musicbusinessworldwide.com/songwriter-who-made-400-tracks-with-suno-sues-suno-riaa-a2im-youtube-tidal-and-more-for-180-million-in-antitrust-damages-over-ai-labels/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "title": "חברות המוזיקה הגדולות מנסות לבטל פסיקה הודית",
+      "originalTitle": "Sony, Universal, Warner, and T-Series seek to overturn Indian court ruling that favored OpenAI on AI training (report)",
+      "url": "https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "title": "Aiode ו-Delphos פותחים את טכנולוגיית המוזיקה המבוססת AI ליוצרים נוספים",
+      "originalTitle": "Aiode and Delphos open up their AI-music tech to more creators",
+      "url": "https://musically.com/2026/12/17/aiode-and-delphos-open-up-their-ai-music-tech-to-more-creators/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "title": "חברות תקליטים גדולות נלחמות בניצחון של OpenAI בהודו",
+      "originalTitle": "Major Labels and T-Series Fight to Reverse OpenAI's ‘Private Use' Training Victory in India",
+      "url": "https://www.digitalmusicnews.com/2026/12/17/openai-india-lawsuit-major-label-intervention/",
       "publishedAt": "2026-12-17"
     },
     {
@@ -23,6 +89,12 @@
       "title": "Google משיקה את Lyria 4 ב-⁦Google Flow Music⁩",
       "originalTitle": "Google Gives ‘Deeper Creative Control' with Lyria 4 in Google Flow Music",
       "url": "https://www.digitalmusicnews.com/2026/12/15/google-flow-music-lyria-4/",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "title": "Lyria 4 של Google יוצרת שירים עם מבנה מוגדר",
+      "originalTitle": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
       "publishedAt": "2026-12-15"
     },
     {
