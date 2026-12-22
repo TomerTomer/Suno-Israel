@@ -262,6 +262,9 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 }
 .stl i{font-style:normal;white-space:nowrap}.stl{text-align:center;line-height:1.7}
 .regband{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:8px auto 0;padding:18px 22px;border-radius:18px;border:1px solid rgba(255,45,135,.45);background:linear-gradient(90deg,rgba(255,45,135,.14),rgba(255,45,135,.04))}.regband .lab{margin:0 0 4px}.regband .rt{margin:0;font-size:17px}.regband .rt b{color:var(--ink)}@media(max-width:560px){.regband{padding:16px}.regband .btn{width:100%}}
+.story-home-entry{display:flex;align-items:center;justify-content:space-between;gap:8px 22px;flex-wrap:wrap;margin-block-start:14px;padding:13px 18px;min-height:52px;border:1px solid #4e2b41;border-inline-start:2px solid #d175a4;border-radius:14px;background:#181119;color:var(--ink);text-decoration:none}
+.story-home-entry:hover{border-color:#f184b5}.story-home-entry:focus-visible{outline:2px solid #f184b5;outline-offset:3px}.story-home-entry-copy{display:grid;gap:1px}.story-home-entry-copy strong{font-size:19px;line-height:1.2}.story-home-entry-copy small{font-size:13px;color:#d8c5d1}.story-home-entry-action{font-size:13px;font-weight:700;color:#f2a4c6;white-space:nowrap}
+@media(max-width:700px){.story-home-entry{margin-inline-end:16px;padding:12px 13px}}
 </style>
 <link rel="stylesheet" href="./aima-radio.css?v=4">
 </head>
@@ -380,6 +383,10 @@ html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animatio
 <span class="pb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span>
 <span class="s"><small class="lab" style="display:block;margin:0 0 4px">Single of the week · שיר השבוע</small><b id="singleT"></b><span id="singleD"></span></span>
 <span class="mlink">להאזנה ↗</span>
+</a>
+<a class="story-home-entry" href="/story/voices/">
+<span class="story-home-entry-copy"><strong>מה הסיפור שלך?</strong><small>סיפורים קצרים על איך שירים נולדים בקהילה שלנו.</small></span>
+<span class="story-home-entry-action">לקריאת הסיפורים <span aria-hidden="true">←</span></span>
 </a>
 </div></section>
 
