@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "title": "Suno משיקה את Spin, כלי לעריכת שירים בינתיים באמצעות סליידרים",
+      "originalTitle": "Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts",
+      "url": "https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "title": "איגוד מוזיקאים אמריקאי מרחיב תביעה נגד Universal ו-Warner",
+      "originalTitle": "US musicians' union moves to expand AI lawsuit against Universal and Warner, citing Universal's Spotify and TYGER deals",
+      "url": "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "title": "Zynthian מאמצת פיתוח מונחה AI",
+      "originalTitle": "Zynthian Makes Big Bet On ‘Vibe Coding', Opening Platform To AI-Assisted Development",
+      "url": "https://www.synthtopia.com/content/2026/12/23/zynthian-makes-big-bet-on-vibe-coding-opening-platform-to-ai-assisted-development/",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "title": "⁦Wise Music⁩ תובעת Suno ו-Anthropic על הפרת זכויות יוצרים",
+      "originalTitle": "Exclusive: Wise Music's Suno and Anthropic Lawsuits Quickly Move Forward; Publisher Lists Thousands of Allegedly Infringed Works With Damages Surpassing $1 Billion",
+      "url": "https://www.digitalmusicnews.com/2026/12/22/wise-music-suno-lawsuit/",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "title": "ברני טופין: AI אין לה מקום באמנות",
+      "originalTitle": "Bernie Taupin Says ‘AI Has No Business in the Arts' As Disinterest in GenAI Music Grows",
+      "url": "https://www.digitalmusicnews.com/2026/12/22/bernie-taupin-ai-music-comments/",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "title": "בדיקת הונאה בסטרימינג מוזיקה בארה\"ב",
+      "originalTitle": "RIAA, NMPA, MLC, DistroKid, Suno, and Others Weigh in Amid USCO Streaming Fraud Inquiry — Here's a Look At Some of the Many In-Depth Comments",
+      "url": "https://www.digitalmusicnews.com/2026/12/22/usco-music-streaming-inquiry/",
+      "publishedAt": "2026-12-22"
+    },
     {
       "title": "⁦Wise Music Group⁩ תובעת את Suno ו-Anthropic בסך מעל מיליארד דולר",
       "originalTitle": "Exclusive: Wise Music Group Sues Suno and Anthropic for Over $1 Billion in Combined Statutory Damages",
@@ -107,6 +143,12 @@
       "title": "ה-BBC לא תשדר שיר מחאה בבינה מלאכותית",
       "originalTitle": "BBC's chart show won't play AI protest song ‘Touched by the BBC'",
       "url": "https://musically.com/2026/12/14/bbcs-chart-show-wont-play-ai-protest-song-touched-by-the-bbc/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "title": "חדש ב-Suno: v6.1 and v6.1-wild, based on your feedback",
+      "originalTitle": "v6.1 and v6.1-wild, based on your feedback",
+      "url": "https://suno.com/release-notes/v6-1-based-on-your-feedback",
       "publishedAt": "2026-12-14"
     },
     {
