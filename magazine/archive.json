@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "title": "⁦Wise Music⁩ תובעת את Suno בגין הפרת זכויות יוצרים",
+      "originalTitle": "High-Stakes Wise Music v. Suno Legal Battle Quickly Moves Forward — Federal Judge Assigned, Initial Dates Set for Early 2027",
+      "url": "https://www.digitalmusicnews.com/2026/12/29/wise-music-suno-lawsuit-schedule/",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "title": "⁦Agent Synth⁩: סביבת מוזיקה מודולרית חדשה עם עוזר AI",
+      "originalTitle": "Agent Synth Is A New Open-Source Modular Music Environment With An AI Assistant",
+      "url": "https://www.synthtopia.com/content/2026/12/29/agent-synth-is-a-new-open-source-modular-music-environment-with-an-ai-assistant/",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "title": "חדש ב-Suno: Liner Notes",
+      "originalTitle": "Liner Notes",
+      "url": "https://suno.com/release-notes/liner-notes",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "title": "תביעות נגד Anthropic על הפרת זכויות יוצרים",
+      "originalTitle": "Multiple Music Publisher Lawsuits Against Anthropic Are Suddenly Moving Forward in Lockstep. Is a Game-Changing Settlement on the Horizon?",
+      "url": "https://www.digitalmusicnews.com/2026/12/24/music-publishers-anthropic-lawsuits/",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "title": "Stochos הופך את ⁦TrimUI Brick⁩ לכלי מוזיקה יוצר",
+      "originalTitle": "Stochos Turns The TrimUI Brick Into A Generative Music Instrument",
+      "url": "https://www.synthtopia.com/content/2026/12/25/stochos-turns-the-trimui-brick-into-a-generative-music-instrument/",
+      "publishedAt": "2026-12-25"
+    },
     {
       "title": "Suno משיקה את Spin, כלי לעריכת שירים בינתיים באמצעות סליידרים",
       "originalTitle": "Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts",
@@ -23,6 +53,12 @@
       "title": "⁦Wise Music⁩ תובעת Suno ו-Anthropic על הפרת זכויות יוצרים",
       "originalTitle": "Exclusive: Wise Music's Suno and Anthropic Lawsuits Quickly Move Forward; Publisher Lists Thousands of Allegedly Infringed Works With Damages Surpassing $1 Billion",
       "url": "https://www.digitalmusicnews.com/2026/12/22/wise-music-suno-lawsuit/",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "title": "Suno משיקה את Spin, כלי לרמיקס מוזיקה בינה בלי הנחיות כתובות",
+      "originalTitle": "Remixing Gets Remixed: Suno Launches ‘Spin' to Let Users Remix AI Music Without Traditional Prompts",
+      "url": "https://www.digitalmusicnews.com/2026/12/23/suno-spin-feature-ai-remix/",
       "publishedAt": "2026-12-23"
     },
     {
